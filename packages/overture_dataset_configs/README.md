@@ -59,7 +59,8 @@ register_artifacts()  # license, then attribution; repeat calls are no-ops
 for artifact in ARTIFACT_REGISTRY.values():
     artifact.generate(metadata, bundle_uri)
 
-bundle.initialize(..., provenance_resolver=provenance_resolver())  # or provenance_resolver(datasets_dir)
+# Or provenance_resolver(datasets_dir) for a custom directory.
+bundle.initialize(..., provenance_resolver=provenance_resolver())
 ```
 
 `provenance_sections(dataset)` returns the same `provider` and `resource` sections for a single `Dataset`, for `initialize(provenance=...)`.
