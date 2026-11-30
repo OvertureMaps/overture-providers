@@ -7,12 +7,9 @@ from typing import Optional
 from urllib.parse import urlparse, parse_qs
 
 import requests
+from overture_core.versioning import parse_http_last_modified_version
 
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
-
-from overture_dataset_configs.adapters.addresses._versioning import (
-    parse_http_last_modified_version,
-)
 
 
 class OAResourceConfig:
