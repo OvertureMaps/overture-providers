@@ -66,8 +66,12 @@ class TestProvenanceResolver:
         )
 
     def test_unknown_provider_raises(self, datasets_dir):
-        with pytest.raises(Exception):  # noqa: B017 - core logs and skips any error
+        with pytest.raises(FileNotFoundError):
             provenance_resolver(datasets_dir)("nope", "planet")
+
+    def test_unknown_resource_raises(self, datasets_dir):
+        with pytest.raises(KeyError):
+            provenance_resolver(datasets_dir)("acme", "nope")
 
     def test_result_is_json_serializable(self, datasets_dir):
         json.dumps(provenance_resolver(datasets_dir)("acme", "planet"))
