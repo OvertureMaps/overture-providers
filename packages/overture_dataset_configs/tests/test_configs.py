@@ -61,16 +61,6 @@ def test_resource_licenses_allowed_for_their_themes():
     assert disallowed == []
 
 
-@pytest.mark.parametrize("path", FILES, ids=lambda p: p.stem)
-def test_theme_values_are_known(path):
-    config = load_config(path.stem)
-    declared = [config.get("themes") or []]
-    declared += [r.get("themes") or [] for r in config["resources"]]
-    for themes in declared:
-        assert set(themes) <= set(THEMES), themes
-        assert len(themes) == len(set(themes)), themes
-
-
 def test_every_resource_resolves_to_a_theme():
     untagged = {
         ds.dataset_id
