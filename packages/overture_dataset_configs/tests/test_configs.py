@@ -7,6 +7,7 @@ from overture_dataset_configs import (
     provider_names,
 )
 from overture_dataset_configs.dataset import Dataset
+from overture_dataset_configs.license_policy import load_policy
 from overture_dataset_configs.schema import THEMES, validate_all, validate_file
 
 DATASETS = Path(__file__).parent.parent / "overture_dataset_configs" / "datasets"
@@ -46,6 +47,18 @@ def test_load_config_unknown(name):
 
 def test_themes_match_license_policy():
     assert set(THEMES) == set(load_license_policy())
+
+
+def test_resource_licenses_allowed_for_their_themes():
+    policy = load_policy()
+    disallowed = [
+        (ds.dataset_id, theme, ds.license_type)
+        for path in FILES
+        for ds in Dataset.all_from_file(path)
+        for theme in ds.themes
+        if not policy.is_allowed(theme, ds.license_type)
+    ]
+    assert disallowed == []
 
 
 @pytest.mark.parametrize("path", FILES, ids=lambda p: p.stem)
