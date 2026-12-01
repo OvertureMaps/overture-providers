@@ -270,10 +270,14 @@ class Dataset:
         ------
         ValueError
             If *theme* is not a known Overture theme.
+        FileNotFoundError
+            If the datasets directory does not exist.
         """
         if theme not in THEMES:
             raise ValueError(f"Unknown theme '{theme}'. Expected one of: {THEMES}")
         directory = Path(datasets_dir or DATASETS_DIR)
+        if not directory.is_dir():
+            raise FileNotFoundError(f"Datasets directory not found: {directory}")
         return [
             ds
             for path in sorted(directory.glob("*.json"))

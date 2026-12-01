@@ -388,6 +388,10 @@ class TestForTheme:
         with pytest.raises(ValueError, match="Unknown theme 'roads'"):
             Dataset.for_theme("roads", tmp_path)
 
+    def test_missing_directory_raises(self, tmp_path):
+        with pytest.raises(FileNotFoundError, match="Datasets directory not found"):
+            Dataset.for_theme("places", tmp_path / "missing")
+
     def test_defaults_to_packaged_dir(self):
         ids = {ds.dataset_id for ds in Dataset.for_theme("transportation")}
         assert {"tomtom_orbis", "osm_planet", "us_dot_hpms"} <= ids
