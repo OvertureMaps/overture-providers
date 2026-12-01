@@ -48,7 +48,7 @@
                     "description": "Angola"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -88,7 +88,7 @@
                     "description": "Burundi"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -128,7 +128,7 @@
                     "description": "Brunei Darussalam"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -168,7 +168,7 @@
                     "description": "Botswana"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -208,7 +208,7 @@
                     "description": "Central African Republic"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -248,7 +248,7 @@
                     "description": "Switzerland"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -288,7 +288,7 @@
                     "description": "Democratic Republic of the Congo"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -328,7 +328,7 @@
                     "description": "Republic of the Congo"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -368,7 +368,7 @@
                     "description": "Colombia"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -408,7 +408,7 @@
                     "description": "Comoros"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -448,7 +448,7 @@
                     "description": "Cabo Verde"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -488,7 +488,7 @@
                     "description": "Cyprus"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -528,7 +528,7 @@
                     "description": "Egypt"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -568,7 +568,7 @@
                     "description": "Eritrea"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -608,7 +608,7 @@
                     "description": "Ethiopia"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -648,7 +648,7 @@
                     "description": "Gabon"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -688,7 +688,7 @@
                     "description": "United Kingdom"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -728,7 +728,7 @@
                     "description": "Guinea"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -768,7 +768,7 @@
                     "description": "Gambia"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -808,7 +808,7 @@
                     "description": "Equatorial Guinea"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -848,7 +848,7 @@
                     "description": "Japan"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -888,7 +888,7 @@
                     "description": "Cambodia"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -928,7 +928,7 @@
                     "description": "Kuwait"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -968,7 +968,7 @@
                     "description": "Lesotho"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1008,7 +1008,7 @@
                     "description": "Madagascar"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1048,7 +1048,7 @@
                     "description": "Mauritania"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1088,7 +1088,7 @@
                     "description": "Namibia"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1128,7 +1128,7 @@
                     "description": "New Zealand"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1168,7 +1168,7 @@
                     "description": "Oman"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1208,7 +1208,7 @@
                     "description": "Papua New Guinea"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1248,7 +1248,7 @@
                     "description": "Qatar"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1288,7 +1288,7 @@
                     "description": "Sudan"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1328,7 +1328,7 @@
                     "description": "El Salvador"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1368,7 +1368,7 @@
                     "description": "Chad"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1408,7 +1408,7 @@
                     "description": "Togo"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1448,7 +1448,7 @@
                     "description": "Thailand"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1488,7 +1488,7 @@
                     "description": "Tuvalu"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1528,7 +1528,7 @@
                     "description": "Uruguay"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."
@@ -1568,7 +1568,7 @@
                     "description": "Vanuatu"
                 },
                 "refresh_schedule": {
-                    "frequency": "Monthly"
+                    "frequency": "Infrequent"
                 },
                 "known_issues": "",
                 "notes": "Global coverage, but used within the theme in selected countries. Inception date represents date added to (deprecated) admins theme."

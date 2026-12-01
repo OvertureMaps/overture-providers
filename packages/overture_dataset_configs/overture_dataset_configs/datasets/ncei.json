@@ -42,7 +42,7 @@
                     "description": "Global"
                 },
                 "refresh_schedule": {
-                    "frequency": "Semi-annually"
+                    "frequency": "None"
                 },
                 "known_issues": "",
                 "notes": ""
