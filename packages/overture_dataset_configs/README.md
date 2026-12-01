@@ -31,8 +31,46 @@ load_policy().allowed("places")  # {"CDLA-Permissive-2.0", ...}
 | `license_policy` | `LicensePolicy`: validating and querying the per-theme license allowlist. |
 | `attribution` | Flattening configs into license entries and rendering them as Markdown or plain text. |
 | `spdx` | Fetching canonical SPDX license texts from a pinned `license-list-data` release. |
+| `adapters.addresses` | Address source adapters: one class per fetch strategy, and loaders that pick one for each address dataset. |
+| `cli` | The `overture-datasets` command. |
 
-For a command line, overture-core's `overture-datasets` CLI validates and renders these configs.
+## Command line
+
+Installing the package adds an `overture-datasets` command:
+
+```bash
+overture-datasets validate 'path/to/datasets/*.json' --policy path/to/license_policy.json
+overture-datasets parse -d path/to/datasets acme:planet
+overture-datasets license -d path/to/datasets acme globex -o ATTRIBUTION.md
+overture-datasets policy check --policy path/to/license_policy.json --theme places -d path/to/datasets
+```
+
+Run `overture-datasets --help` for exit codes, and `overture-datasets <command> --help` for each command's flags.
+
+## Address source adapters
+
+```python
+import datetime
+
+from overture_dataset_configs.adapters.addresses import (
+    fetch_all_oa_jobs,
+    load_http_resources,
+    load_oa_resources,
+)
+from overture_dataset_configs.dataset import DATASETS_DIR, Dataset
+
+datasets = [d for p in DATASETS_DIR.glob("*.json") for d in Dataset.all_from_file(p)]
+load_oa_resources(datasets)  # [OAResourceConfig, ...], one per open_addresses resource
+fetch_all_oa_jobs("https://batch.openaddresses.io/api")  # {source: latest job id}
+
+for source in load_http_resources(datasets):  # one HttpSource per HTTP resource
+    plan = source.plan(datetime.date.today())
+    plan.strategy, plan.url or plan.api_url, plan.version, plan.filename
+```
+
+Every HTTP adapter subclasses `HttpSource` and implements `plan`, which returns a `CollectPlan`: the strategy, the URL to download (or, for `http_signed_api`, the API that issues a short-lived signed URL at download time), the version and the destination filename.
+
+Loaders choose a class by provider label, or by provider and resource label for providers that also publish non-address resources. `strategies.py` holds the fetch strategies several providers share; a provider whose source needs its own logic gets its own module, as `cuzk.py`, `gurs.py` and `us_dot_nad.py` do. A new address provider needs an entry in `loaders.py`, plus an `HttpSource` subclass in its own module when no shared strategy fits.
 
 ## Concepts
 
@@ -90,7 +128,7 @@ These fields, with the endpoint in `data_download` (`url` and `endpoint`) or `ap
 
 ## Contributing
 
-1. Edit or add a file, then run `uv sync --extra dev` and `uv run pytest` from this directory. The tests validate every file against the schema, plus semantic checks (license ids and URLs, attribution, URL pairs), and run the configs through the `overture-datasets` CLI (`validate --policy`, `license`).
+1. Edit or add a file, then run `uv sync --extra dev` and `uv run pytest` from this directory. The tests validate every file against the schema, plus semantic checks (license ids and URLs, attribution, URL pairs), and render the attribution output (Markdown and text).
 2. A new field needs a matching change to `schema.py` in the same PR.
 3. Provider and resource labels feed dataset IDs and S3 paths, so don't rename them.
 4. Set `themes` on new datasets. The tests fail for a resource with no themes unless it is listed in `UNTAGGED` in `tests/test_configs.py`.
