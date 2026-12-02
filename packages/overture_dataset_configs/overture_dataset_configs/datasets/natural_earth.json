@@ -21,6 +21,13 @@
           "type": "http",
           "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_disputed_areas.zip"
         },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "scheduled",
+          "formats": ["shapefile"]
+        },
         "license": {
           "url": {
             "primary": "https://www.naturalearthdata.com/about/terms-of-use/",
