@@ -793,9 +793,7 @@ class TestSocrataResourceConfig:
     ],
 )
 def test_parse_http_last_modified_version(header, expected):
-    from overture_dataset_configs.adapters.addresses._versioning import (
-        parse_http_last_modified_version,
-    )
+    from overture_core.versioning import parse_http_last_modified_version
 
     assert parse_http_last_modified_version(header) == expected
 
