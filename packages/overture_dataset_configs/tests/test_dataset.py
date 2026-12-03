@@ -466,6 +466,35 @@ class TestDelivery:
         ds.delivery["auth"] = "none"
         assert ds.delivery["auth"] == "iam"
 
+    def test_returns_a_deep_copy(self, tmp_path):
+        data = {
+            "provider": {"label": "hooli", "name": "Hooli", "url": {}},
+            "delivery": {
+                "method": "bucket",
+                "auth": "iam",
+                "formats": ["parquet"],
+            },
+            "resources": [
+                {"label": "first", "name": "First", "collection": {}},
+                {"label": "second", "name": "Second", "collection": {}},
+                {
+                    "label": "overrides",
+                    "name": "Overrides",
+                    "collection": {"delivery": {"formats": ["geojson"]}},
+                },
+            ],
+        }
+        path = tmp_path / "hooli.json"
+        path.write_text(json.dumps(data), encoding="utf-8")
+
+        first, second, overrides = Dataset.all_from_file(path)
+        first.delivery["formats"].append("csv")
+        overrides.delivery["formats"].append("csv")
+
+        assert first.delivery["formats"] == ["parquet"]
+        assert second.delivery["formats"] == ["parquet"]
+        assert overrides.delivery["formats"] == ["geojson"]
+
     @pytest.mark.parametrize(
         "provider, resource, expected",
         [

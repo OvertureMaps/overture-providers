@@ -45,6 +45,7 @@ Usage
 
 from __future__ import annotations
 
+import copy
 import json
 import logging
 from pathlib import Path
@@ -421,7 +422,7 @@ class Dataset:
         the file-level one whole; fields are not merged.
         """
         delivery = self.collection.get("delivery")
-        return dict(self._dataset_delivery if delivery is None else delivery)
+        return copy.deepcopy(self._dataset_delivery if delivery is None else delivery)
 
     @property
     def download_url(self) -> str:
