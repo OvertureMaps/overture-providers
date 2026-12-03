@@ -30,6 +30,8 @@ load_policy().allowed("places")  # {"CDLA-Permissive-2.0", ...}
 | `spdx` | Fetching canonical SPDX license texts from a pinned `license-list-data` release. |
 | `adapters.addresses` | Address source adapters: one class per fetch strategy, and loaders that pick one for each address dataset. |
 | `cli` | The `overture-datasets` command. |
+| `artifacts` | The `license.json` and `attribution.mdx` bundle artifacts, built on overture-core's `MetadataArtifact`. |
+| `provenance` | Builds the `provider` and `resource` metadata sections overture-core records for a bundle's inputs. |
 
 ## Command line
 
@@ -43,6 +45,25 @@ overture-datasets policy check --policy path/to/license_policy.json --theme plac
 ```
 
 Run `overture-datasets --help` for exit codes, and `overture-datasets <command> --help` for each command's flags.
+
+## Bundle artifacts and provenance
+
+This package depends on overture-core. Importing it registers nothing; call `register_artifacts()` before running overture-core's `ARTIFACT_REGISTRY`, and pass a resolver where a bundle records its inputs:
+
+```python
+from overture_core.artifacts import ARTIFACT_REGISTRY
+from overture_dataset_configs.artifacts import register_artifacts
+from overture_dataset_configs.provenance import provenance_resolver
+
+register_artifacts()  # license, then attribution; repeat calls are no-ops
+for artifact in ARTIFACT_REGISTRY.values():
+    artifact.generate(metadata, bundle_uri)
+
+# Or provenance_resolver(datasets_dir) for a custom directory.
+bundle.initialize(..., provenance_resolver=provenance_resolver())
+```
+
+`provenance_sections(dataset)` returns the same `provider` and `resource` sections for a single `Dataset`, for `initialize(provenance=...)`.
 
 ## Address source adapters
 
