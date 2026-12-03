@@ -1,11 +1,20 @@
 from pathlib import Path
 
 import pytest
-from overture_dataset_configs import load_config, provider_names
-from overture_dataset_configs.schema import validate_all, validate_file
+from overture_dataset_configs import (
+    load_config,
+    load_license_policy,
+    provider_names,
+)
+from overture_dataset_configs.dataset import Dataset
+from overture_dataset_configs.license_policy import load_policy
+from overture_dataset_configs.schema import THEMES, validate_all, validate_file
 
 DATASETS = Path(__file__).parent.parent / "overture_dataset_configs" / "datasets"
 FILES = sorted(DATASETS.glob("*.json"))
+
+# Resources that intentionally feed no theme.
+UNTAGGED = {"osm_planet_history"}
 
 
 def test_configs_present():
@@ -34,6 +43,32 @@ def test_load_config_by_provider_name():
 def test_load_config_unknown(name):
     with pytest.raises(KeyError):
         load_config(name)
+
+
+def test_themes_match_license_policy():
+    assert set(THEMES) == set(load_license_policy())
+
+
+def test_resource_licenses_allowed_for_their_themes():
+    policy = load_policy()
+    disallowed = [
+        (ds.dataset_id, theme, ds.license_type)
+        for path in FILES
+        for ds in Dataset.all_from_file(path)
+        for theme in ds.themes
+        if not policy.is_allowed(theme, ds.license_type)
+    ]
+    assert disallowed == []
+
+
+def test_every_resource_resolves_to_a_theme():
+    untagged = {
+        ds.dataset_id
+        for path in FILES
+        for ds in Dataset.all_from_file(path)
+        if not ds.themes
+    }
+    assert untagged == UNTAGGED
 
 
 def test_natural_earth_disputed_areas():
