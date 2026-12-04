@@ -21,6 +21,13 @@
           "type": "http",
           "url": "https://ogc.gis.is/geoserver/byggdastofnun/wfs?request=GetFeature&service=WFS&version=1.1.0&typeName=byggdastofnun:postnumer&outputFormat=csv"
         },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "scheduled",
+          "formats": ["csv"]
+        },
         "license": {
           "url": {
             "primary": "https://gatt.lmi.is/geonetwork/srv/ice/catalog.search#/metadata/22e98d21-a86b-4b62-ad58-a6d17703b612",

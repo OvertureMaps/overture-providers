@@ -21,6 +21,13 @@
           "type": "http",
           "url": "https://hmsstgsftpprodweu001.blob.core.windows.net/fasteignaskra/Stadfangaskra.csv"
         },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "scheduled",
+          "formats": ["csv"]
+        },
         "license": {
           "url": {
             "primary": "https://gatt.lmi.is/geonetwork/srv/ice/catalog.search#/metadata/%7BA879D973-CA98-49D7-AA50-7BC35047E461%7D",
