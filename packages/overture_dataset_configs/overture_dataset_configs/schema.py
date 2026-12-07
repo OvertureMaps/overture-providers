@@ -163,6 +163,7 @@ FREQUENCY_INTERVAL_DAYS: Mapping[str, int] = MappingProxyType(
         "Weekly": 7,
         "Biweekly": 14,
         "Monthly": 31,
+        "Quarterly": 92,
         "Semi-annually": 183,
         "Annually": 366,
     }

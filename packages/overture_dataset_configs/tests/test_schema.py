@@ -488,6 +488,7 @@ def test_every_regular_frequency_has_interval():
         ("Weekly", 7, 14),
         ("Biweekly", 14, 21),
         ("Monthly", 31, 39),
+        ("Quarterly", 92, 115),
         ("Semi-annually", 183, 229),
         ("Annually", 366, 458),
         ("", None, None),
@@ -504,7 +505,7 @@ def test_refresh_schedule_interval_and_max_age_days(
     assert max_age_days_for(frequency) == expected_max_age
 
 
-@pytest.mark.parametrize("frequency", [None, "Quarterly"])
+@pytest.mark.parametrize("frequency", [None, "Hourly"])
 def test_max_age_days_for_returns_none_for_missing_or_unknown(frequency):
     assert max_age_days_for(frequency) is None
 
