@@ -40,7 +40,7 @@
               "iso_3166_1": "AT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/at/countrywide.json.",
         "api": {
@@ -78,7 +78,7 @@
               "iso_3166_1": "AU"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/au/countrywide.json.",
         "api": {
@@ -116,7 +116,7 @@
               "iso_3166_1": "CA"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/ca/countrywide.json.",
         "api": {
@@ -154,7 +154,7 @@
               "iso_3166_1": "CO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/co/countrywide.json.",
         "api": {
@@ -192,7 +192,7 @@
               "iso_3166_1": "DK"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/dk/countrywide.json.",
         "api": {
@@ -230,7 +230,7 @@
               "iso_3166_1": "EE"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/ee/countrywide.json.",
         "api": {
@@ -269,7 +269,7 @@
               "iso_3166_2": "FR-01"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/01/statewide.json.",
         "api": {
@@ -308,7 +308,7 @@
               "iso_3166_2": "FR-02"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/02/statewide.json.",
         "api": {
@@ -347,7 +347,7 @@
               "iso_3166_2": "FR-03"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/03/statewide.json.",
         "api": {
@@ -386,7 +386,7 @@
               "iso_3166_2": "FR-04"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/04/statewide.json.",
         "api": {
@@ -425,7 +425,7 @@
               "iso_3166_2": "FR-05"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/05/statewide.json.",
         "api": {
@@ -464,7 +464,7 @@
               "iso_3166_2": "FR-06"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/06/statewide.json.",
         "api": {
@@ -503,7 +503,7 @@
               "iso_3166_2": "FR-07"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/07/statewide.json.",
         "api": {
@@ -542,7 +542,7 @@
               "iso_3166_2": "FR-08"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/08/statewide.json.",
         "api": {
@@ -581,7 +581,7 @@
               "iso_3166_2": "FR-09"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/09/statewide.json.",
         "api": {
@@ -620,7 +620,7 @@
               "iso_3166_2": "FR-10"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/10/statewide.json.",
         "api": {
@@ -659,7 +659,7 @@
               "iso_3166_2": "FR-11"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/11/statewide.json.",
         "api": {
@@ -698,7 +698,7 @@
               "iso_3166_2": "FR-12"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/12/statewide.json.",
         "api": {
@@ -737,7 +737,7 @@
               "iso_3166_2": "FR-13"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/13/statewide.json.",
         "api": {
@@ -776,7 +776,7 @@
               "iso_3166_2": "FR-14"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/14/statewide.json.",
         "api": {
@@ -815,7 +815,7 @@
               "iso_3166_2": "FR-15"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/15/statewide.json.",
         "api": {
@@ -854,7 +854,7 @@
               "iso_3166_2": "FR-16"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/16/statewide.json.",
         "api": {
@@ -893,7 +893,7 @@
               "iso_3166_2": "FR-17"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/17/statewide.json.",
         "api": {
@@ -932,7 +932,7 @@
               "iso_3166_2": "FR-18"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/18/statewide.json.",
         "api": {
@@ -971,7 +971,7 @@
               "iso_3166_2": "FR-19"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/19/statewide.json.",
         "api": {
@@ -1010,7 +1010,7 @@
               "iso_3166_2": "FR-21"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/21/statewide.json.",
         "api": {
@@ -1049,7 +1049,7 @@
               "iso_3166_2": "FR-22"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/22/statewide.json.",
         "api": {
@@ -1088,7 +1088,7 @@
               "iso_3166_2": "FR-23"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/23/statewide.json.",
         "api": {
@@ -1127,7 +1127,7 @@
               "iso_3166_2": "FR-24"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/24/statewide.json.",
         "api": {
@@ -1166,7 +1166,7 @@
               "iso_3166_2": "FR-25"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/25/statewide.json.",
         "api": {
@@ -1205,7 +1205,7 @@
               "iso_3166_2": "FR-26"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/26/statewide.json.",
         "api": {
@@ -1244,7 +1244,7 @@
               "iso_3166_2": "FR-27"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/27/statewide.json.",
         "api": {
@@ -1283,7 +1283,7 @@
               "iso_3166_2": "FR-28"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/28/statewide.json.",
         "api": {
@@ -1322,7 +1322,7 @@
               "iso_3166_2": "FR-29"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/29/statewide.json.",
         "api": {
@@ -1361,7 +1361,7 @@
               "iso_3166_2": "FR-2A"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/2A/statewide.json.",
         "api": {
@@ -1400,7 +1400,7 @@
               "iso_3166_2": "FR-2B"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/2B/statewide.json.",
         "api": {
@@ -1439,7 +1439,7 @@
               "iso_3166_2": "FR-30"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/30/statewide.json.",
         "api": {
@@ -1478,7 +1478,7 @@
               "iso_3166_2": "FR-31"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/31/statewide.json.",
         "api": {
@@ -1517,7 +1517,7 @@
               "iso_3166_2": "FR-32"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/32/statewide.json.",
         "api": {
@@ -1556,7 +1556,7 @@
               "iso_3166_2": "FR-33"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/33/statewide.json.",
         "api": {
@@ -1595,7 +1595,7 @@
               "iso_3166_2": "FR-34"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/34/statewide.json.",
         "api": {
@@ -1634,7 +1634,7 @@
               "iso_3166_2": "FR-35"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/35/statewide.json.",
         "api": {
@@ -1673,7 +1673,7 @@
               "iso_3166_2": "FR-36"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/36/statewide.json.",
         "api": {
@@ -1712,7 +1712,7 @@
               "iso_3166_2": "FR-37"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/37/statewide.json.",
         "api": {
@@ -1751,7 +1751,7 @@
               "iso_3166_2": "FR-38"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/38/statewide.json.",
         "api": {
@@ -1790,7 +1790,7 @@
               "iso_3166_2": "FR-39"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/39/statewide.json.",
         "api": {
@@ -1829,7 +1829,7 @@
               "iso_3166_2": "FR-40"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/40/statewide.json.",
         "api": {
@@ -1868,7 +1868,7 @@
               "iso_3166_2": "FR-41"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/41/statewide.json.",
         "api": {
@@ -1907,7 +1907,7 @@
               "iso_3166_2": "FR-42"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/42/statewide.json.",
         "api": {
@@ -1946,7 +1946,7 @@
               "iso_3166_2": "FR-43"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/43/statewide.json.",
         "api": {
@@ -1985,7 +1985,7 @@
               "iso_3166_2": "FR-44"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/44/statewide.json.",
         "api": {
@@ -2024,7 +2024,7 @@
               "iso_3166_2": "FR-45"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/45/statewide.json.",
         "api": {
@@ -2063,7 +2063,7 @@
               "iso_3166_2": "FR-46"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/46/statewide.json.",
         "api": {
@@ -2102,7 +2102,7 @@
               "iso_3166_2": "FR-47"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/47/statewide.json.",
         "api": {
@@ -2141,7 +2141,7 @@
               "iso_3166_2": "FR-48"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/48/statewide.json.",
         "api": {
@@ -2180,7 +2180,7 @@
               "iso_3166_2": "FR-49"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/49/statewide.json.",
         "api": {
@@ -2219,7 +2219,7 @@
               "iso_3166_2": "FR-50"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/50/statewide.json.",
         "api": {
@@ -2258,7 +2258,7 @@
               "iso_3166_2": "FR-51"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/51/statewide.json.",
         "api": {
@@ -2297,7 +2297,7 @@
               "iso_3166_2": "FR-52"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/52/statewide.json.",
         "api": {
@@ -2336,7 +2336,7 @@
               "iso_3166_2": "FR-53"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/53/statewide.json.",
         "api": {
@@ -2375,7 +2375,7 @@
               "iso_3166_2": "FR-54"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/54/statewide.json.",
         "api": {
@@ -2414,7 +2414,7 @@
               "iso_3166_2": "FR-55"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/55/statewide.json.",
         "api": {
@@ -2453,7 +2453,7 @@
               "iso_3166_2": "FR-56"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/56/statewide.json.",
         "api": {
@@ -2492,7 +2492,7 @@
               "iso_3166_2": "FR-57"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/57/statewide.json.",
         "api": {
@@ -2531,7 +2531,7 @@
               "iso_3166_2": "FR-58"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/58/statewide.json.",
         "api": {
@@ -2570,7 +2570,7 @@
               "iso_3166_2": "FR-59"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/59/statewide.json.",
         "api": {
@@ -2609,7 +2609,7 @@
               "iso_3166_2": "FR-60"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/60/statewide.json.",
         "api": {
@@ -2648,7 +2648,7 @@
               "iso_3166_2": "FR-61"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/61/statewide.json.",
         "api": {
@@ -2687,7 +2687,7 @@
               "iso_3166_2": "FR-62"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/62/statewide.json.",
         "api": {
@@ -2726,7 +2726,7 @@
               "iso_3166_2": "FR-63"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/63/statewide.json.",
         "api": {
@@ -2765,7 +2765,7 @@
               "iso_3166_2": "FR-64"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/64/statewide.json.",
         "api": {
@@ -2804,7 +2804,7 @@
               "iso_3166_2": "FR-65"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/65/statewide.json.",
         "api": {
@@ -2843,7 +2843,7 @@
               "iso_3166_2": "FR-66"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/66/statewide.json.",
         "api": {
@@ -2882,7 +2882,7 @@
               "iso_3166_2": "FR-67"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/67/statewide.json.",
         "api": {
@@ -2921,7 +2921,7 @@
               "iso_3166_2": "FR-68"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/68/statewide.json.",
         "api": {
@@ -2960,7 +2960,7 @@
               "iso_3166_2": "FR-69"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/69/statewide.json.",
         "api": {
@@ -2999,7 +2999,7 @@
               "iso_3166_2": "FR-70"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/70/statewide.json.",
         "api": {
@@ -3038,7 +3038,7 @@
               "iso_3166_2": "FR-71"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/71/statewide.json.",
         "api": {
@@ -3077,7 +3077,7 @@
               "iso_3166_2": "FR-72"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/72/statewide.json.",
         "api": {
@@ -3116,7 +3116,7 @@
               "iso_3166_2": "FR-73"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/73/statewide.json.",
         "api": {
@@ -3155,7 +3155,7 @@
               "iso_3166_2": "FR-74"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/74/statewide.json.",
         "api": {
@@ -3194,7 +3194,7 @@
               "iso_3166_2": "FR-75"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/75/statewide.json.",
         "api": {
@@ -3233,7 +3233,7 @@
               "iso_3166_2": "FR-76"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/76/statewide.json.",
         "api": {
@@ -3272,7 +3272,7 @@
               "iso_3166_2": "FR-77"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/77/statewide.json.",
         "api": {
@@ -3311,7 +3311,7 @@
               "iso_3166_2": "FR-78"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/78/statewide.json.",
         "api": {
@@ -3350,7 +3350,7 @@
               "iso_3166_2": "FR-79"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/79/statewide.json.",
         "api": {
@@ -3389,7 +3389,7 @@
               "iso_3166_2": "FR-80"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/80/statewide.json.",
         "api": {
@@ -3428,7 +3428,7 @@
               "iso_3166_2": "FR-81"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/81/statewide.json.",
         "api": {
@@ -3467,7 +3467,7 @@
               "iso_3166_2": "FR-82"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/82/statewide.json.",
         "api": {
@@ -3506,7 +3506,7 @@
               "iso_3166_2": "FR-83"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/83/statewide.json.",
         "api": {
@@ -3545,7 +3545,7 @@
               "iso_3166_2": "FR-84"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/84/statewide.json.",
         "api": {
@@ -3584,7 +3584,7 @@
               "iso_3166_2": "FR-85"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/85/statewide.json.",
         "api": {
@@ -3623,7 +3623,7 @@
               "iso_3166_2": "FR-86"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/86/statewide.json.",
         "api": {
@@ -3662,7 +3662,7 @@
               "iso_3166_2": "FR-87"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/87/statewide.json.",
         "api": {
@@ -3701,7 +3701,7 @@
               "iso_3166_2": "FR-88"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/88/statewide.json.",
         "api": {
@@ -3740,7 +3740,7 @@
               "iso_3166_2": "FR-89"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/89/statewide.json.",
         "api": {
@@ -3779,7 +3779,7 @@
               "iso_3166_2": "FR-90"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/90/statewide.json.",
         "api": {
@@ -3818,7 +3818,7 @@
               "iso_3166_2": "FR-91"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/91/statewide.json.",
         "api": {
@@ -3857,7 +3857,7 @@
               "iso_3166_2": "FR-92"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/92/statewide.json.",
         "api": {
@@ -3896,7 +3896,7 @@
               "iso_3166_2": "FR-93"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/93/statewide.json.",
         "api": {
@@ -3935,7 +3935,7 @@
               "iso_3166_2": "FR-94"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/94/statewide.json.",
         "api": {
@@ -3974,7 +3974,7 @@
               "iso_3166_2": "FR-95"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/95/statewide.json.",
         "api": {
@@ -4013,7 +4013,7 @@
               "iso_3166_2": "FR-971"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/971/statewide.json.",
         "api": {
@@ -4052,7 +4052,7 @@
               "iso_3166_2": "FR-972"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/972/statewide.json.",
         "api": {
@@ -4091,7 +4091,7 @@
               "iso_3166_2": "FR-973"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/973/statewide.json.",
         "api": {
@@ -4130,7 +4130,7 @@
               "iso_3166_2": "FR-974"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/974/statewide.json.",
         "api": {
@@ -4169,7 +4169,7 @@
               "iso_3166_2": "FR-976"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/976/statewide.json.",
         "api": {
@@ -4208,7 +4208,7 @@
               "iso_3166_2": "FR-BL"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/bl/statewide.json.",
         "api": {
@@ -4247,7 +4247,7 @@
               "iso_3166_2": "FR-MF"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/mf/statewide.json.",
         "api": {
@@ -4286,7 +4286,7 @@
               "iso_3166_2": "FR-PM"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fr/pm/statewide.json.",
         "api": {
@@ -4324,7 +4324,7 @@
               "iso_3166_1": "NC"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/nc/countrywide.json.",
         "api": {
@@ -4362,7 +4362,7 @@
               "iso_3166_1": "PF"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pf/countrywide.json.",
         "api": {
@@ -4400,7 +4400,7 @@
               "iso_3166_1": "LT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/lt/countrywide.json.",
         "api": {
@@ -4438,7 +4438,7 @@
               "iso_3166_1": "LU"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/lu/countrywide.json.",
         "api": {
@@ -4476,7 +4476,7 @@
               "iso_3166_1": "MX"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/mx/countrywide.json.",
         "api": {
@@ -4514,7 +4514,7 @@
               "iso_3166_1": "NZ"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/nz/countrywide.json.",
         "api": {
@@ -4552,7 +4552,7 @@
               "iso_3166_1": "CH"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/ch/countrywide.json.",
         "api": {
@@ -4590,7 +4590,7 @@
               "iso_3166_1": "CL"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/cl/countrywide.json.",
         "api": {
@@ -4628,7 +4628,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/berlin.json.",
         "api": {
@@ -4666,7 +4666,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/bb/statewide.json.",
         "api": {
@@ -4704,7 +4704,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/hh/statewide.json.",
         "api": {
@@ -4742,7 +4742,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/he/statewide.json.",
         "api": {
@@ -4780,7 +4780,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/nw/statewide.json.",
         "api": {
@@ -4818,7 +4818,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/sn/statewide.json.",
         "api": {
@@ -4856,7 +4856,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/sh/statewide.json.",
         "api": {
@@ -4894,7 +4894,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/th/statewide.json.",
         "api": {
@@ -4932,7 +4932,7 @@
               "iso_3166_1": "FI"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fi/countrywide-fi.json.",
         "api": {
@@ -4970,7 +4970,7 @@
               "iso_3166_1": "HR"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/hr/countrywide.json.",
         "api": {
@@ -5009,7 +5009,7 @@
               "iso_3166_2": "JP-23"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/aichi.json.",
         "api": {
@@ -5048,7 +5048,7 @@
               "iso_3166_2": "JP-05"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/akita.json.",
         "api": {
@@ -5087,7 +5087,7 @@
               "iso_3166_2": "JP-02"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/aomori.json.",
         "api": {
@@ -5126,7 +5126,7 @@
               "iso_3166_2": "JP-12"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/chiba.json.",
         "api": {
@@ -5165,7 +5165,7 @@
               "iso_3166_2": "JP-38"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/ehime.json.",
         "api": {
@@ -5204,7 +5204,7 @@
               "iso_3166_2": "JP-18"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/fukui.json.",
         "api": {
@@ -5243,7 +5243,7 @@
               "iso_3166_2": "JP-40"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/fukuoka.json.",
         "api": {
@@ -5282,7 +5282,7 @@
               "iso_3166_2": "JP-07"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/fukushima.json.",
         "api": {
@@ -5321,7 +5321,7 @@
               "iso_3166_2": "JP-21"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/gifu.json.",
         "api": {
@@ -5360,7 +5360,7 @@
               "iso_3166_2": "JP-10"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/gunma.json.",
         "api": {
@@ -5399,7 +5399,7 @@
               "iso_3166_2": "JP-34"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/hiroshima.json.",
         "api": {
@@ -5438,7 +5438,7 @@
               "iso_3166_2": "JP-01"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/hokkaido.json.",
         "api": {
@@ -5477,7 +5477,7 @@
               "iso_3166_2": "JP-28"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/hyogo.json.",
         "api": {
@@ -5516,7 +5516,7 @@
               "iso_3166_2": "JP-08"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/ibaraki.json.",
         "api": {
@@ -5555,7 +5555,7 @@
               "iso_3166_2": "JP-17"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/ishikawa.json.",
         "api": {
@@ -5594,7 +5594,7 @@
               "iso_3166_2": "JP-03"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/iwate.json.",
         "api": {
@@ -5633,7 +5633,7 @@
               "iso_3166_2": "JP-37"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/kagawa.json.",
         "api": {
@@ -5672,7 +5672,7 @@
               "iso_3166_2": "JP-46"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/kagoshima.json.",
         "api": {
@@ -5711,7 +5711,7 @@
               "iso_3166_2": "JP-14"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/kanagawa.json.",
         "api": {
@@ -5750,7 +5750,7 @@
               "iso_3166_2": "JP-39"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/kochi.json.",
         "api": {
@@ -5789,7 +5789,7 @@
               "iso_3166_2": "JP-43"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/kumamoto.json.",
         "api": {
@@ -5828,7 +5828,7 @@
               "iso_3166_2": "JP-26"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/kyoto.json.",
         "api": {
@@ -5867,7 +5867,7 @@
               "iso_3166_2": "JP-24"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/mie.json.",
         "api": {
@@ -5906,7 +5906,7 @@
               "iso_3166_2": "JP-04"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/miyagi.json.",
         "api": {
@@ -5945,7 +5945,7 @@
               "iso_3166_2": "JP-45"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/miyazaki.json.",
         "api": {
@@ -5984,7 +5984,7 @@
               "iso_3166_2": "JP-20"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/nagano.json.",
         "api": {
@@ -6023,7 +6023,7 @@
               "iso_3166_2": "JP-42"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/nagasaki.json.",
         "api": {
@@ -6062,7 +6062,7 @@
               "iso_3166_2": "JP-29"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/nara.json.",
         "api": {
@@ -6101,7 +6101,7 @@
               "iso_3166_2": "JP-15"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/niigata.json.",
         "api": {
@@ -6140,7 +6140,7 @@
               "iso_3166_2": "JP-44"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/oita.json.",
         "api": {
@@ -6179,7 +6179,7 @@
               "iso_3166_2": "JP-33"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/okayama.json.",
         "api": {
@@ -6218,7 +6218,7 @@
               "iso_3166_2": "JP-47"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/okinawa.json.",
         "api": {
@@ -6257,7 +6257,7 @@
               "iso_3166_2": "JP-27"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/osaka.json.",
         "api": {
@@ -6296,7 +6296,7 @@
               "iso_3166_2": "JP-41"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/saga.json.",
         "api": {
@@ -6335,7 +6335,7 @@
               "iso_3166_2": "JP-11"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/saitama.json.",
         "api": {
@@ -6374,7 +6374,7 @@
               "iso_3166_2": "JP-25"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/shiga.json.",
         "api": {
@@ -6413,7 +6413,7 @@
               "iso_3166_2": "JP-32"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/shimane.json.",
         "api": {
@@ -6452,7 +6452,7 @@
               "iso_3166_2": "JP-22"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/shizuoka.json.",
         "api": {
@@ -6491,7 +6491,7 @@
               "iso_3166_2": "JP-09"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/tochigi.json.",
         "api": {
@@ -6530,7 +6530,7 @@
               "iso_3166_2": "JP-36"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/tokushima.json.",
         "api": {
@@ -6569,7 +6569,7 @@
               "iso_3166_2": "JP-13"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/tokyo.json.",
         "api": {
@@ -6608,7 +6608,7 @@
               "iso_3166_2": "JP-31"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/tottori.json.",
         "api": {
@@ -6647,7 +6647,7 @@
               "iso_3166_2": "JP-16"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/toyama.json.",
         "api": {
@@ -6686,7 +6686,7 @@
               "iso_3166_2": "JP-30"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/wakayama.json.",
         "api": {
@@ -6725,7 +6725,7 @@
               "iso_3166_2": "JP-06"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/yamagata.json.",
         "api": {
@@ -6764,7 +6764,7 @@
               "iso_3166_2": "JP-35"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/yamaguchi.json.",
         "api": {
@@ -6803,7 +6803,7 @@
               "iso_3166_2": "JP-19"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/jp/yamanashi.json.",
         "api": {
@@ -6842,7 +6842,7 @@
               "iso_3166_2": "PL-02"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/dolnoslaskie.json.",
         "api": {
@@ -6881,7 +6881,7 @@
               "iso_3166_2": "PL-04"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/kujawsko-pomorskie.json.",
         "api": {
@@ -6920,7 +6920,7 @@
               "iso_3166_2": "PL-10"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/lodzkie.json.",
         "api": {
@@ -6959,7 +6959,7 @@
               "iso_3166_2": "PL-06"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/lubelskie.json.",
         "api": {
@@ -6998,7 +6998,7 @@
               "iso_3166_2": "PL-08"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/lubuskie.json.",
         "api": {
@@ -7037,7 +7037,7 @@
               "iso_3166_2": "PL-12"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/malopolskie.json.",
         "api": {
@@ -7076,7 +7076,7 @@
               "iso_3166_2": "PL-14"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/mazowieckie.json.",
         "api": {
@@ -7115,7 +7115,7 @@
               "iso_3166_2": "PL-16"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/opolskie.json.",
         "api": {
@@ -7154,7 +7154,7 @@
               "iso_3166_2": "PL-18"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/podkarpackie.json.",
         "api": {
@@ -7193,7 +7193,7 @@
               "iso_3166_2": "PL-20"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/podlaskie.json.",
         "api": {
@@ -7232,7 +7232,7 @@
               "iso_3166_2": "PL-22"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/pomorskie.json.",
         "api": {
@@ -7271,7 +7271,7 @@
               "iso_3166_2": "PL-24"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/slaskie.json.",
         "api": {
@@ -7310,7 +7310,7 @@
               "iso_3166_2": "PL-26"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/swietokrzyskie.json.",
         "api": {
@@ -7349,7 +7349,7 @@
               "iso_3166_2": "PL-28"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/warminsko-mazurskie.json.",
         "api": {
@@ -7388,7 +7388,7 @@
               "iso_3166_2": "PL-30"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/wielkopolskie.json.",
         "api": {
@@ -7427,7 +7427,7 @@
               "iso_3166_2": "PL-32"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pl/zachodniopomorskie.json.",
         "api": {
@@ -7465,7 +7465,7 @@
               "iso_3166_1": "SK"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/sk/countrywide.json.",
         "api": {
@@ -7503,7 +7503,7 @@
               "iso_3166_1": "PT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/pt/countrywide.json.",
         "api": {
@@ -7541,7 +7541,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/rp/statewide.json.",
         "api": {
@@ -7579,7 +7579,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/bw/statewide.json.",
         "api": {
@@ -7617,7 +7617,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/st/statewide.json.",
         "api": {
@@ -7655,7 +7655,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/hb/statewide.json.",
         "api": {
@@ -7693,7 +7693,7 @@
               "iso_3166_1": "ES"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/es/countrywide.json.",
         "api": {
@@ -7731,7 +7731,7 @@
               "iso_3166_1": "LV"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/lv/countrywide.json.",
         "api": {
@@ -7769,7 +7769,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/tao/regionwide.json.",
         "api": {
@@ -7807,7 +7807,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/yun/regionwide.json.",
         "api": {
@@ -7845,7 +7845,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/khh/regionwide.json.",
         "api": {
@@ -7883,7 +7883,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/txg/regionwide.json.",
         "api": {
@@ -7921,7 +7921,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/kee/regionwide.json.",
         "api": {
@@ -7959,7 +7959,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/cha/regionwide.json.",
         "api": {
@@ -7997,7 +7997,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/tpe/regionwide.json.",
         "api": {
@@ -8035,7 +8035,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/tnn/regionwide.json.",
         "api": {
@@ -8073,7 +8073,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/nwt/regionwide.json.",
         "api": {
@@ -8111,7 +8111,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/mia/regionwide-zh.json.",
         "api": {
@@ -8149,7 +8149,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/sl/statewide.json.",
         "api": {
@@ -8187,7 +8187,7 @@
               "iso_3166_1": "LI"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/li/countrywide.json.",
         "api": {
@@ -8226,7 +8226,7 @@
               "iso_3166_2": "UY-AR"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/ar/regionwide.json.",
         "api": {
@@ -8265,7 +8265,7 @@
               "iso_3166_2": "UY-CA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/ca/regionwide.json.",
         "api": {
@@ -8304,7 +8304,7 @@
               "iso_3166_2": "UY-CL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/cl/regionwide.json.",
         "api": {
@@ -8343,7 +8343,7 @@
               "iso_3166_2": "UY-CO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/co/regionwide.json.",
         "api": {
@@ -8382,7 +8382,7 @@
               "iso_3166_2": "UY-DU"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/du/regionwide.json.",
         "api": {
@@ -8421,7 +8421,7 @@
               "iso_3166_2": "UY-FS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/fs/regionwide.json.",
         "api": {
@@ -8460,7 +8460,7 @@
               "iso_3166_2": "UY-FD"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/fd/regionwide.json.",
         "api": {
@@ -8499,7 +8499,7 @@
               "iso_3166_2": "UY-LA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/la/regionwide.json.",
         "api": {
@@ -8538,7 +8538,7 @@
               "iso_3166_2": "UY-MA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/ma/regionwide.json.",
         "api": {
@@ -8577,7 +8577,7 @@
               "iso_3166_2": "UY-MO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/mo/regionwide.json.",
         "api": {
@@ -8616,7 +8616,7 @@
               "iso_3166_2": "UY-PA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/pa/regionwide.json.",
         "api": {
@@ -8655,7 +8655,7 @@
               "iso_3166_2": "UY-RN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/rn/regionwide.json.",
         "api": {
@@ -8694,7 +8694,7 @@
               "iso_3166_2": "UY-RV"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/rv/regionwide.json.",
         "api": {
@@ -8733,7 +8733,7 @@
               "iso_3166_2": "UY-RO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/ro/regionwide.json.",
         "api": {
@@ -8772,7 +8772,7 @@
               "iso_3166_2": "UY-SA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/sa/regionwide.json.",
         "api": {
@@ -8811,7 +8811,7 @@
               "iso_3166_2": "UY-SJ"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/sj/regionwide.json.",
         "api": {
@@ -8850,7 +8850,7 @@
               "iso_3166_2": "UY-SO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/so/regionwide.json.",
         "api": {
@@ -8889,7 +8889,7 @@
               "iso_3166_2": "UY-TA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/ta/regionwide.json.",
         "api": {
@@ -8928,7 +8928,7 @@
               "iso_3166_2": "UY-TT"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/uy/tt/regionwide.json.",
         "api": {
@@ -8966,7 +8966,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/kin/regionwide.json.",
         "api": {
@@ -9004,7 +9004,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/pen/regionwide.json.",
         "api": {
@@ -9042,7 +9042,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/hsz/regionwide.json.",
         "api": {
@@ -9080,7 +9080,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/hsq/regionwide.json.",
         "api": {
@@ -9118,7 +9118,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/pif/regionwide.json.",
         "api": {
@@ -9156,7 +9156,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/hua/regionwide.json.",
         "api": {
@@ -9194,7 +9194,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/cyq/regionwide.json.",
         "api": {
@@ -9232,7 +9232,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/ttt/regionwide.json.",
         "api": {
@@ -9270,7 +9270,7 @@
               "iso_3166_1": "CA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/ca/yt/province.json.",
         "api": {
@@ -9308,7 +9308,7 @@
               "iso_3166_1": "HK"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/hk/countrywide-en.json.",
         "api": {
@@ -9346,7 +9346,7 @@
               "iso_3166_1": "IT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/it/countrywide.json.",
         "api": {
@@ -9384,7 +9384,7 @@
               "iso_3166_1": "GL"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/gl/countrywide.json.",
         "api": {
@@ -9422,7 +9422,7 @@
               "iso_3166_1": "SG"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/sg/countrywide.json.",
         "api": {
@@ -9460,7 +9460,7 @@
               "iso_3166_1": "FO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/fo/countrywide.json.",
         "api": {
@@ -9498,7 +9498,7 @@
               "iso_3166_1": "RS"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/rs/countrywide.json.",
         "api": {
@@ -9536,7 +9536,7 @@
               "iso_3166_1": "CA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/ca/qc/province.json.",
         "api": {
@@ -9574,7 +9574,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/mv/statewide.json.",
         "api": {
@@ -9612,7 +9612,7 @@
               "iso_3166_1": "DE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/de/ni/statewide.json.",
         "api": {
@@ -9650,7 +9650,7 @@
               "iso_3166_1": "NO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/no/countrywide.json.",
         "api": {
@@ -9688,7 +9688,7 @@
               "iso_3166_1": "BE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/be/bru/bosa-region-brussels-fr.json.",
         "api": {
@@ -9726,7 +9726,7 @@
               "iso_3166_1": "BE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/be/vlg/bosa-region-flanders-nl.json.",
         "api": {
@@ -9764,7 +9764,7 @@
               "iso_3166_1": "BE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/be/wal/bosa-region-wallonia-fr.json.",
         "api": {
@@ -9803,7 +9803,7 @@
               "iso_3166_2": "US-NY"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ny/city_of_new_york.json.",
         "api": {
@@ -9842,7 +9842,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/fresno.json.",
         "api": {
@@ -9881,7 +9881,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/santa_cruz.json.",
         "api": {
@@ -9920,7 +9920,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_francisco.json.",
         "api": {
@@ -9959,7 +9959,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/los_angeles.json.",
         "api": {
@@ -9997,7 +9997,7 @@
               "iso_3166_1": "US"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ma/statewide.json.",
         "api": {
@@ -10036,7 +10036,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/manatee.json.",
         "api": {
@@ -10075,7 +10075,7 @@
               "iso_3166_2": "US-GA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ga/dekalb.json.",
         "api": {
@@ -10114,7 +10114,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/mi/oakland.json.",
         "api": {
@@ -10153,7 +10153,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/hillsborough.json.",
         "api": {
@@ -10192,7 +10192,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/bradford.json.",
         "api": {
@@ -10231,7 +10231,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/calhoun.json.",
         "api": {
@@ -10270,7 +10270,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/dixie.json.",
         "api": {
@@ -10309,7 +10309,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/escambia.json.",
         "api": {
@@ -10348,7 +10348,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/franklin.json.",
         "api": {
@@ -10387,7 +10387,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/gadsden.json.",
         "api": {
@@ -10426,7 +10426,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/gilchrist.json.",
         "api": {
@@ -10465,7 +10465,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/glades.json.",
         "api": {
@@ -10504,7 +10504,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/gulf.json.",
         "api": {
@@ -10543,7 +10543,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/hamilton.json.",
         "api": {
@@ -10582,7 +10582,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/jefferson.json.",
         "api": {
@@ -10621,7 +10621,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/lafayette.json.",
         "api": {
@@ -10660,7 +10660,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/levy.json.",
         "api": {
@@ -10699,7 +10699,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/liberty.json.",
         "api": {
@@ -10738,7 +10738,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/madison.json.",
         "api": {
@@ -10777,7 +10777,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/marion.json.",
         "api": {
@@ -10816,7 +10816,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/monroe.json.",
         "api": {
@@ -10855,7 +10855,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/okeechobee.json.",
         "api": {
@@ -10894,7 +10894,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/suwannee.json.",
         "api": {
@@ -10933,7 +10933,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/taylor.json.",
         "api": {
@@ -10972,7 +10972,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/union.json.",
         "api": {
@@ -11011,7 +11011,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/wakulla.json.",
         "api": {
@@ -11050,7 +11050,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/washington.json.",
         "api": {
@@ -11089,7 +11089,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/alachua.json.",
         "api": {
@@ -11128,7 +11128,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/baker.json.",
         "api": {
@@ -11167,7 +11167,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/bay.json.",
         "api": {
@@ -11206,7 +11206,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/brevard.json.",
         "api": {
@@ -11245,7 +11245,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/broward.json.",
         "api": {
@@ -11284,7 +11284,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/charlotte.json.",
         "api": {
@@ -11323,7 +11323,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/citrus.json.",
         "api": {
@@ -11362,7 +11362,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/clay.json.",
         "api": {
@@ -11401,7 +11401,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/collier.json.",
         "api": {
@@ -11440,7 +11440,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/columbia.json.",
         "api": {
@@ -11479,7 +11479,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/desoto.json.",
         "api": {
@@ -11518,7 +11518,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/duval.json.",
         "api": {
@@ -11557,7 +11557,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/flagler.json.",
         "api": {
@@ -11596,7 +11596,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/hardee.json.",
         "api": {
@@ -11635,7 +11635,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/hendry.json.",
         "api": {
@@ -11674,7 +11674,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/hernando.json.",
         "api": {
@@ -11713,7 +11713,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/highlands.json.",
         "api": {
@@ -11752,7 +11752,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/indian_river.json.",
         "api": {
@@ -11791,7 +11791,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/lake.json.",
         "api": {
@@ -11830,7 +11830,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/leon.json.",
         "api": {
@@ -11869,7 +11869,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/martin.json.",
         "api": {
@@ -11908,7 +11908,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/miami-dade.json.",
         "api": {
@@ -11947,7 +11947,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/nassau.json.",
         "api": {
@@ -11986,7 +11986,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/okaloosa.json.",
         "api": {
@@ -12025,7 +12025,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/osceola.json.",
         "api": {
@@ -12064,7 +12064,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/pasco.json.",
         "api": {
@@ -12103,7 +12103,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/pinellas.json.",
         "api": {
@@ -12142,7 +12142,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/polk.json.",
         "api": {
@@ -12181,7 +12181,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/putnam.json.",
         "api": {
@@ -12220,7 +12220,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/st-johns.json.",
         "api": {
@@ -12259,7 +12259,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/st-lucie.json.",
         "api": {
@@ -12298,7 +12298,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/santa_rosa.json.",
         "api": {
@@ -12337,7 +12337,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/sarasota.json.",
         "api": {
@@ -12376,7 +12376,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/seminole.json.",
         "api": {
@@ -12415,7 +12415,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/sumter.json.",
         "api": {
@@ -12454,7 +12454,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/volusia.json.",
         "api": {
@@ -12493,7 +12493,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/walton.json.",
         "api": {
@@ -12532,7 +12532,7 @@
               "iso_3166_2": "US-OR"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/or/statewide.json.",
         "api": {
@@ -12571,7 +12571,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/alameda.json.",
         "api": {
@@ -12610,7 +12610,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/alpine.json.",
         "api": {
@@ -12649,7 +12649,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/amador.json.",
         "api": {
@@ -12688,7 +12688,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/butte.json.",
         "api": {
@@ -12727,7 +12727,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/calaveras.json.",
         "api": {
@@ -12766,7 +12766,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/colusa.json.",
         "api": {
@@ -12805,7 +12805,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/contra_costa.json.",
         "api": {
@@ -12844,7 +12844,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/del_norte.json.",
         "api": {
@@ -12883,7 +12883,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/el_dorado.json.",
         "api": {
@@ -12922,7 +12922,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/glenn.json.",
         "api": {
@@ -12961,7 +12961,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/humboldt.json.",
         "api": {
@@ -13000,7 +13000,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/imperial.json.",
         "api": {
@@ -13039,7 +13039,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/inyo.json.",
         "api": {
@@ -13078,7 +13078,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/kern.json.",
         "api": {
@@ -13117,7 +13117,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/kings.json.",
         "api": {
@@ -13156,7 +13156,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/lake.json.",
         "api": {
@@ -13195,7 +13195,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/lassen.json.",
         "api": {
@@ -13234,7 +13234,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/madera.json.",
         "api": {
@@ -13273,7 +13273,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/marin.json.",
         "api": {
@@ -13312,7 +13312,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/mariposa.json.",
         "api": {
@@ -13351,7 +13351,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/mendocino.json.",
         "api": {
@@ -13390,7 +13390,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/merced.json.",
         "api": {
@@ -13429,7 +13429,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/modoc.json.",
         "api": {
@@ -13468,7 +13468,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/mono.json.",
         "api": {
@@ -13507,7 +13507,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/monterey.json.",
         "api": {
@@ -13546,7 +13546,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/napa.json.",
         "api": {
@@ -13585,7 +13585,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/nevada.json.",
         "api": {
@@ -13624,7 +13624,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/orange.json.",
         "api": {
@@ -13663,7 +13663,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/placer.json.",
         "api": {
@@ -13702,7 +13702,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/plumas.json.",
         "api": {
@@ -13741,7 +13741,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/riverside.json.",
         "api": {
@@ -13780,7 +13780,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/sacramento.json.",
         "api": {
@@ -13819,7 +13819,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_benito.json.",
         "api": {
@@ -13858,7 +13858,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_bernardino.json.",
         "api": {
@@ -13897,7 +13897,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_diego.json.",
         "api": {
@@ -13936,7 +13936,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_joaquin.json.",
         "api": {
@@ -13975,7 +13975,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_luis_obispo.json.",
         "api": {
@@ -14014,7 +14014,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/san_mateo.json.",
         "api": {
@@ -14053,7 +14053,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/santa_barbara.json.",
         "api": {
@@ -14092,7 +14092,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/santa_clara.json.",
         "api": {
@@ -14131,7 +14131,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/shasta.json.",
         "api": {
@@ -14170,7 +14170,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/siskiyou.json.",
         "api": {
@@ -14209,7 +14209,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/solano.json.",
         "api": {
@@ -14248,7 +14248,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/sonoma.json.",
         "api": {
@@ -14287,7 +14287,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/stanislaus.json.",
         "api": {
@@ -14326,7 +14326,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/sutter.json.",
         "api": {
@@ -14365,7 +14365,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/tehama.json.",
         "api": {
@@ -14404,7 +14404,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/trinity.json.",
         "api": {
@@ -14443,7 +14443,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/tulare.json.",
         "api": {
@@ -14482,7 +14482,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/tuolumne.json.",
         "api": {
@@ -14521,7 +14521,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/yolo.json.",
         "api": {
@@ -14560,7 +14560,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/yuba.json.",
         "api": {
@@ -14599,7 +14599,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/lee.json.",
         "api": {
@@ -14638,7 +14638,7 @@
               "iso_3166_2": "US-WI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/wi/waupaca.json.",
         "api": {
@@ -14677,7 +14677,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ca/sierra.json.",
         "api": {
@@ -14716,7 +14716,7 @@
               "iso_3166_2": "US-CO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/co/statewide.json.",
         "api": {
@@ -14755,7 +14755,7 @@
               "iso_3166_2": "US-MN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/mn/statewide.json.",
         "api": {
@@ -14794,7 +14794,7 @@
               "iso_3166_2": "US-PA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/pa/lackawanna.json.",
         "api": {
@@ -14833,7 +14833,7 @@
               "iso_3166_2": "US-GA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ga/clarke.json.",
         "api": {
@@ -14872,7 +14872,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/orange.json.",
         "api": {
@@ -14911,7 +14911,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/fl/palm_beach.json.",
         "api": {
@@ -14950,7 +14950,7 @@
               "iso_3166_2": "US-NV"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/nv/carson_city.json.",
         "api": {
@@ -14989,7 +14989,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/mi/allegan.json.",
         "api": {
@@ -15028,7 +15028,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/mi/muskegon.json.",
         "api": {
@@ -15067,7 +15067,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/mi/kent.json.",
         "api": {
@@ -15106,7 +15106,7 @@
               "iso_3166_2": "US-ID"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/id/ada.json.",
         "api": {
@@ -15145,7 +15145,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/adams.json.",
         "api": {
@@ -15184,7 +15184,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/alcorn.json.",
         "api": {
@@ -15223,7 +15223,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/chickasaw.json.",
         "api": {
@@ -15262,7 +15262,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/choctaw.json.",
         "api": {
@@ -15301,7 +15301,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/claiborne.json.",
         "api": {
@@ -15340,7 +15340,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/clay.json.",
         "api": {
@@ -15379,7 +15379,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/coahoma.json.",
         "api": {
@@ -15418,7 +15418,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/covington.json.",
         "api": {
@@ -15457,7 +15457,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/harrison.json.",
         "api": {
@@ -15496,7 +15496,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/itawamba.json.",
         "api": {
@@ -15535,7 +15535,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/jefferson.json.",
         "api": {
@@ -15574,7 +15574,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/jones.json.",
         "api": {
@@ -15613,7 +15613,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/lafayette.json.",
         "api": {
@@ -15652,7 +15652,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/madison.json.",
         "api": {
@@ -15691,7 +15691,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/noxubee.json.",
         "api": {
@@ -15730,7 +15730,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/oktibbeha.json.",
         "api": {
@@ -15769,7 +15769,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/pearl_river.json.",
         "api": {
@@ -15808,7 +15808,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/prentiss.json.",
         "api": {
@@ -15847,7 +15847,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/rankin.json.",
         "api": {
@@ -15886,7 +15886,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/simpson.json.",
         "api": {
@@ -15925,7 +15925,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/smith.json.",
         "api": {
@@ -15964,7 +15964,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/statewide-east.json.",
         "api": {
@@ -16003,7 +16003,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/statewide-west.json.",
         "api": {
@@ -16042,7 +16042,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/wayne.json.",
         "api": {
@@ -16081,7 +16081,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/webster.json.",
         "api": {
@@ -16120,7 +16120,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/winston.json.",
         "api": {
@@ -16159,7 +16159,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/ms/desoto.json.",
         "api": {
@@ -16198,7 +16198,7 @@
               "iso_3166_2": "BR-AC"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ac/statewide.json.",
         "api": {
@@ -16237,7 +16237,7 @@
               "iso_3166_2": "BR-AL"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/al/statewide.json.",
         "api": {
@@ -16276,7 +16276,7 @@
               "iso_3166_2": "BR-AM"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/am/statewide.json.",
         "api": {
@@ -16315,7 +16315,7 @@
               "iso_3166_2": "BR-AP"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ap/statewide.json.",
         "api": {
@@ -16354,7 +16354,7 @@
               "iso_3166_2": "BR-BA"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ba/statewide.json.",
         "api": {
@@ -16393,7 +16393,7 @@
               "iso_3166_2": "BR-CE"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ce/statewide.json.",
         "api": {
@@ -16432,7 +16432,7 @@
               "iso_3166_2": "BR-DF"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/df/statewide.json.",
         "api": {
@@ -16471,7 +16471,7 @@
               "iso_3166_2": "BR-ES"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/es/statewide.json.",
         "api": {
@@ -16510,7 +16510,7 @@
               "iso_3166_2": "BR-GO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/go/statewide.json.",
         "api": {
@@ -16549,7 +16549,7 @@
               "iso_3166_2": "BR-MA"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ma/statewide.json.",
         "api": {
@@ -16588,7 +16588,7 @@
               "iso_3166_2": "BR-MG"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/mg/statewide.json.",
         "api": {
@@ -16627,7 +16627,7 @@
               "iso_3166_2": "BR-MS"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ms/statewide.json.",
         "api": {
@@ -16666,7 +16666,7 @@
               "iso_3166_2": "BR-MT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/mt/statewide.json.",
         "api": {
@@ -16705,7 +16705,7 @@
               "iso_3166_2": "BR-PA"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/pa/statewide.json.",
         "api": {
@@ -16744,7 +16744,7 @@
               "iso_3166_2": "BR-PB"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/pb/statewide.json.",
         "api": {
@@ -16783,7 +16783,7 @@
               "iso_3166_2": "BR-PE"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/pe/statewide.json.",
         "api": {
@@ -16822,7 +16822,7 @@
               "iso_3166_2": "BR-PI"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/pi/statewide.json.",
         "api": {
@@ -16861,7 +16861,7 @@
               "iso_3166_2": "BR-PR"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/pr/statewide.json.",
         "api": {
@@ -16900,7 +16900,7 @@
               "iso_3166_2": "BR-RJ"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/rj/statewide.json.",
         "api": {
@@ -16939,7 +16939,7 @@
               "iso_3166_2": "BR-RN"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/rn/statewide.json.",
         "api": {
@@ -16978,7 +16978,7 @@
               "iso_3166_2": "BR-RO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/ro/statewide.json.",
         "api": {
@@ -17017,7 +17017,7 @@
               "iso_3166_2": "BR-RR"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/rr/statewide.json.",
         "api": {
@@ -17056,7 +17056,7 @@
               "iso_3166_2": "BR-RS"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/rs/statewide.json.",
         "api": {
@@ -17095,7 +17095,7 @@
               "iso_3166_2": "BR-SC"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/sc/statewide.json.",
         "api": {
@@ -17134,7 +17134,7 @@
               "iso_3166_2": "BR-SE"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/se/statewide.json.",
         "api": {
@@ -17173,7 +17173,7 @@
               "iso_3166_2": "BR-SP"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/sp/statewide.json.",
         "api": {
@@ -17212,7 +17212,7 @@
               "iso_3166_2": "BR-TO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/br/to/statewide.json.",
         "api": {
@@ -17251,7 +17251,7 @@
               "iso_3166_2": "US-LA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/us/la/city_of_new_orleans.json.",
         "api": {
