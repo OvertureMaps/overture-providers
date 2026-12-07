@@ -6,8 +6,6 @@
 
 [rules]
 all = "error"
-# `if x:` on an optional is the idiomatic emptiness check; requiring `is not None` guards adds noise.
-truthiness-test-of-none-union = "ignore"
 blanket-ignore-comment = "error"
 disjoint-cast = "error"
 missing-direct-dependency = "error"

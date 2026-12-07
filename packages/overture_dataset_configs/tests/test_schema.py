@@ -150,6 +150,11 @@ INVALID_CASES = [
         _set("provider", "name", ""), r"provider\.name", id="provider-name-empty"
     ),
     pytest.param(
+        _set("resources", 0, "collection", "license", "type", ""),
+        r"license\.type",
+        id="license-type-empty",
+    ),
+    pytest.param(
         _set("provider", "name", 123), r"provider\.name", id="provider-name-wrong-type"
     ),
     pytest.param(

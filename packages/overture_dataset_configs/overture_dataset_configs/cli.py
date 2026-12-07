@@ -82,17 +82,17 @@ class CliError(Exception):
     """User-facing failure: message to stderr, process exits with ``code``."""
 
     def __init__(
-        self, message: str, code: ExitCode = ExitCode.INVALID, hint: str | None = None
+        self, message: str, code: ExitCode = ExitCode.INVALID, hint: str = ""
     ) -> None:
         super().__init__(message)
         self.code = code
         self.hint = hint
 
 
-def _did_you_mean(word: str, options: Sequence[str]) -> str | None:
-    """Closest match for a mistyped *word*, formatted as a hint (or ``None``)."""
+def _did_you_mean(word: str, options: Sequence[str]) -> str:
+    """Closest match for a mistyped *word*, formatted as a hint (or ``""``)."""
     close = difflib.get_close_matches(word, options, n=1)
-    return f"did you mean '{close[0]}'?" if close else None
+    return f"did you mean '{close[0]}'?" if close else ""
 
 
 # ── output ───────────────────────────────────────────────────────────────────
@@ -295,7 +295,7 @@ def _warn_missing_license_urls(path: Path) -> None:
     dataset = validate_file(path)
     for res in dataset.resources:
         lic = res.collection.license
-        if lic and lic.type and not lic.url.primary:
+        if lic and lic.type is not None and not lic.url.primary:
             _warn(
                 f"WARN {path}: resource '{res.label}' has license '{lic.type}' "
                 f"but no license URL"
@@ -357,7 +357,7 @@ def cmd_parse(args: argparse.Namespace) -> int:
             rows.append(
                 (
                     f"{dataset.provider.label}_{res.label}",
-                    (lic.type if lic and lic.type else "") or "-",
+                    lic.type if lic and lic.type is not None else "-",
                     "yes" if lic and lic.requires_attribution else "no",
                     res.collection.coverage.description
                     or ",".join(a.iso_3166_1 for a in res.collection.coverage.areas),
@@ -385,7 +385,7 @@ def cmd_license(args: argparse.Namespace) -> int:
             hint="'--only-required-attribution' excluded every resource; "
             "drop the flag or select other datasets"
             if args.only_required_attribution
-            else None,
+            else "",
         )
 
     output = Path(args.output) if args.output else None
@@ -400,7 +400,7 @@ def cmd_license(args: argparse.Namespace) -> int:
             "nothing to render: attribution, notices and license texts are all disabled",
             ExitCode.USAGE,
         )
-    texts = None
+    texts: dict[str, str] = {}
     if not args.no_license_texts:
         spdx_ids = {
             e["license_type"]

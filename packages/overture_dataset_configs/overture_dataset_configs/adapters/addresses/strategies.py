@@ -120,7 +120,7 @@ class HttpResourceConfig(HttpSource):
     def filename(self) -> str:
         # WFS URLs have a meaningless path segment; derive filename from outputFormat.
         parsed = urlparse(self.url)
-        fmt = parse_qs(parsed.query).get("outputFormat", [None])[0]
+        fmt = parse_qs(parsed.query).get("outputFormat", [""])[0]
         if fmt:
             return f"source.{fmt.split('/')[-1].lower()}"
         path_name = parsed.path.split("/")[-1]

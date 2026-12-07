@@ -141,7 +141,7 @@ class Provider(_StrictModel):
 
 class License(_StrictModel):
     url: UrlPair
-    type: str | None = None
+    type: NonEmptyStr | None = None
     requires_attribution: bool
     text: str
     attribution: str

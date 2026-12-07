@@ -9,6 +9,8 @@ Markdown.
 from __future__ import annotations
 
 import re
+from collections.abc import Mapping
+from types import MappingProxyType
 from typing import Any
 
 from overture_dataset_configs.schema import DatasetFile
@@ -135,7 +137,7 @@ def render_markdown(
     *,
     attribution: bool = True,
     notices: bool = False,
-    license_texts: dict[str, str] | None = None,
+    license_texts: Mapping[str, str] = MappingProxyType({}),
 ) -> str:
     """Render entries as a Markdown document grouped by provider.
 
@@ -183,7 +185,7 @@ def render_text(
     *,
     attribution: bool = True,
     notices: bool = False,
-    license_texts: dict[str, str] | None = None,
+    license_texts: Mapping[str, str] = MappingProxyType({}),
 ) -> str:
     """Render entries as plain text, one block per resource.
 
