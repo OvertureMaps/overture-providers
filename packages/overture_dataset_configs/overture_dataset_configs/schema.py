@@ -172,10 +172,8 @@ _MIN_GRACE_DAYS = 7
 _GRACE_FRACTION = 0.25
 
 
-def max_age_days(frequency: str | None) -> int | None:
+def max_age_days_for(frequency: str | None) -> int | None:
     """Days a source may go without new data, or None if it has no regular schedule."""
-    if not frequency:
-        return None
     interval = FREQUENCY_INTERVAL_DAYS.get(frequency)
     if interval is None:
         return None
@@ -196,7 +194,7 @@ class RefreshSchedule(_StrictModel):
     @property
     def max_age_days(self) -> int | None:
         """Days a source may go without new data, or None for non-regular frequencies."""
-        return max_age_days(self.frequency)
+        return max_age_days_for(self.frequency)
 
 
 class Api(_StrictModel):

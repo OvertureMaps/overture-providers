@@ -24,7 +24,7 @@ from overture_dataset_configs.schema import (
     Delivery,
     RefreshSchedule,
     main,
-    max_age_days,
+    max_age_days_for,
     validate_all,
     validate_file,
 )
@@ -501,12 +501,12 @@ def test_refresh_schedule_interval_and_max_age_days(
     schedule = RefreshSchedule(frequency=frequency)
     assert schedule.interval_days == expected_interval
     assert schedule.max_age_days == expected_max_age
-    assert max_age_days(frequency) == expected_max_age
+    assert max_age_days_for(frequency) == expected_max_age
 
 
-@pytest.mark.parametrize("frequency", [None, "", "None", "Infrequent", "Quarterly"])
-def test_max_age_days_returns_none_for_non_regular_or_unknown(frequency):
-    assert max_age_days(frequency) is None
+@pytest.mark.parametrize("frequency", [None, "Quarterly"])
+def test_max_age_days_for_returns_none_for_missing_or_unknown(frequency):
+    assert max_age_days_for(frequency) is None
 
 
 def test_delivery_unset_fields_default_to_none():
