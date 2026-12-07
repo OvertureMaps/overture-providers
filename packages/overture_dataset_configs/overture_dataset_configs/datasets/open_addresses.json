@@ -16178,18 +16178,18 @@
       "name": "br/ac/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16217,18 +16217,18 @@
       "name": "br/al/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16256,18 +16256,18 @@
       "name": "br/am/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16295,18 +16295,18 @@
       "name": "br/ap/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16334,18 +16334,18 @@
       "name": "br/ba/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16373,18 +16373,18 @@
       "name": "br/ce/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16412,18 +16412,18 @@
       "name": "br/df/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16451,18 +16451,18 @@
       "name": "br/es/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16490,18 +16490,18 @@
       "name": "br/go/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16529,18 +16529,18 @@
       "name": "br/ma/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16568,18 +16568,18 @@
       "name": "br/mg/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16607,18 +16607,18 @@
       "name": "br/ms/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16646,18 +16646,18 @@
       "name": "br/mt/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16685,18 +16685,18 @@
       "name": "br/pa/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16724,18 +16724,18 @@
       "name": "br/pb/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16763,18 +16763,18 @@
       "name": "br/pe/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16802,18 +16802,18 @@
       "name": "br/pi/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16841,18 +16841,18 @@
       "name": "br/pr/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16880,18 +16880,18 @@
       "name": "br/rj/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16919,18 +16919,18 @@
       "name": "br/rn/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16958,18 +16958,18 @@
       "name": "br/ro/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -16997,18 +16997,18 @@
       "name": "br/rr/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -17036,18 +17036,18 @@
       "name": "br/rs/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -17075,18 +17075,18 @@
       "name": "br/sc/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -17114,18 +17114,18 @@
       "name": "br/se/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -17153,18 +17153,18 @@
       "name": "br/sp/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
@@ -17192,18 +17192,18 @@
       "name": "br/to/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+          "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
         },
         "license": {
           "url": {
-            "primary": "https://openaddresses.io/",
-            "archive": ""
+            "primary": "https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html",
+            "archive": "https://web.archive.org/web/2026/https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-cadastro-nacional-de-enderecos-para-fins-estatisticos.html"
           },
           "type": "LicenseRef-Proprietary",
           "requires_attribution": true,
-          "text": "License varies by source.",
-          "attribution": "OpenAddresses contributors"
+          "text": "The data is not explicitly associated with a specific license. IBGE outlines its Open Data Plan here: https://www.ibge.gov.br/np_download/novoportal/documentos_institucionais/Plano_de_Dados_Abertos_IBGE_2020_2022_1arevisao.pdf.",
+          "attribution": "Instituto Brasileiro de Geografia e Estatística"
         },
         "coverage": {
           "areas": [
