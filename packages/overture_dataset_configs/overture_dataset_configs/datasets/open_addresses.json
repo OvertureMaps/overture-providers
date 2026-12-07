@@ -13956,7 +13956,7 @@
       "collection": {
         "data_location": {
           "primary": "https://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about",
-          "archive": "https://web.archive.org/web/2025/ttps://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about"
+          "archive": "https://web.archive.org/web/2025/https://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about"
         },
         "license": {
           "url": {
