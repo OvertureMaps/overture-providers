@@ -1,13 +1,12 @@
 from __future__ import annotations
 
-from overture_dataset_configs.adapters.addresses.base import HttpSource, collection_of
+from overture_dataset_configs.adapters.addresses.base import HttpSource
 from overture_dataset_configs.adapters.addresses.cuzk import CZResourceConfig
 from overture_dataset_configs.adapters.addresses.gurs import SIResourceConfig
 from overture_dataset_configs.adapters.addresses.strategies import (
     HttpHeadProbeConfig,
     HttpResourceConfig,
     OAResourceConfig,
-    area_subdivision,
 )
 from overture_dataset_configs.adapters.addresses.us_dot_nad import SocrataResourceConfig
 from overture_dataset_configs.dataset import Dataset
@@ -50,30 +49,26 @@ def load_oa_resources(datasets: list[Dataset]) -> list[OAResourceConfig]:
     for dataset in datasets:
         if dataset.provider_label != _OA_PROVIDER:
             continue
-        collection = collection_of(dataset)
-        extras = collection.get("extras") or {}
+        collection = dataset.collection
+        extras = collection.extras or {}
+        if collection.api is None:
+            raise KeyError("api")
         # US subdivision comes from coverage.areas[0].iso_3166_2 (e.g. "US-NY" → "NY").
         # Non-US resources leave subdivision_code as None — no downstream consumer today.
-        areas = collection.get("coverage", {}).get("areas", [])
-        iso_3166_2 = area_subdivision(areas[0]) if areas else None
+        iso_3166_2 = collection.coverage.areas[0].iso_3166_2
         subdivision_code = (
             iso_3166_2.split("-", 1)[1]
             if iso_3166_2 is not None and iso_3166_2.startswith("US-")
             else None
         )
-        api = collection.get("api")
-        if api is None:
-            raise KeyError("api")
         results.append(
-            OAResourceConfig.from_dict(
-                {
-                    "source": extras["oa_batch_source"],
-                    "batch_api": api["url"],
-                    "batch_bucket": extras["batch_bucket"],
-                    "label": dataset.resource_label,
-                    "subdivision_code": subdivision_code,
-                    "dataset": dataset.resource_name,
-                }
+            OAResourceConfig(
+                source=extras["oa_batch_source"],
+                batch_api=collection.api.url,
+                batch_bucket=extras["batch_bucket"],
+                label=dataset.resource_label,
+                subdivision_code=subdivision_code,
+                dataset=dataset.resource_name,
             )
         )
     return results

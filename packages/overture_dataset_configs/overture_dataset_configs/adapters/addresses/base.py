@@ -9,13 +9,7 @@ from typing import Literal, Optional
 
 from typing_extensions import Self
 
-from overture_dataset_configs.config_types import CollectionData
 from overture_dataset_configs.dataset import Dataset
-
-
-def collection_of(dataset: Dataset) -> CollectionData:
-    """The dataset's ``collection`` section as parsed, without schema validation."""
-    return dataset.resource_data.get("collection", {})
 
 
 @dataclass(frozen=True)

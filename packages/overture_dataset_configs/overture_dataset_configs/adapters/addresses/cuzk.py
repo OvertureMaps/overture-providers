@@ -13,9 +13,7 @@ from overture_dataset_configs.adapters.addresses._versioning import date_version
 from overture_dataset_configs.adapters.addresses.base import (
     CollectPlan,
     HttpSource,
-    collection_of,
 )
-from overture_dataset_configs.config_types import CollectionData
 from overture_dataset_configs.dataset import Dataset
 
 _CZ_URL_TEMPLATE = "https://vdp.cuzk.gov.cz/vymenny_format/csv/{date}_OB_ADR_csv.zip"
@@ -33,12 +31,8 @@ class CZResourceConfig(HttpSource):
     @classmethod
     @override
     def from_dataset(cls, dataset: Dataset) -> Self:
-        return cls.from_dict(collection_of(dataset))
-
-    @classmethod
-    def from_dict(cls, d: CollectionData) -> Self:
-        dd = d.get("data_download")
-        url = dd["url"] + dd.get("endpoint", "") if dd else ""
+        dd = dataset.collection.data_download
+        url = dd.url + dd.endpoint if dd is not None else ""
         return cls(url_template=url or _CZ_URL_TEMPLATE)
 
     def _resolve(self, run_date: datetime.date | None = None) -> tuple[str, str]:
