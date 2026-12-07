@@ -31,11 +31,11 @@
         "license": {
           "url": {
             "primary": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
-            "archive": ""
+            "archive": "https://web.archive.org/web/2026/https://creativecommons.org/publicdomain/zero/1.0/deed.nl"
           },
           "type": "CC0-1.0",
           "requires_attribution": false,
-          "text": "",
+          "text": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
           "attribution": ""
         },
         "coverage": {
