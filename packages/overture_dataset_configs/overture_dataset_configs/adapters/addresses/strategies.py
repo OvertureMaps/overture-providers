@@ -117,6 +117,7 @@ class HttpResourceConfig(HttpSource):
         )
 
     @property
+    @override
     def filename(self) -> str:
         # WFS URLs have a meaningless path segment; derive filename from outputFormat.
         parsed = urlparse(self.url)
@@ -169,6 +170,7 @@ class HttpHeadProbeConfig(HttpSource):
         )
 
     @property
+    @override
     def filename(self) -> str:
         path_name = urlparse(self.download_url).path.split("/")[-1]
         return path_name if path_name else "source"

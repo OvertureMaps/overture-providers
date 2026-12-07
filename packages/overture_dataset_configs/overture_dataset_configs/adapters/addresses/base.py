@@ -47,11 +47,12 @@ class HttpSource(ABC):
     def plan(self, run_date: datetime.date) -> CollectPlan:
         """Resolve the URL and version to collect for a run on ``run_date``."""
 
+    @property
+    def filename(self) -> str:
+        """Name of the downloaded file when the URL is not a ZIP archive."""
+        return "source"
+
     def _download_plan(self, url: str, version: str) -> CollectPlan:
         # ZIP archives land as source.zip and are extracted at ingest time.
-        filename = (
-            "source.zip"
-            if url.lower().endswith(".zip")
-            else (getattr(self, "filename", None) or "source")
-        )
+        filename = "source.zip" if url.lower().endswith(".zip") else self.filename
         return CollectPlan("http_download", version, filename, url=url)

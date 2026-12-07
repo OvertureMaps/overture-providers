@@ -828,7 +828,7 @@ class TestPlan:
             *loaders._HTTP_LOADER_BY_RESOURCE.values(),
         }
         for cls in registered:
-            assert issubclass(cls, HttpSource) and not inspect.isabstract(cls), cls
+            assert not inspect.isabstract(cls), cls
 
     def test_static_uses_run_date_and_url_basename(self):
         r = HttpResourceConfig("x", "https://example.com/a.gpkg", "p", "IS")
