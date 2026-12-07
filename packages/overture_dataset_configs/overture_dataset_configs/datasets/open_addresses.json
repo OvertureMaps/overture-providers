@@ -4625,7 +4625,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-BE"
             }
           ],
           "description": ""
@@ -4663,7 +4664,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-BB"
             }
           ],
           "description": ""
@@ -4701,7 +4703,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-HH"
             }
           ],
           "description": ""
@@ -4739,7 +4742,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-HE"
             }
           ],
           "description": ""
@@ -4777,7 +4781,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-NW"
             }
           ],
           "description": ""
@@ -4815,7 +4820,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-SN"
             }
           ],
           "description": ""
@@ -4853,7 +4859,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-SH"
             }
           ],
           "description": ""
@@ -4891,7 +4898,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-TH"
             }
           ],
           "description": ""
@@ -7538,7 +7546,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-RP"
             }
           ],
           "description": ""
@@ -7576,7 +7585,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-BW"
             }
           ],
           "description": ""
@@ -7614,7 +7624,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-ST"
             }
           ],
           "description": ""
@@ -7652,7 +7663,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-HB"
             }
           ],
           "description": ""
@@ -7766,7 +7778,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-TAO"
             }
           ],
           "description": ""
@@ -7804,7 +7817,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-YUN"
             }
           ],
           "description": ""
@@ -7842,7 +7856,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-KHH"
             }
           ],
           "description": ""
@@ -7880,7 +7895,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-TXG"
             }
           ],
           "description": ""
@@ -7918,7 +7934,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-KEE"
             }
           ],
           "description": ""
@@ -7956,7 +7973,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-CHA"
             }
           ],
           "description": ""
@@ -7994,7 +8012,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-TPE"
             }
           ],
           "description": ""
@@ -8032,7 +8051,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-TNN"
             }
           ],
           "description": ""
@@ -8070,7 +8090,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-NWT"
             }
           ],
           "description": ""
@@ -8108,7 +8129,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-MIA"
             }
           ],
           "description": ""
@@ -8146,7 +8168,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-SL"
             }
           ],
           "description": ""
@@ -8963,7 +8986,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-KIN"
             }
           ],
           "description": ""
@@ -9001,7 +9025,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-PEN"
             }
           ],
           "description": ""
@@ -9039,7 +9064,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-HSZ"
             }
           ],
           "description": ""
@@ -9077,7 +9103,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-HSQ"
             }
           ],
           "description": ""
@@ -9115,7 +9142,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-PIF"
             }
           ],
           "description": ""
@@ -9153,7 +9181,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-HUA"
             }
           ],
           "description": ""
@@ -9191,7 +9220,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-CYQ"
             }
           ],
           "description": ""
@@ -9229,7 +9259,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "TW"
+              "iso_3166_1": "TW",
+              "iso_3166_2": "TW-TTT"
             }
           ],
           "description": ""
@@ -9267,7 +9298,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CA"
+              "iso_3166_1": "CA",
+              "iso_3166_2": "CA-YT"
             }
           ],
           "description": ""
@@ -9533,7 +9565,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CA"
+              "iso_3166_1": "CA",
+              "iso_3166_2": "CA-QC"
             }
           ],
           "description": ""
@@ -9571,7 +9604,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-MV"
             }
           ],
           "description": ""
@@ -9609,7 +9643,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DE"
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-NI"
             }
           ],
           "description": ""
@@ -9685,7 +9720,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "BE"
+              "iso_3166_1": "BE",
+              "iso_3166_2": "BE-BRU"
             }
           ],
           "description": ""
@@ -9723,7 +9759,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "BE"
+              "iso_3166_1": "BE",
+              "iso_3166_2": "BE-VLG"
             }
           ],
           "description": ""
@@ -9761,7 +9798,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "BE"
+              "iso_3166_1": "BE",
+              "iso_3166_2": "BE-WAL"
             }
           ],
           "description": ""
@@ -9994,7 +10032,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "US"
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-MA"
             }
           ],
           "description": ""
