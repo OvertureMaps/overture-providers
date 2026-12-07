@@ -79,6 +79,7 @@ Frequency = Literal[
     "Weekly",
     "Biweekly",
     "Monthly",
+    "Quarterly",
     "Semi-annually",
     "Annually",
     "Infrequent",

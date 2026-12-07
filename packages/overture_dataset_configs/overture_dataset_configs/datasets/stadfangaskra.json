@@ -46,6 +46,12 @@
           ],
           "description": "Iceland"
         },
+        "refresh_schedule": {
+          "frequency": "Weekly",
+          "source": "tf-data-platform",
+          "type": "continuous",
+          "month": []
+        },
         "notes": ""
       },
       "ingestion": {},
