@@ -40,7 +40,7 @@
               "iso_3166_1": "AT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -87,7 +87,7 @@
               "iso_3166_1": "AU"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Quarterly",
@@ -137,7 +137,7 @@
               "iso_3166_1": "CA"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -185,7 +185,7 @@
               "iso_3166_1": "CO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -229,7 +229,7 @@
               "iso_3166_1": "DK"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -278,7 +278,7 @@
               "iso_3166_1": "EE"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -324,7 +324,7 @@
               "iso_3166_2": "FR-01"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -369,7 +369,7 @@
               "iso_3166_2": "FR-02"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -414,7 +414,7 @@
               "iso_3166_2": "FR-03"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -459,7 +459,7 @@
               "iso_3166_2": "FR-04"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -504,7 +504,7 @@
               "iso_3166_2": "FR-05"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -549,7 +549,7 @@
               "iso_3166_2": "FR-06"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -594,7 +594,7 @@
               "iso_3166_2": "FR-07"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -639,7 +639,7 @@
               "iso_3166_2": "FR-08"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -684,7 +684,7 @@
               "iso_3166_2": "FR-09"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -729,7 +729,7 @@
               "iso_3166_2": "FR-10"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -774,7 +774,7 @@
               "iso_3166_2": "FR-11"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -819,7 +819,7 @@
               "iso_3166_2": "FR-12"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -864,7 +864,7 @@
               "iso_3166_2": "FR-13"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -909,7 +909,7 @@
               "iso_3166_2": "FR-14"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -954,7 +954,7 @@
               "iso_3166_2": "FR-15"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -999,7 +999,7 @@
               "iso_3166_2": "FR-16"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1044,7 +1044,7 @@
               "iso_3166_2": "FR-17"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1089,7 +1089,7 @@
               "iso_3166_2": "FR-18"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1134,7 +1134,7 @@
               "iso_3166_2": "FR-19"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1179,7 +1179,7 @@
               "iso_3166_2": "FR-21"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1224,7 +1224,7 @@
               "iso_3166_2": "FR-22"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1269,7 +1269,7 @@
               "iso_3166_2": "FR-23"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1314,7 +1314,7 @@
               "iso_3166_2": "FR-24"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1359,7 +1359,7 @@
               "iso_3166_2": "FR-25"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1404,7 +1404,7 @@
               "iso_3166_2": "FR-26"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1449,7 +1449,7 @@
               "iso_3166_2": "FR-27"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1494,7 +1494,7 @@
               "iso_3166_2": "FR-28"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1539,7 +1539,7 @@
               "iso_3166_2": "FR-29"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1584,7 +1584,7 @@
               "iso_3166_2": "FR-2A"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1629,7 +1629,7 @@
               "iso_3166_2": "FR-2B"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1674,7 +1674,7 @@
               "iso_3166_2": "FR-30"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1719,7 +1719,7 @@
               "iso_3166_2": "FR-31"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1764,7 +1764,7 @@
               "iso_3166_2": "FR-32"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1809,7 +1809,7 @@
               "iso_3166_2": "FR-33"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1854,7 +1854,7 @@
               "iso_3166_2": "FR-34"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1899,7 +1899,7 @@
               "iso_3166_2": "FR-35"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1944,7 +1944,7 @@
               "iso_3166_2": "FR-36"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -1989,7 +1989,7 @@
               "iso_3166_2": "FR-37"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2034,7 +2034,7 @@
               "iso_3166_2": "FR-38"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2079,7 +2079,7 @@
               "iso_3166_2": "FR-39"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2124,7 +2124,7 @@
               "iso_3166_2": "FR-40"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2169,7 +2169,7 @@
               "iso_3166_2": "FR-41"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2214,7 +2214,7 @@
               "iso_3166_2": "FR-42"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2259,7 +2259,7 @@
               "iso_3166_2": "FR-43"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2304,7 +2304,7 @@
               "iso_3166_2": "FR-44"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2349,7 +2349,7 @@
               "iso_3166_2": "FR-45"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2394,7 +2394,7 @@
               "iso_3166_2": "FR-46"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2439,7 +2439,7 @@
               "iso_3166_2": "FR-47"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2484,7 +2484,7 @@
               "iso_3166_2": "FR-48"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2529,7 +2529,7 @@
               "iso_3166_2": "FR-49"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2574,7 +2574,7 @@
               "iso_3166_2": "FR-50"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2619,7 +2619,7 @@
               "iso_3166_2": "FR-51"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2664,7 +2664,7 @@
               "iso_3166_2": "FR-52"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2709,7 +2709,7 @@
               "iso_3166_2": "FR-53"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2754,7 +2754,7 @@
               "iso_3166_2": "FR-54"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2799,7 +2799,7 @@
               "iso_3166_2": "FR-55"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2844,7 +2844,7 @@
               "iso_3166_2": "FR-56"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2889,7 +2889,7 @@
               "iso_3166_2": "FR-57"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2934,7 +2934,7 @@
               "iso_3166_2": "FR-58"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -2979,7 +2979,7 @@
               "iso_3166_2": "FR-59"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3024,7 +3024,7 @@
               "iso_3166_2": "FR-60"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3069,7 +3069,7 @@
               "iso_3166_2": "FR-61"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3114,7 +3114,7 @@
               "iso_3166_2": "FR-62"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3159,7 +3159,7 @@
               "iso_3166_2": "FR-63"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3204,7 +3204,7 @@
               "iso_3166_2": "FR-64"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3249,7 +3249,7 @@
               "iso_3166_2": "FR-65"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3294,7 +3294,7 @@
               "iso_3166_2": "FR-66"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3339,7 +3339,7 @@
               "iso_3166_2": "FR-67"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3384,7 +3384,7 @@
               "iso_3166_2": "FR-68"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3429,7 +3429,7 @@
               "iso_3166_2": "FR-69"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3474,7 +3474,7 @@
               "iso_3166_2": "FR-70"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3519,7 +3519,7 @@
               "iso_3166_2": "FR-71"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3564,7 +3564,7 @@
               "iso_3166_2": "FR-72"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3609,7 +3609,7 @@
               "iso_3166_2": "FR-73"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3654,7 +3654,7 @@
               "iso_3166_2": "FR-74"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3699,7 +3699,7 @@
               "iso_3166_2": "FR-75"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3744,7 +3744,7 @@
               "iso_3166_2": "FR-76"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3789,7 +3789,7 @@
               "iso_3166_2": "FR-77"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3834,7 +3834,7 @@
               "iso_3166_2": "FR-78"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3879,7 +3879,7 @@
               "iso_3166_2": "FR-79"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3924,7 +3924,7 @@
               "iso_3166_2": "FR-80"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -3969,7 +3969,7 @@
               "iso_3166_2": "FR-81"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4014,7 +4014,7 @@
               "iso_3166_2": "FR-82"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4059,7 +4059,7 @@
               "iso_3166_2": "FR-83"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4104,7 +4104,7 @@
               "iso_3166_2": "FR-84"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4149,7 +4149,7 @@
               "iso_3166_2": "FR-85"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4194,7 +4194,7 @@
               "iso_3166_2": "FR-86"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4239,7 +4239,7 @@
               "iso_3166_2": "FR-87"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4284,7 +4284,7 @@
               "iso_3166_2": "FR-88"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4329,7 +4329,7 @@
               "iso_3166_2": "FR-89"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4374,7 +4374,7 @@
               "iso_3166_2": "FR-90"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4419,7 +4419,7 @@
               "iso_3166_2": "FR-91"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4464,7 +4464,7 @@
               "iso_3166_2": "FR-92"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4509,7 +4509,7 @@
               "iso_3166_2": "FR-93"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4554,7 +4554,7 @@
               "iso_3166_2": "FR-94"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4599,7 +4599,7 @@
               "iso_3166_2": "FR-95"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4644,7 +4644,7 @@
               "iso_3166_2": "FR-971"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4689,7 +4689,7 @@
               "iso_3166_2": "FR-972"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4734,7 +4734,7 @@
               "iso_3166_2": "FR-973"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4779,7 +4779,7 @@
               "iso_3166_2": "FR-974"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4824,7 +4824,7 @@
               "iso_3166_2": "FR-976"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4869,7 +4869,7 @@
               "iso_3166_2": "FR-BL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4914,7 +4914,7 @@
               "iso_3166_2": "FR-MF"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -4959,7 +4959,7 @@
               "iso_3166_2": "FR-PM"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -5003,7 +5003,7 @@
               "iso_3166_1": "NC"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5047,7 +5047,7 @@
               "iso_3166_1": "PF"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5091,7 +5091,7 @@
               "iso_3166_1": "LT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5135,7 +5135,7 @@
               "iso_3166_1": "LU"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -5179,7 +5179,7 @@
               "iso_3166_1": "MX"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -5223,7 +5223,7 @@
               "iso_3166_1": "NZ"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -5267,7 +5267,7 @@
               "iso_3166_1": "CH"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -5312,7 +5312,7 @@
               "iso_3166_1": "CL"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -5357,7 +5357,7 @@
               "iso_3166_2": "DE-BE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -5402,7 +5402,7 @@
               "iso_3166_2": "DE-BB"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -5450,7 +5450,7 @@
               "iso_3166_2": "DE-HH"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Quarterly",
@@ -5500,7 +5500,7 @@
               "iso_3166_2": "DE-HE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -5550,7 +5550,7 @@
               "iso_3166_2": "DE-NW"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -5595,7 +5595,7 @@
               "iso_3166_2": "DE-SN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -5640,7 +5640,7 @@
               "iso_3166_2": "DE-SH"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -5685,7 +5685,7 @@
               "iso_3166_2": "DE-TH"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5729,7 +5729,7 @@
               "iso_3166_1": "FI"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -5778,7 +5778,7 @@
               "iso_3166_1": "HR"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -5823,7 +5823,7 @@
               "iso_3166_2": "JP-23"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5870,7 +5870,7 @@
               "iso_3166_2": "JP-05"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5917,7 +5917,7 @@
               "iso_3166_2": "JP-02"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -5964,7 +5964,7 @@
               "iso_3166_2": "JP-12"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6011,7 +6011,7 @@
               "iso_3166_2": "JP-38"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6058,7 +6058,7 @@
               "iso_3166_2": "JP-18"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6105,7 +6105,7 @@
               "iso_3166_2": "JP-40"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6152,7 +6152,7 @@
               "iso_3166_2": "JP-07"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6199,7 +6199,7 @@
               "iso_3166_2": "JP-21"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6246,7 +6246,7 @@
               "iso_3166_2": "JP-10"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6293,7 +6293,7 @@
               "iso_3166_2": "JP-34"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6340,7 +6340,7 @@
               "iso_3166_2": "JP-01"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6387,7 +6387,7 @@
               "iso_3166_2": "JP-28"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6434,7 +6434,7 @@
               "iso_3166_2": "JP-08"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6481,7 +6481,7 @@
               "iso_3166_2": "JP-17"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6528,7 +6528,7 @@
               "iso_3166_2": "JP-03"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6575,7 +6575,7 @@
               "iso_3166_2": "JP-37"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6622,7 +6622,7 @@
               "iso_3166_2": "JP-46"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6669,7 +6669,7 @@
               "iso_3166_2": "JP-14"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6716,7 +6716,7 @@
               "iso_3166_2": "JP-39"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6763,7 +6763,7 @@
               "iso_3166_2": "JP-43"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6810,7 +6810,7 @@
               "iso_3166_2": "JP-26"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6857,7 +6857,7 @@
               "iso_3166_2": "JP-24"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6904,7 +6904,7 @@
               "iso_3166_2": "JP-04"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6951,7 +6951,7 @@
               "iso_3166_2": "JP-45"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -6998,7 +6998,7 @@
               "iso_3166_2": "JP-20"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7045,7 +7045,7 @@
               "iso_3166_2": "JP-42"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7092,7 +7092,7 @@
               "iso_3166_2": "JP-29"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7139,7 +7139,7 @@
               "iso_3166_2": "JP-15"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7186,7 +7186,7 @@
               "iso_3166_2": "JP-44"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7233,7 +7233,7 @@
               "iso_3166_2": "JP-33"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7280,7 +7280,7 @@
               "iso_3166_2": "JP-47"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7327,7 +7327,7 @@
               "iso_3166_2": "JP-27"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7374,7 +7374,7 @@
               "iso_3166_2": "JP-41"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7421,7 +7421,7 @@
               "iso_3166_2": "JP-11"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7468,7 +7468,7 @@
               "iso_3166_2": "JP-25"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7515,7 +7515,7 @@
               "iso_3166_2": "JP-32"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7562,7 +7562,7 @@
               "iso_3166_2": "JP-22"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7609,7 +7609,7 @@
               "iso_3166_2": "JP-09"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7656,7 +7656,7 @@
               "iso_3166_2": "JP-36"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7703,7 +7703,7 @@
               "iso_3166_2": "JP-13"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7750,7 +7750,7 @@
               "iso_3166_2": "JP-31"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7797,7 +7797,7 @@
               "iso_3166_2": "JP-16"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7844,7 +7844,7 @@
               "iso_3166_2": "JP-30"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7891,7 +7891,7 @@
               "iso_3166_2": "JP-06"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7938,7 +7938,7 @@
               "iso_3166_2": "JP-35"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -7985,7 +7985,7 @@
               "iso_3166_2": "JP-19"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -8032,7 +8032,7 @@
               "iso_3166_2": "PL-02"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8077,7 +8077,7 @@
               "iso_3166_2": "PL-04"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8122,7 +8122,7 @@
               "iso_3166_2": "PL-10"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8167,7 +8167,7 @@
               "iso_3166_2": "PL-06"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8212,7 +8212,7 @@
               "iso_3166_2": "PL-08"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8257,7 +8257,7 @@
               "iso_3166_2": "PL-12"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8302,7 +8302,7 @@
               "iso_3166_2": "PL-14"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8347,7 +8347,7 @@
               "iso_3166_2": "PL-16"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8392,7 +8392,7 @@
               "iso_3166_2": "PL-18"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8437,7 +8437,7 @@
               "iso_3166_2": "PL-20"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8482,7 +8482,7 @@
               "iso_3166_2": "PL-22"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8527,7 +8527,7 @@
               "iso_3166_2": "PL-24"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8572,7 +8572,7 @@
               "iso_3166_2": "PL-26"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8617,7 +8617,7 @@
               "iso_3166_2": "PL-28"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8662,7 +8662,7 @@
               "iso_3166_2": "PL-30"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8707,7 +8707,7 @@
               "iso_3166_2": "PL-32"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -8751,7 +8751,7 @@
               "iso_3166_1": "SK"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -8800,7 +8800,7 @@
               "iso_3166_1": "PT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -8848,7 +8848,7 @@
               "iso_3166_2": "DE-RP"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -8893,7 +8893,7 @@
               "iso_3166_2": "DE-BW"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -8938,7 +8938,7 @@
               "iso_3166_2": "DE-ST"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -8983,7 +8983,7 @@
               "iso_3166_2": "DE-HB"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -9027,7 +9027,7 @@
               "iso_3166_1": "ES"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9076,7 +9076,7 @@
               "iso_3166_1": "LV"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -9121,7 +9121,7 @@
               "iso_3166_2": "TW-TAO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9169,7 +9169,7 @@
               "iso_3166_2": "TW-YUN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -9216,7 +9216,7 @@
               "iso_3166_2": "TW-KHH"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9264,7 +9264,7 @@
               "iso_3166_2": "TW-TXG"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9312,7 +9312,7 @@
               "iso_3166_2": "TW-KEE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9360,7 +9360,7 @@
               "iso_3166_2": "TW-CHA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -9407,7 +9407,7 @@
               "iso_3166_2": "TW-TPE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9455,7 +9455,7 @@
               "iso_3166_2": "TW-TNN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -9502,7 +9502,7 @@
               "iso_3166_2": "TW-NWT"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9550,7 +9550,7 @@
               "iso_3166_2": "TW-MIA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -9598,7 +9598,7 @@
               "iso_3166_2": "DE-SL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -9647,7 +9647,7 @@
               "iso_3166_1": "LI"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -9692,7 +9692,7 @@
               "iso_3166_2": "UY-AR"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9737,7 +9737,7 @@
               "iso_3166_2": "UY-CA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9782,7 +9782,7 @@
               "iso_3166_2": "UY-CL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9827,7 +9827,7 @@
               "iso_3166_2": "UY-CO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9872,7 +9872,7 @@
               "iso_3166_2": "UY-DU"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9917,7 +9917,7 @@
               "iso_3166_2": "UY-FS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -9962,7 +9962,7 @@
               "iso_3166_2": "UY-FD"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10007,7 +10007,7 @@
               "iso_3166_2": "UY-LA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10052,7 +10052,7 @@
               "iso_3166_2": "UY-MA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10097,7 +10097,7 @@
               "iso_3166_2": "UY-MO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10142,7 +10142,7 @@
               "iso_3166_2": "UY-PA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10187,7 +10187,7 @@
               "iso_3166_2": "UY-RN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10232,7 +10232,7 @@
               "iso_3166_2": "UY-RV"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10277,7 +10277,7 @@
               "iso_3166_2": "UY-RO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10322,7 +10322,7 @@
               "iso_3166_2": "UY-SA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10367,7 +10367,7 @@
               "iso_3166_2": "UY-SJ"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10412,7 +10412,7 @@
               "iso_3166_2": "UY-SO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10457,7 +10457,7 @@
               "iso_3166_2": "UY-TA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10502,7 +10502,7 @@
               "iso_3166_2": "UY-TT"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -10547,7 +10547,7 @@
               "iso_3166_2": "TW-KIN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10594,7 +10594,7 @@
               "iso_3166_2": "TW-PEN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10641,7 +10641,7 @@
               "iso_3166_2": "TW-HSZ"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10688,7 +10688,7 @@
               "iso_3166_2": "TW-HSQ"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10735,7 +10735,7 @@
               "iso_3166_2": "TW-PIF"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10782,7 +10782,7 @@
               "iso_3166_2": "TW-HUA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10829,7 +10829,7 @@
               "iso_3166_2": "TW-CYQ"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10876,7 +10876,7 @@
               "iso_3166_2": "TW-TTT"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -10923,7 +10923,7 @@
               "iso_3166_2": "CA-YT"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -10967,7 +10967,7 @@
               "iso_3166_1": "HK"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -11014,7 +11014,7 @@
               "iso_3166_1": "IT"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -11061,7 +11061,7 @@
               "iso_3166_1": "GL"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -11108,7 +11108,7 @@
               "iso_3166_1": "SG"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -11155,7 +11155,7 @@
               "iso_3166_1": "FO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -11199,7 +11199,7 @@
               "iso_3166_1": "RS"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -11247,7 +11247,7 @@
               "iso_3166_2": "CA-QC"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -11292,7 +11292,7 @@
               "iso_3166_2": "DE-MV"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -11342,7 +11342,7 @@
               "iso_3166_2": "DE-NI"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -11391,7 +11391,7 @@
               "iso_3166_1": "NO"
             }
           ],
-          "description": ""
+          "description": "National"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -11436,7 +11436,7 @@
               "iso_3166_2": "BE-BRU"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -11481,7 +11481,7 @@
               "iso_3166_2": "BE-VLG"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -11526,7 +11526,7 @@
               "iso_3166_2": "BE-WAL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -11571,7 +11571,7 @@
               "iso_3166_2": "US-NY"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -11616,7 +11616,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -11661,7 +11661,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -11706,7 +11706,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -11751,7 +11751,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -11796,7 +11796,7 @@
               "iso_3166_2": "US-MA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Quarterly",
@@ -11841,7 +11841,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -11886,7 +11886,7 @@
               "iso_3166_2": "US-GA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -11931,7 +11931,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -11976,7 +11976,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -12021,7 +12021,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12070,7 +12070,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12119,7 +12119,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12168,7 +12168,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12217,7 +12217,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12266,7 +12266,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12315,7 +12315,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12364,7 +12364,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12413,7 +12413,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12462,7 +12462,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12511,7 +12511,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12560,7 +12560,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12609,7 +12609,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12658,7 +12658,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12707,7 +12707,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12756,7 +12756,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12805,7 +12805,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12854,7 +12854,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12903,7 +12903,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -12952,7 +12952,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -13001,7 +13001,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -13050,7 +13050,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -13099,7 +13099,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Semi-annually",
@@ -13148,7 +13148,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -13194,7 +13194,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -13240,7 +13240,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13286,7 +13286,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13332,7 +13332,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13378,7 +13378,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -13424,7 +13424,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13470,7 +13470,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13516,7 +13516,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13562,7 +13562,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13608,7 +13608,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13654,7 +13654,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13700,7 +13700,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13746,7 +13746,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13792,7 +13792,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13838,7 +13838,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13884,7 +13884,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13930,7 +13930,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -13976,7 +13976,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14022,7 +14022,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14068,7 +14068,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14114,7 +14114,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14160,7 +14160,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14206,7 +14206,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -14252,7 +14252,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14298,7 +14298,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14344,7 +14344,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14390,7 +14390,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14436,7 +14436,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14482,7 +14482,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14528,7 +14528,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14574,7 +14574,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14620,7 +14620,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14666,7 +14666,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -14712,7 +14712,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14758,7 +14758,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14804,7 +14804,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -14850,7 +14850,7 @@
               "iso_3166_2": "US-OR"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Quarterly",
@@ -14895,7 +14895,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -14940,7 +14940,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -14985,7 +14985,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15030,7 +15030,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15075,7 +15075,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15120,7 +15120,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15165,7 +15165,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -15210,7 +15210,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15255,7 +15255,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15300,7 +15300,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15345,7 +15345,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15390,7 +15390,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15435,7 +15435,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15480,7 +15480,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15525,7 +15525,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15570,7 +15570,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15615,7 +15615,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15660,7 +15660,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15705,7 +15705,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15750,7 +15750,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15795,7 +15795,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15840,7 +15840,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15885,7 +15885,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15930,7 +15930,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -15975,7 +15975,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16020,7 +16020,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16065,7 +16065,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16110,7 +16110,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16155,7 +16155,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16200,7 +16200,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -16248,7 +16248,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16293,7 +16293,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16338,7 +16338,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16383,7 +16383,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16428,7 +16428,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16473,7 +16473,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16518,7 +16518,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16563,7 +16563,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16608,7 +16608,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16653,7 +16653,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16698,7 +16698,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16743,7 +16743,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16788,7 +16788,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16833,7 +16833,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16878,7 +16878,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16923,7 +16923,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -16968,7 +16968,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17013,7 +17013,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17058,7 +17058,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17103,7 +17103,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17148,7 +17148,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17193,7 +17193,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17238,7 +17238,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17283,7 +17283,7 @@
               "iso_3166_2": "US-WI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -17328,7 +17328,7 @@
               "iso_3166_2": "US-CA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -17375,7 +17375,7 @@
               "iso_3166_2": "US-CO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -17420,7 +17420,7 @@
               "iso_3166_2": "US-MN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17465,7 +17465,7 @@
               "iso_3166_2": "US-PA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -17510,7 +17510,7 @@
               "iso_3166_2": "US-GA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Annually",
@@ -17555,7 +17555,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Quarterly",
@@ -17600,7 +17600,7 @@
               "iso_3166_2": "US-FL"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -17645,7 +17645,7 @@
               "iso_3166_2": "US-NV"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Quarterly",
@@ -17690,7 +17690,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17735,7 +17735,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Monthly",
@@ -17780,7 +17780,7 @@
               "iso_3166_2": "US-MI"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17825,7 +17825,7 @@
               "iso_3166_2": "US-ID"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Daily",
@@ -17870,7 +17870,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17915,7 +17915,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -17960,7 +17960,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18005,7 +18005,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18050,7 +18050,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18095,7 +18095,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18140,7 +18140,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18185,7 +18185,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18230,7 +18230,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18275,7 +18275,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18320,7 +18320,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18365,7 +18365,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18410,7 +18410,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18455,7 +18455,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18500,7 +18500,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18545,7 +18545,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18590,7 +18590,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18635,7 +18635,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18680,7 +18680,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18725,7 +18725,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18770,7 +18770,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18815,7 +18815,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18860,7 +18860,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18905,7 +18905,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18950,7 +18950,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -18995,7 +18995,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "",
@@ -19040,7 +19040,7 @@
               "iso_3166_2": "US-MS"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
@@ -19085,7 +19085,7 @@
               "iso_3166_2": "BR-AC"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19130,7 +19130,7 @@
               "iso_3166_2": "BR-AL"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19175,7 +19175,7 @@
               "iso_3166_2": "BR-AM"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19220,7 +19220,7 @@
               "iso_3166_2": "BR-AP"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19265,7 +19265,7 @@
               "iso_3166_2": "BR-BA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19310,7 +19310,7 @@
               "iso_3166_2": "BR-CE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19355,7 +19355,7 @@
               "iso_3166_2": "BR-DF"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19400,7 +19400,7 @@
               "iso_3166_2": "BR-ES"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19445,7 +19445,7 @@
               "iso_3166_2": "BR-GO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19490,7 +19490,7 @@
               "iso_3166_2": "BR-MA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19535,7 +19535,7 @@
               "iso_3166_2": "BR-MG"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19580,7 +19580,7 @@
               "iso_3166_2": "BR-MS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19625,7 +19625,7 @@
               "iso_3166_2": "BR-MT"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19670,7 +19670,7 @@
               "iso_3166_2": "BR-PA"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19715,7 +19715,7 @@
               "iso_3166_2": "BR-PB"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19760,7 +19760,7 @@
               "iso_3166_2": "BR-PE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19805,7 +19805,7 @@
               "iso_3166_2": "BR-PI"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19850,7 +19850,7 @@
               "iso_3166_2": "BR-PR"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19895,7 +19895,7 @@
               "iso_3166_2": "BR-RJ"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19940,7 +19940,7 @@
               "iso_3166_2": "BR-RN"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -19985,7 +19985,7 @@
               "iso_3166_2": "BR-RO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20030,7 +20030,7 @@
               "iso_3166_2": "BR-RR"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20075,7 +20075,7 @@
               "iso_3166_2": "BR-RS"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20120,7 +20120,7 @@
               "iso_3166_2": "BR-SC"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20165,7 +20165,7 @@
               "iso_3166_2": "BR-SE"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20210,7 +20210,7 @@
               "iso_3166_2": "BR-SP"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20255,7 +20255,7 @@
               "iso_3166_2": "BR-TO"
             }
           ],
-          "description": ""
+          "description": "Regional"
         },
         "refresh_schedule": {
           "frequency": "Infrequent",
@@ -20300,7 +20300,7 @@
               "iso_3166_2": "US-LA"
             }
           ],
-          "description": ""
+          "description": "Local"
         },
         "refresh_schedule": {
           "frequency": "Weekly",
