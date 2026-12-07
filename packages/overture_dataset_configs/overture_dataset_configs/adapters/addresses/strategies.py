@@ -4,22 +4,21 @@ from __future__ import annotations
 
 import datetime
 from typing import Optional
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import parse_qs, urlparse
 
 import requests
-from typing_extensions import override
 from overture_core.versioning import parse_http_last_modified_version
+from typing_extensions import Self, override
 
-from overture_dataset_configs.adapters.addresses.base import (
-    CollectPlan,
-    HttpSource,
+from overture_dataset_configs._json import (
     JsonObject,
     optional_str,
     optional_str_list,
     require_str,
 )
-
 from overture_dataset_configs.adapters.addresses._versioning import date_version
+from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.dataset import Dataset
 
 
 class OAResourceConfig:
@@ -65,6 +64,21 @@ class OAResourceConfig:
         return self._subdivision_code
 
 
+def _coverage_ids(dataset: Dataset) -> tuple[str, str | None]:
+    """The first coverage area's ISO 3166-1 country and optional ISO 3166-2 subdivision."""
+    areas = dataset.coverage.get("areas", [])
+    if not areas:
+        raise ValueError(f"No coverage area for dataset '{dataset.dataset_id}'")
+    area = areas[0]
+    country = require_str(area, "iso_3166_1")
+    subdivision = area.get("iso_3166_2")
+    # The schema types iso_3166_2 as a string; a list from an
+    # unvalidated config yields its first entry.
+    if isinstance(subdivision, list):
+        subdivision = subdivision[0] if subdivision else None
+    return country, str(subdivision) if subdivision else None
+
+
 class HttpResourceConfig(HttpSource):
     def __init__(
         self,
@@ -81,7 +95,19 @@ class HttpResourceConfig(HttpSource):
         self.subdivision = subdivision
 
     @classmethod
-    def from_dict(cls, d: JsonObject) -> "HttpResourceConfig":
+    @override
+    def from_dataset(cls, dataset: Dataset) -> Self:
+        country, subdivision = _coverage_ids(dataset)
+        return cls(
+            name=dataset.resource_label,
+            url=dataset.download_url,
+            provider=dataset.provider_label,
+            country=country,
+            subdivision=subdivision,
+        )
+
+    @classmethod
+    def from_dict(cls, d: JsonObject) -> Self:
         return cls(
             name=require_str(d, "name"),
             url=require_str(d, "url"),
@@ -95,7 +121,7 @@ class HttpResourceConfig(HttpSource):
         # WFS URLs have a meaningless path segment; derive filename from outputFormat.
         parsed = urlparse(self.url)
         fmt = parse_qs(parsed.query).get("outputFormat", [None])[0]
-        if fmt is not None and fmt:
+        if fmt:
             return f"source.{fmt.split('/')[-1].lower()}"
         path_name = parsed.path.split("/")[-1]
         return path_name if path_name else "source"
@@ -129,6 +155,18 @@ class HttpHeadProbeConfig(HttpSource):
         self.country = country
         self.download_url = download_url
         self.subdivision = subdivision
+
+    @classmethod
+    @override
+    def from_dataset(cls, dataset: Dataset) -> Self:
+        country, subdivision = _coverage_ids(dataset)
+        return cls(
+            name=dataset.resource_label,
+            provider=dataset.provider_label,
+            country=country,
+            download_url=dataset.download_url,
+            subdivision=subdivision,
+        )
 
     @property
     def filename(self) -> str:

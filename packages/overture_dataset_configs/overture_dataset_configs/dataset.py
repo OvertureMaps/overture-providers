@@ -49,10 +49,16 @@ import copy
 import json
 import logging
 from pathlib import Path
-from typing import Any, cast
+from typing import Any
 
 from typing_extensions import override
 
+from overture_dataset_configs._json import (
+    optional_object,
+    optional_str,
+    optional_str_dict,
+    require_str,
+)
 from overture_dataset_configs.schema import THEMES
 
 log = logging.getLogger(__name__)
@@ -320,27 +326,27 @@ class Dataset:
     @property
     def provider_label(self) -> str:
         """Short provider label used in file naming (e.g. ``"osm"``)."""
-        return cast("str", self._provider["label"])
+        return require_str(self._provider, "label")
 
     @property
     def provider_name(self) -> str:
         """Human-readable provider name (e.g. ``"OpenStreetMap"``)."""
-        return cast("str", self._provider["name"])
+        return require_str(self._provider, "name")
 
     @property
     def provider_url(self) -> dict[str, str]:
         """Provider URLs (primary and archive)."""
-        return cast("dict[str, str]", self._provider["url"])
+        return optional_str_dict(self._provider, "url")
 
     @property
     def resource_label(self) -> str:
         """Resource label (snake_case) within the provider (e.g. ``"planet"``)."""
-        return cast("str", self._resource_data["label"])
+        return require_str(self._resource_data, "label")
 
     @property
     def resource_name(self) -> str:
         """Human-readable resource name (e.g. ``"Microsoft ML Buildings"``)."""
-        return cast("str", self._resource_data["name"])
+        return require_str(self._resource_data, "name")
 
     @property
     def themes(self) -> list[str]:
@@ -398,7 +404,7 @@ class Dataset:
     @property
     def license_type(self) -> str:
         """SPDX license identifier (e.g. ``"ODbL-1.0"``)."""
-        return cast("str", self.license.get("type", ""))
+        return optional_str(self.license, "type") or ""
 
     @property
     def coverage(self) -> dict[str, Any]:
@@ -408,12 +414,12 @@ class Dataset:
     @property
     def data_location(self) -> dict[str, str]:
         """Data location URLs from the collection section."""
-        return cast("dict[str, str]", self.collection.get("data_location", {}))
+        return optional_str_dict(self.collection, "data_location")
 
     @property
     def refresh_schedule(self) -> dict[str, str]:
         """Refresh schedule from the collection section."""
-        return cast("dict[str, str]", self.collection.get("refresh_schedule", {}))
+        return optional_str_dict(self.collection, "refresh_schedule")
 
     @property
     def delivery(self) -> dict[str, Any]:
@@ -429,16 +435,15 @@ class Dataset:
     @property
     def download_url(self) -> str:
         """Full download URL (``url`` + ``endpoint``) from ``collection.data_download``."""
-        dd = self.collection.get("data_download")
+        dd = optional_object(self.collection, "data_download")
         if not dd:
             raise ValueError(f"No data_download entry for dataset '{self._dataset_id}'")
-        return cast("str", dd["url"]) + cast("str", dd.get("endpoint", ""))
+        return require_str(dd, "url") + (optional_str(dd, "endpoint") or "")
 
     @property
     def download_region(self) -> str | None:
         """AWS region of the ``s3`` download bucket, or None if unspecified."""
-        dd = self.collection.get("data_download") or {}
-        return cast("str | None", dd.get("region"))
+        return optional_str(optional_object(self.collection, "data_download"), "region")
 
     # ------------------------------------------------------------------
     # Dunder methods

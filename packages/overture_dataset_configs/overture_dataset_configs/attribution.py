@@ -71,9 +71,15 @@ def entries_from_file(
 
 
 def _display_name(entry: dict[str, Any]) -> str:
-    if entry.get("requires_attribution") and entry.get("attribution"):
-        return str(entry["attribution"])
-    return str(entry.get("resource_name", ""))
+    attribution = entry.get("attribution")
+    if (
+        entry.get("requires_attribution")
+        and isinstance(attribution, str)
+        and attribution
+    ):
+        return attribution
+    name = entry.get("resource_name")
+    return name if isinstance(name, str) else ""
 
 
 def render_attribution_bullet(entry: dict[str, Any]) -> str:
@@ -161,7 +167,7 @@ def render_markdown(
         for heading, text in notice_items:
             lines += [f"### {heading}", "", text, ""]
         lines.pop()
-    if license_texts is not None and len(license_texts) > 0:
+    if license_texts:
         if len(lines) > 2:
             lines.append("")
         lines += ["## License Texts", ""]
@@ -207,7 +213,7 @@ def render_text(
         blocks += ["", "Notices", "-------"]
         for heading, text in notice_items:
             blocks += ["", heading, "", _plain_links(text)]
-    if license_texts is not None and len(license_texts) > 0:
+    if license_texts:
         blocks += ["", "License Texts", "-------------"]
         for spdx_id, text in license_texts.items():
             blocks += ["", spdx_id, "", text]

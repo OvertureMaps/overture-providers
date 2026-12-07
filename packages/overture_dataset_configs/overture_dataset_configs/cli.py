@@ -101,20 +101,13 @@ def _did_you_mean(word: str, options: Sequence[str]) -> str | None:
 
 
 def _console(*, stderr: bool = False, mode: str = "auto") -> Console:
-    if mode == "always":
-        return Console(
-            stderr=stderr,
-            highlight=True,
-            markup=False,
-            soft_wrap=True,
-            force_terminal=True,
-            no_color=False,
-        )
     return Console(
         stderr=stderr,
         highlight=True,
         markup=False,
         soft_wrap=True,
+        force_terminal=True if mode == "always" else None,
+        no_color=False if mode == "always" else None,
         color_system=None if mode == "never" else "auto",
     )
 
@@ -302,12 +295,7 @@ def _warn_missing_license_urls(path: Path) -> None:
     dataset = validate_file(path)
     for res in dataset.resources:
         lic = res.collection.license
-        if (
-            lic is not None
-            and lic.type is not None
-            and lic.type != ""
-            and not lic.url.primary
-        ):
+        if lic and lic.type and not lic.url.primary:
             _warn(
                 f"WARN {path}: resource '{res.label}' has license '{lic.type}' "
                 f"but no license URL"
@@ -369,9 +357,8 @@ def cmd_parse(args: argparse.Namespace) -> int:
             rows.append(
                 (
                     f"{dataset.provider.label}_{res.label}",
-                    (lic.type if lic is not None and lic.type is not None else "")
-                    or "-",
-                    "yes" if lic is not None and lic.requires_attribution else "no",
+                    (lic.type if lic and lic.type else "") or "-",
+                    "yes" if lic and lic.requires_attribution else "no",
                     res.collection.coverage.description
                     or ",".join(a.iso_3166_1 for a in res.collection.coverage.areas),
                     f"{dd.url}{dd.endpoint}" if dd else "-",
@@ -791,7 +778,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         return int(args.func(args))
     except CliError as exc:
         _fail(f"{PROG}: error: {exc}")
-        if exc.hint is not None and exc.hint:
+        if exc.hint:
             _hint(exc.hint)
         return int(exc.code)
 

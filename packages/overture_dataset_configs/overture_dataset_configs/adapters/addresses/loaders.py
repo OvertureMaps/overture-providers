@@ -77,47 +77,8 @@ def load_http_resources(
     datasets: list[Dataset],
 ) -> list[HttpSource]:
     """Build HTTP resource configs from datasets, dispatching by provider and resource label."""
-    results: list[HttpSource] = []
-    for dataset in datasets:
-        cls = _http_loader_for(dataset)
-        if cls is None:
-            continue
-
-        if cls in (HttpResourceConfig, HttpHeadProbeConfig):
-            areas = dataset.coverage.get("areas", [])
-            if not areas:
-                raise ValueError(f"No coverage area for dataset '{dataset.dataset_id}'")
-            country = str(areas[0]["iso_3166_1"])
-            iso_3166_2 = areas[0].get("iso_3166_2")
-            # The schema types iso_3166_2 as a string; a list from an
-            # unvalidated config yields its first entry.
-            if isinstance(iso_3166_2, list):
-                iso_3166_2 = iso_3166_2[0] if iso_3166_2 else None
-            subdivision = str(iso_3166_2) if iso_3166_2 else None
-            if cls is HttpResourceConfig:
-                results.append(
-                    HttpResourceConfig(
-                        name=dataset.resource_label,
-                        url=dataset.download_url,
-                        provider=dataset.provider_label,
-                        country=country,
-                        subdivision=subdivision,
-                    )
-                )
-            else:
-                results.append(
-                    HttpHeadProbeConfig(
-                        name=dataset.resource_label,
-                        provider=dataset.provider_label,
-                        country=country,
-                        download_url=dataset.download_url,
-                        subdivision=subdivision,
-                    )
-                )
-        elif issubclass(
-            cls, (CZResourceConfig, SIResourceConfig, SocrataResourceConfig)
-        ):
-            results.append(cls.from_dict(dataset.collection))
-        else:
-            raise TypeError(f"No dict loader for {cls.__name__}")
-    return results
+    return [
+        loader.from_dataset(dataset)
+        for dataset in datasets
+        if (loader := _http_loader_for(dataset)) is not None
+    ]

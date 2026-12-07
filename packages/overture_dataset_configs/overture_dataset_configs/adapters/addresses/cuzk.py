@@ -5,18 +5,13 @@ from __future__ import annotations
 import datetime
 
 import requests
-from typing_extensions import override
 from overture_core.versioning import parse_http_last_modified_version
+from typing_extensions import Self, override
 
-from overture_dataset_configs.adapters.addresses.base import (
-    CollectPlan,
-    HttpSource,
-    JsonObject,
-    optional_object,
-    optional_str,
-)
-
+from overture_dataset_configs._json import JsonObject, optional_object, optional_str
 from overture_dataset_configs.adapters.addresses._versioning import date_version
+from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.dataset import Dataset
 
 _CZ_URL_TEMPLATE = "https://vdp.cuzk.gov.cz/vymenny_format/csv/{date}_OB_ADR_csv.zip"
 
@@ -31,7 +26,12 @@ class CZResourceConfig(HttpSource):
         self.url_template = url_template
 
     @classmethod
-    def from_dict(cls, d: JsonObject) -> "CZResourceConfig":
+    @override
+    def from_dataset(cls, dataset: Dataset) -> Self:
+        return cls.from_dict(dataset.collection)
+
+    @classmethod
+    def from_dict(cls, d: JsonObject) -> Self:
         dd = optional_object(d, "data_download")
         return cls(
             url_template=(
