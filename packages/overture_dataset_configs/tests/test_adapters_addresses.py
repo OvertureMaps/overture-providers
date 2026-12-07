@@ -6,6 +6,7 @@ from typing import Any, TypeVar
 from unittest.mock import MagicMock, patch
 
 import pytest
+from typing_extensions import override
 from requests.exceptions import HTTPError
 
 from overture_dataset_configs.adapters.addresses.collect import fetch_all_oa_jobs
@@ -833,6 +834,17 @@ class TestPlan:
         }
         for cls in registered:
             assert not inspect.isabstract(cls), cls
+            assert "from_dataset" in vars(cls), cls
+
+    def test_plan_only_subclass_is_instantiable_without_from_dataset(self):
+        class PlanOnly(HttpSource):
+            @override
+            def plan(self, run_date: datetime.date) -> CollectPlan:
+                return CollectPlan("http_download", "v", "f", url="https://x")
+
+        assert PlanOnly().plan(_RUN_DATE).url == "https://x"
+        with pytest.raises(NotImplementedError, match="PlanOnly"):
+            PlanOnly.from_dataset(Dataset.from_name("us_dot", "nad"))
 
     def test_static_uses_run_date_and_url_basename(self):
         r = HttpResourceConfig("x", "https://example.com/a.gpkg", "p", "IS")

@@ -39,9 +39,13 @@ class HttpSource(ABC):
     name: str
 
     @classmethod
-    @abstractmethod
     def from_dataset(cls, dataset: Dataset) -> Self:
-        """Build this source from a dataset config."""
+        """Build this source from a dataset config.
+
+        Sources registered in ``loaders`` override this; a subclass that only
+        implements ``plan`` can still be instantiated directly.
+        """
+        raise NotImplementedError(f"{cls.__name__} does not build from a dataset")
 
     @abstractmethod
     def plan(self, run_date: datetime.date) -> CollectPlan:
