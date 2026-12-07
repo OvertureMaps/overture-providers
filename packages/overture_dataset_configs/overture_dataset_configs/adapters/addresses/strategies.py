@@ -3,14 +3,21 @@
 from __future__ import annotations
 
 import datetime
-from typing import Any, Optional
+from typing import Optional
 from urllib.parse import urlparse, parse_qs
 
 import requests
 from typing_extensions import override
 from overture_core.versioning import parse_http_last_modified_version
 
-from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.adapters.addresses.base import (
+    CollectPlan,
+    HttpSource,
+    JsonObject,
+    optional_str,
+    optional_str_list,
+    require_str,
+)
 
 from overture_dataset_configs.adapters.addresses._versioning import date_version
 
@@ -37,16 +44,16 @@ class OAResourceConfig:
         self.dataset = dataset
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "OAResourceConfig":
+    def from_dict(cls, d: JsonObject) -> "OAResourceConfig":
         return cls(
-            source=d["source"],
-            batch_api=d["batch_api"],
-            batch_bucket=d["batch_bucket"],
-            label=d.get("label"),
-            handler=d.get("handler"),
-            subdivision_code=d.get("subdivision_code"),
-            address_level_fields=d.get("address_level_fields", []),
-            dataset=d.get("dataset"),
+            source=require_str(d, "source"),
+            batch_api=require_str(d, "batch_api"),
+            batch_bucket=require_str(d, "batch_bucket"),
+            label=optional_str(d, "label"),
+            handler=optional_str(d, "handler"),
+            subdivision_code=optional_str(d, "subdivision_code"),
+            address_level_fields=optional_str_list(d, "address_level_fields"),
+            dataset=optional_str(d, "dataset"),
         )
 
     @property
@@ -74,13 +81,13 @@ class HttpResourceConfig(HttpSource):
         self.subdivision = subdivision
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "HttpResourceConfig":
+    def from_dict(cls, d: JsonObject) -> "HttpResourceConfig":
         return cls(
-            name=d["name"],
-            url=d["url"],
-            provider=d["provider"],
-            country=d["country"],
-            subdivision=d.get("subdivision"),
+            name=require_str(d, "name"),
+            url=require_str(d, "url"),
+            provider=require_str(d, "provider"),
+            country=require_str(d, "country"),
+            subdivision=optional_str(d, "subdivision"),
         )
 
     @property
@@ -96,7 +103,7 @@ class HttpResourceConfig(HttpSource):
     def resolve_url(self) -> str:
         return self.url
 
-    def resolve_version(self, context: dict[str, Any]) -> str:
+    def resolve_version(self, context: JsonObject) -> str:
         return str(context["ds"])
 
     @override

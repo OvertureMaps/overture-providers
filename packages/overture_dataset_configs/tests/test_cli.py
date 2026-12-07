@@ -1,7 +1,7 @@
 """Tests for the ``overture-datasets`` CLI."""
 
+import argparse
 import json
-from typing import Any, cast
 
 import pytest
 from rich.style import Style
@@ -554,8 +554,10 @@ class TestMenu:
 
     def test_menu_covers_every_command(self):
         parser = cli.build_parser()
-        subparsers = cast("Any", parser._subparsers)
-        top = {a.dest for a in subparsers._group_actions[0]._choices_actions}
+        subparsers = next(
+            a for a in parser._actions if isinstance(a, argparse._SubParsersAction)
+        )
+        top = {a.dest for a in subparsers._choices_actions}
         assert top <= {name.split()[0] for name, _summary in cli.MENU}
 
     def test_banner_shown_with_color_always(self, capsys):

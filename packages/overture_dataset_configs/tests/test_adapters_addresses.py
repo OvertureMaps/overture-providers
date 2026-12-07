@@ -947,3 +947,19 @@ def test_socrata_null_api_uses_default_endpoint():
         {"data_download": {"type": "http", "url": "https://example.com/x"}, "api": None}
     )
     assert cfg.socrata_api == "https://data.transportation.gov/api/views/fc2s-wawr.json"
+
+
+class TestConfigFieldValidation:
+    def test_non_string_field_rejected(self):
+        with pytest.raises(TypeError, match="must be a string"):
+            HttpResourceConfig.from_dict(
+                {"name": "n", "url": 1, "provider": "p", "country": "NL"}
+            )
+
+    def test_non_list_address_level_fields_rejected(self):
+        with pytest.raises(TypeError, match="list of strings"):
+            _oa_from_dict(source="at/countrywide", address_level_fields="street")
+
+    def test_non_object_section_rejected(self):
+        with pytest.raises(TypeError, match="must be an object"):
+            SIResourceConfig.from_dict({"data_download": "https://example.com"})

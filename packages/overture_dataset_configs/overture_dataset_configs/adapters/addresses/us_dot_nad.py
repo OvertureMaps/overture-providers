@@ -3,13 +3,19 @@
 from __future__ import annotations
 
 import datetime
-from typing import Any
 
 import requests
 from typing_extensions import override
 
 from overture_dataset_configs.adapters.addresses._versioning import date_version
-from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.adapters.addresses.base import (
+    CollectPlan,
+    HttpSource,
+    JsonObject,
+    optional_object,
+    optional_str,
+    require_str,
+)
 
 _NAD_SOCRATA_API = "https://data.transportation.gov/api/views/fc2s-wawr.json"
 
@@ -32,11 +38,12 @@ class SocrataResourceConfig(HttpSource):
         self.socrata_api = socrata_api
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "SocrataResourceConfig":
-        dd = d["data_download"]
+    def from_dict(cls, d: JsonObject) -> "SocrataResourceConfig":
+        dd = optional_object(d, "data_download")
         return cls(
-            download_url=dd["url"] + dd.get("endpoint", ""),
-            socrata_api=(d.get("api") or {}).get("url", _NAD_SOCRATA_API),
+            download_url=require_str(dd, "url") + (optional_str(dd, "endpoint") or ""),
+            socrata_api=optional_str(optional_object(d, "api"), "url")
+            or _NAD_SOCRATA_API,
         )
 
     def _resolve(self) -> tuple[str, str]:
