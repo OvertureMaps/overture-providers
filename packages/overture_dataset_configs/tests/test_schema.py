@@ -218,7 +218,7 @@ INVALID_CASES = [
     ),
     # refresh_schedule enums and month bounds
     pytest.param(
-        _col("refresh_schedule", "frequency", "Quarterly"),
+        _col("refresh_schedule", "frequency", "Hourly"),
         "frequency",
         id="frequency-not-in-enum",
     ),
