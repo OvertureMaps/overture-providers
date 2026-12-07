@@ -15,10 +15,13 @@ Run as a script to validate specific files:
 from __future__ import annotations
 
 import json
+import math
 import re
 import sys
+from collections.abc import Mapping
 from functools import cache
 from pathlib import Path
+from types import MappingProxyType
 from typing import Annotated, Any, Literal, get_args
 
 import botocore
@@ -151,11 +154,49 @@ class Coverage(_StrictModel):
     description: str
 
 
+# Nominal refresh interval in days per regular `RefreshSchedule.frequency`.
+# Non-regular frequencies ("", "None", "Infrequent") are omitted.
+FREQUENCY_INTERVAL_DAYS: Mapping[str, int] = MappingProxyType(
+    {
+        "Daily": 1,
+        "Weekly": 7,
+        "Biweekly": 14,
+        "Monthly": 31,
+        "Semi-annually": 183,
+        "Annually": 366,
+    }
+)
+# Slack between the expected interval and flagging a source as late: the larger
+# of a week or a quarter of the interval.
+_MIN_GRACE_DAYS = 7
+_GRACE_FRACTION = 0.25
+
+
+def max_age_days(frequency: str | None) -> int | None:
+    """Days a source may go without new data, or None if it has no regular schedule."""
+    if not frequency:
+        return None
+    interval = FREQUENCY_INTERVAL_DAYS.get(frequency)
+    if interval is None:
+        return None
+    return interval + max(_MIN_GRACE_DAYS, math.ceil(interval * _GRACE_FRACTION))
+
+
 class RefreshSchedule(_StrictModel):
     frequency: Frequency
     source: str | None = None
     type: Literal["continuous", "manual"] | None = None
     month: list[Month] | None = None
+
+    @property
+    def interval_days(self) -> int | None:
+        """Nominal refresh interval in days, or None for non-regular frequencies."""
+        return FREQUENCY_INTERVAL_DAYS.get(self.frequency)
+
+    @property
+    def max_age_days(self) -> int | None:
+        """Days a source may go without new data, or None for non-regular frequencies."""
+        return max_age_days(self.frequency)
 
 
 class Api(_StrictModel):

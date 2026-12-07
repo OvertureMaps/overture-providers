@@ -18,11 +18,13 @@ from overture_dataset_configs.schema import (
     DELIVERY_METHODS,
     DELIVERY_TRIGGERS,
     FREQUENCIES,
+    FREQUENCY_INTERVAL_DAYS,
     THEMES,
     DataDownload,
     Delivery,
     RefreshSchedule,
     main,
+    max_age_days,
     validate_all,
     validate_file,
 )
@@ -472,6 +474,39 @@ def test_accepts_every_format():
 @pytest.mark.parametrize("frequency", FREQUENCIES)
 def test_accepts_every_frequency(frequency):
     assert RefreshSchedule(frequency=frequency).frequency == frequency
+
+
+def test_every_regular_frequency_has_interval():
+    non_regular = {"", "None", "Infrequent"}
+    assert set(FREQUENCY_INTERVAL_DAYS) == set(FREQUENCIES) - non_regular
+
+
+@pytest.mark.parametrize(
+    "frequency, expected_interval, expected_max_age",
+    [
+        ("Daily", 1, 8),
+        ("Weekly", 7, 14),
+        ("Biweekly", 14, 21),
+        ("Monthly", 31, 39),
+        ("Semi-annually", 183, 229),
+        ("Annually", 366, 458),
+        ("", None, None),
+        ("None", None, None),
+        ("Infrequent", None, None),
+    ],
+)
+def test_refresh_schedule_interval_and_max_age_days(
+    frequency, expected_interval, expected_max_age
+):
+    schedule = RefreshSchedule(frequency=frequency)
+    assert schedule.interval_days == expected_interval
+    assert schedule.max_age_days == expected_max_age
+    assert max_age_days(frequency) == expected_max_age
+
+
+@pytest.mark.parametrize("frequency", [None, "", "None", "Infrequent", "Quarterly"])
+def test_max_age_days_returns_none_for_non_regular_or_unknown(frequency):
+    assert max_age_days(frequency) is None
 
 
 def test_delivery_unset_fields_default_to_none():
