@@ -310,8 +310,13 @@
             "refresh_schedule": {
                 "frequency": "Daily",
                 "source": "OpenAddresses",
-                "type": "continuous",
-                "month": []
+                "type": "manual",
+                "month": [
+                    1,
+                    4,
+                    7,
+                    10
+                ]
             },
             "known_issues": "",
             "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/dk/countrywide.json. DAWA was retired (HTTP 410); DAR is now distributed by Datafordeler as weekly per-entity total downloads (Adresse, Husnummer, Adressepunkt, NavngivenVej, Postnummer, ...) that require a free 'Kendt bruger' account and an apikey parameter. See https://confluence.kds.dk/pages/viewpage.action?pageId=148452334."
@@ -5324,13 +5329,8 @@
             "refresh_schedule": {
                 "frequency": "Weekly",
                 "source": "OpenAddresses",
-                "type": "manual",
-                "month": [
-                    1,
-                    4,
-                    7,
-                    10
-                ]
+                "type": "continuous",
+                "month": []
             },
             "known_issues": "",
             "notes": "Distributed by OpenAddresses."
@@ -6147,13 +6147,8 @@
             "refresh_schedule": {
                 "frequency": "Weekly",
                 "source": "OpenAddresses",
-                "type": "manual",
-                "month": [
-                    1,
-                    4,
-                    7,
-                    10
-                ]
+                "type": "continuous",
+                "month": []
             },
             "known_issues": "",
             "notes": "Distributed by OpenAddresses."
@@ -12274,7 +12269,7 @@
                 },
                 "data_location": {
                     "primary": "https://www.contracosta.ca.gov/1818/GIS",
-                    "archive": "https://www.contracosta.ca.gov/1818/GIS"
+                    "archive": "https://web.archive.org/web/2026/https://www.contracosta.ca.gov/1818/GIS"
                 },
                 "data_download": [
                     "https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_DOIT_AddressData.zip"
@@ -14197,7 +14192,7 @@
                 },
                 "data_location": {
                     "primary": "https://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about",
-                    "archive": "https://web.archive.org/web/2025/ttps://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about"
+                    "archive": "https://web.archive.org/web/2025/https://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about"
                 },
                 "data_download": [
                     "https://gis.slocounty.ca.gov/arcgis/rest/services/Public/opendata/MapServer/0"
@@ -15799,7 +15794,7 @@
                 },
                 "data_location": {
                     "primary": "https://data-athensclarke.opendata.arcgis.com/datasets/63ac622f811944588fb87371542e2979_0/explore?location=33.943554%2C-83.387600%2C11.41",
-                    "archive": "https://data-athensclarke.opendata.arcgis.com/datasets/63ac622f811944588fb87371542e2979_0/explore?location=33.943554%2C-83.387600%2C11.41"
+                    "archive": "https://web.archive.org/web/2026/https://data-athensclarke.opendata.arcgis.com/datasets/63ac622f811944588fb87371542e2979_0/explore?location=33.943554%2C-83.387600%2C11.41"
                 },
                 "data_download": [
                     "https://enigma.accgov.com/server/rest/services/ACC_Address_Point/FeatureServer/0"
@@ -16785,9 +16780,9 @@
                 ]
             },
             "refresh_schedule": {
-                "frequency": "Unknown",
+                "frequency": "Weekly",
                 "source": "OpenAddresses",
-                "type": "continuous",
+                "type": "manual",
                 "month": [
                     1,
                     4,
