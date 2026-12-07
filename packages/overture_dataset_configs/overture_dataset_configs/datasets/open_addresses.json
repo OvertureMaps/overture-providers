@@ -10103,7 +10103,7 @@
             "archive": "https://web.archive.org/web/2025/https://www.oakgov.com/government/open-data-agreement"
           },
           "type": "LicenseRef-Proprietary",
-          "requires_attribution": true,
+          "requires_attribution": false,
           "text": "You may retrieve, download, copy, modify, translate, adapt, distribute, sort, search, and reuse Open Data for any lawful purpose. You shall not use, share or distribute Open Data for any unlawful purpose or act. You shall not reproduce any trademark or service mark on the Open Data Portal/website or in Open Data without the express written permission of the respective mark owner.",
           "attribution": "Oakland County"
         },
