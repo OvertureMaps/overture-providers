@@ -9,6 +9,7 @@ for ``initialize(provenance_resolver=...)``.
 from __future__ import annotations
 
 from pathlib import Path
+from typing import Any, cast
 
 from overture_core.bundle.metadata import Provenance, ProvenanceResolver
 from overture_dataset_configs.dataset import DATASETS_DIR, Dataset
@@ -20,7 +21,11 @@ def provenance_sections(dataset: Dataset) -> Provenance:
     License artifacts credit any metadata dict that carries both. The input's
     version is not added here; overture-core adds it when it applies a resolver.
     """
-    return {"provider": dataset.provider_data, "resource": dataset.resource_data}
+    # overture-core types both sections as ``dict[str, Any]``.
+    return {
+        "provider": cast("dict[str, Any]", dataset.provider_data),
+        "resource": cast("dict[str, Any]", dataset.resource_data),
+    }
 
 
 def provenance_resolver(

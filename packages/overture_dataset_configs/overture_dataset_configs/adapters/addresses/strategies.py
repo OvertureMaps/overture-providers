@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime
+from collections.abc import Mapping
 from typing import Optional
 from urllib.parse import parse_qs, urlparse
 
@@ -18,6 +19,7 @@ from overture_dataset_configs._json import (
 )
 from overture_dataset_configs.adapters.addresses._versioning import date_version
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.config_types import CoverageAreaData
 from overture_dataset_configs.dataset import Dataset
 
 
@@ -64,19 +66,25 @@ class OAResourceConfig:
         return self._subdivision_code
 
 
+def area_subdivision(area: CoverageAreaData) -> str | None:
+    """The area's ISO 3166-2 code, or ``None`` if unset or empty.
+
+    The schema types it as a string; a list from an unvalidated config yields
+    its first entry.
+    """
+    subdivision = area.get("iso_3166_2")
+    if isinstance(subdivision, list):
+        subdivision = subdivision[0] if subdivision else None
+    return None if subdivision is None or subdivision == "" else subdivision
+
+
 def _coverage_ids(dataset: Dataset) -> tuple[str, str | None]:
     """The first coverage area's ISO 3166-1 country and optional ISO 3166-2 subdivision."""
     areas = dataset.coverage.get("areas", [])
     if not areas:
         raise ValueError(f"No coverage area for dataset '{dataset.dataset_id}'")
     area = areas[0]
-    country = require_str(area, "iso_3166_1")
-    subdivision = area.get("iso_3166_2")
-    # The schema types iso_3166_2 as a string; a list from an
-    # unvalidated config yields its first entry.
-    if isinstance(subdivision, list):
-        subdivision = subdivision[0] if subdivision else None
-    return country, str(subdivision) if subdivision else None
+    return area["iso_3166_1"], area_subdivision(area)
 
 
 class HttpResourceConfig(HttpSource):
@@ -130,8 +138,8 @@ class HttpResourceConfig(HttpSource):
     def resolve_url(self) -> str:
         return self.url
 
-    def resolve_version(self, context: JsonObject) -> str:
-        return str(context["ds"])
+    def resolve_version(self, context: Mapping[str, str]) -> str:
+        return context["ds"]
 
     @override
     def plan(self, run_date: datetime.date) -> CollectPlan:

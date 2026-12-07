@@ -7,9 +7,9 @@ import datetime
 import requests
 from typing_extensions import Self, override
 
-from overture_dataset_configs._json import JsonObject, optional_object, optional_str
 from overture_dataset_configs.adapters.addresses._versioning import date_version
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.config_types import CollectionData
 from overture_dataset_configs.dataset import Dataset
 
 _SI_API_URL = "https://ipi.eprostor.gov.si/jgp-service-api/display-views/groups/121/composite-products/141/file?filterParam=DRZAVA&filterValue=1"
@@ -30,14 +30,10 @@ class SIResourceConfig(HttpSource):
         return cls.from_dict(dataset.collection)
 
     @classmethod
-    def from_dict(cls, d: JsonObject) -> Self:
-        dd = optional_object(d, "data_download")
-        return cls(
-            api_url=(
-                (optional_str(dd, "url") or "") + (optional_str(dd, "endpoint") or "")
-            )
-            or _SI_API_URL
-        )
+    def from_dict(cls, d: CollectionData) -> Self:
+        dd = d.get("data_download")
+        url = dd["url"] + dd.get("endpoint", "") if dd else ""
+        return cls(api_url=url or _SI_API_URL)
 
     def resolve_url(self) -> str:
         resp = requests.get(self.api_url, timeout=30)

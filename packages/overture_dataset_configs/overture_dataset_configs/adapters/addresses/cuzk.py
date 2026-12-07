@@ -3,14 +3,15 @@
 from __future__ import annotations
 
 import datetime
+from collections.abc import Mapping
 
 import requests
 from overture_core.versioning import parse_http_last_modified_version
 from typing_extensions import Self, override
 
-from overture_dataset_configs._json import JsonObject, optional_object, optional_str
 from overture_dataset_configs.adapters.addresses._versioning import date_version
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.config_types import CollectionData
 from overture_dataset_configs.dataset import Dataset
 
 _CZ_URL_TEMPLATE = "https://vdp.cuzk.gov.cz/vymenny_format/csv/{date}_OB_ADR_csv.zip"
@@ -31,14 +32,10 @@ class CZResourceConfig(HttpSource):
         return cls.from_dict(dataset.collection)
 
     @classmethod
-    def from_dict(cls, d: JsonObject) -> Self:
-        dd = optional_object(d, "data_download")
-        return cls(
-            url_template=(
-                (optional_str(dd, "url") or "") + (optional_str(dd, "endpoint") or "")
-            )
-            or _CZ_URL_TEMPLATE
-        )
+    def from_dict(cls, d: CollectionData) -> Self:
+        dd = d.get("data_download")
+        url = dd["url"] + dd.get("endpoint", "") if dd else ""
+        return cls(url_template=url or _CZ_URL_TEMPLATE)
 
     def _resolve(self, run_date: datetime.date | None = None) -> tuple[str, str]:
         """Return the URL and version of the newest file published by ``run_date``.
@@ -76,7 +73,7 @@ class CZResourceConfig(HttpSource):
         url, _ = self._resolve()
         return url
 
-    def resolve_version(self, _context: JsonObject) -> str:
+    def resolve_version(self, _context: Mapping[str, str]) -> str:
         _, version = self._resolve()
         return version
 

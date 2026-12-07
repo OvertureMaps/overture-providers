@@ -7,6 +7,7 @@ from overture_dataset_configs.adapters.addresses.strategies import (
     HttpHeadProbeConfig,
     HttpResourceConfig,
     OAResourceConfig,
+    area_subdivision,
 )
 from overture_dataset_configs.adapters.addresses.us_dot_nad import SocrataResourceConfig
 from overture_dataset_configs.dataset import Dataset
@@ -54,15 +55,20 @@ def load_oa_resources(datasets: list[Dataset]) -> list[OAResourceConfig]:
         # US subdivision comes from coverage.areas[0].iso_3166_2 (e.g. "US-NY" → "NY").
         # Non-US resources leave subdivision_code as None — no downstream consumer today.
         areas = collection.get("coverage", {}).get("areas", [])
-        iso_3166_2 = (areas[0].get("iso_3166_2") or "") if areas else ""
+        iso_3166_2 = area_subdivision(areas[0]) if areas else None
         subdivision_code = (
-            iso_3166_2.split("-", 1)[1] if iso_3166_2.startswith("US-") else None
+            iso_3166_2.split("-", 1)[1]
+            if iso_3166_2 is not None and iso_3166_2.startswith("US-")
+            else None
         )
+        api = collection.get("api")
+        if api is None:
+            raise KeyError("api")
         results.append(
             OAResourceConfig.from_dict(
                 {
                     "source": extras["oa_batch_source"],
-                    "batch_api": collection["api"]["url"],
+                    "batch_api": api["url"],
                     "batch_bucket": extras["batch_bucket"],
                     "label": dataset.resource_label,
                     "subdivision_code": subdivision_code,

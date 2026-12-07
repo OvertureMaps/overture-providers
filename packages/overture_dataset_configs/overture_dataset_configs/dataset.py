@@ -49,15 +49,20 @@ import copy
 import json
 import logging
 from pathlib import Path
-from typing import Any
+from typing import cast
 
 from typing_extensions import override
 
-from overture_dataset_configs._json import (
-    optional_object,
-    optional_str,
-    optional_str_dict,
-    require_str,
+from overture_dataset_configs.config_types import (
+    CollectionData,
+    CoverageData,
+    DatasetFileData,
+    DeliveryData,
+    LicenseData,
+    ProviderData,
+    RefreshScheduleData,
+    ResourceData,
+    UrlPairData,
 )
 from overture_dataset_configs.schema import THEMES
 
@@ -66,37 +71,45 @@ log = logging.getLogger(__name__)
 DATASETS_DIR = Path(__file__).parent / "datasets"
 
 
+def _read_file(path: Path) -> DatasetFileData:
+    """Parse a dataset file. The shape is not validated; see ``schema`` for that."""
+    with open(path, "r", encoding="utf-8") as fh:
+        return cast("DatasetFileData", json.load(fh))
+
+
 class Dataset:
     """Dataset definition loaded from a provider JSON file for a specific resource.
 
     Parameters
     ----------
-    provider_data : dict[str, Any]
+    provider_data : ProviderData
         The ``provider`` section of the JSON file.
-    resource_data : dict[str, Any]
+    resource_data : ResourceData
         The matched entry from the ``resources`` array.
     dataset_id : str
         Identifier derived from ``<provider_label>_<resource>``.
     dataset_themes : list[str] | None
         The file-level ``themes``, used when the resource sets none.
-    dataset_delivery : dict[str, Any] | None
+    dataset_delivery : DeliveryData | None
         The file-level ``delivery``, used when the resource's ``collection``
         sets none.
     """
 
     def __init__(
         self,
-        provider_data: dict[str, Any],
-        resource_data: dict[str, Any],
+        provider_data: ProviderData,
+        resource_data: ResourceData,
         dataset_id: str,
         dataset_themes: list[str] | None = None,
-        dataset_delivery: dict[str, Any] | None = None,
+        dataset_delivery: DeliveryData | None = None,
     ) -> None:
         self._provider = provider_data
         self._resource_data = resource_data
         self._dataset_id = dataset_id
         self._dataset_themes = list(dataset_themes or [])
-        self._dataset_delivery = dict(dataset_delivery or {})
+        self._dataset_delivery: DeliveryData = (
+            dataset_delivery.copy() if dataset_delivery is not None else {}
+        )
 
     # ------------------------------------------------------------------
     # Factory methods
@@ -172,9 +185,7 @@ class Dataset:
         if not path.exists():
             raise FileNotFoundError(f"Dataset file not found: {path}")
 
-        with open(path, "r", encoding="utf-8") as fh:
-            data = json.load(fh)
-
+        data = _read_file(path)
         provider_data = data["provider"]
         resources = data.get("resources", [])
 
@@ -191,10 +202,10 @@ class Dataset:
 
     @staticmethod
     def _resolve_resource(
-        resources: list[dict[str, Any]],
+        resources: list[ResourceData],
         resource: str | None,
         path: Path,
-    ) -> dict[str, Any]:
+    ) -> ResourceData:
         """Find and return the matching resource entry by label."""
         if resource is not None:
             for entry in resources:
@@ -248,9 +259,7 @@ class Dataset:
         if not path.exists():
             raise FileNotFoundError(f"Dataset file not found: {path}")
 
-        with open(path, "r", encoding="utf-8") as fh:
-            data = json.load(fh)
-
+        data = _read_file(path)
         provider_data = data["provider"]
         return [
             cls(
@@ -309,14 +318,14 @@ class Dataset:
     # ------------------------------------------------------------------
 
     @property
-    def provider_data(self) -> dict[str, Any]:
+    def provider_data(self) -> ProviderData:
         """Full provider data dict (label, name, url)."""
-        return dict(self._provider)
+        return self._provider.copy()
 
     @property
-    def resource_data(self) -> dict[str, Any]:
+    def resource_data(self) -> ResourceData:
         """Full resource data dict (label, name, collection, etc.)."""
-        return dict(self._resource_data)
+        return self._resource_data.copy()
 
     @property
     def dataset_id(self) -> str:
@@ -326,27 +335,27 @@ class Dataset:
     @property
     def provider_label(self) -> str:
         """Short provider label used in file naming (e.g. ``"osm"``)."""
-        return require_str(self._provider, "label")
+        return self._provider["label"]
 
     @property
     def provider_name(self) -> str:
         """Human-readable provider name (e.g. ``"OpenStreetMap"``)."""
-        return require_str(self._provider, "name")
+        return self._provider["name"]
 
     @property
-    def provider_url(self) -> dict[str, str]:
+    def provider_url(self) -> UrlPairData:
         """Provider URLs (primary and archive)."""
-        return optional_str_dict(self._provider, "url")
+        return self._provider.get("url", {})
 
     @property
     def resource_label(self) -> str:
         """Resource label (snake_case) within the provider (e.g. ``"planet"``)."""
-        return require_str(self._resource_data, "label")
+        return self._resource_data["label"]
 
     @property
     def resource_name(self) -> str:
         """Human-readable resource name (e.g. ``"Microsoft ML Buildings"``)."""
-        return require_str(self._resource_data, "name")
+        return self._resource_data["name"]
 
     @property
     def themes(self) -> list[str]:
@@ -363,7 +372,7 @@ class Dataset:
     # ------------------------------------------------------------------
 
     @property
-    def collection(self) -> dict[str, Any]:
+    def collection(self) -> CollectionData:
         """Collection pipeline configuration.
 
         Contains data location, download info, license, coverage,
@@ -373,7 +382,7 @@ class Dataset:
         return self._resource_data.get("collection", {})
 
     @property
-    def ingestion(self) -> dict[str, Any]:
+    def ingestion(self) -> dict[str, object]:
         """Ingestion pipeline configuration.
 
         Contains transformation and normalisation rules applied after
@@ -383,7 +392,7 @@ class Dataset:
         return self._resource_data.get("ingestion", {})
 
     @property
-    def matching(self) -> dict[str, Any]:
+    def matching(self) -> dict[str, object]:
         """Matching pipeline configuration.
 
         Contains entity-matching rules and parameters used when
@@ -397,32 +406,32 @@ class Dataset:
     # ------------------------------------------------------------------
 
     @property
-    def license(self) -> dict[str, Any]:
+    def license(self) -> LicenseData:
         """License information from the collection section."""
-        return self.collection.get("license", {})
+        return self.collection.get("license") or {}
 
     @property
     def license_type(self) -> str:
         """SPDX license identifier (e.g. ``"ODbL-1.0"``)."""
-        return optional_str(self.license, "type") or ""
+        return self.license.get("type") or ""
 
     @property
-    def coverage(self) -> dict[str, Any]:
+    def coverage(self) -> CoverageData:
         """Geographic coverage from the collection section."""
         return self.collection.get("coverage", {})
 
     @property
-    def data_location(self) -> dict[str, str]:
+    def data_location(self) -> UrlPairData:
         """Data location URLs from the collection section."""
-        return optional_str_dict(self.collection, "data_location")
+        return self.collection.get("data_location", {})
 
     @property
-    def refresh_schedule(self) -> dict[str, str]:
+    def refresh_schedule(self) -> RefreshScheduleData:
         """Refresh schedule from the collection section."""
-        return optional_str_dict(self.collection, "refresh_schedule")
+        return self.collection.get("refresh_schedule") or {}
 
     @property
-    def delivery(self) -> dict[str, Any]:
+    def delivery(self) -> DeliveryData:
         """How raw data reaches Overture (method, direction, auth, trigger, formats).
 
         The resource's ``collection.delivery`` if set, otherwise the
@@ -435,15 +444,16 @@ class Dataset:
     @property
     def download_url(self) -> str:
         """Full download URL (``url`` + ``endpoint``) from ``collection.data_download``."""
-        dd = optional_object(self.collection, "data_download")
+        dd = self.collection.get("data_download")
         if not dd:
             raise ValueError(f"No data_download entry for dataset '{self._dataset_id}'")
-        return require_str(dd, "url") + (optional_str(dd, "endpoint") or "")
+        return dd["url"] + dd.get("endpoint", "")
 
     @property
     def download_region(self) -> str | None:
         """AWS region of the ``s3`` download bucket, or None if unspecified."""
-        return optional_str(optional_object(self.collection, "data_download"), "region")
+        dd = self.collection.get("data_download")
+        return dd.get("region") if dd else None
 
     # ------------------------------------------------------------------
     # Dunder methods

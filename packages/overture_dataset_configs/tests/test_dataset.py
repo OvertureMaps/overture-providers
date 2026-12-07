@@ -101,7 +101,7 @@ class TestFromFileSingleResource:
 
     def test_pipeline_sections(self, single_resource_file):
         ds = Dataset.from_file(single_resource_file, resource="widgets")
-        assert ds.collection["license"]["type"] == "MIT"
+        assert ds.license_type == "MIT"
         assert ds.ingestion["format"] == "parquet"
         assert ds.matching["strategy"] == "exact"
 
@@ -305,6 +305,10 @@ class TestPackagedDatasets:
         assert Dataset.path_for("osm") == DATASETS_DIR / "osm.json"
         assert Dataset.path_for("osm").is_file()
 
+    def test_refresh_schedule_keeps_list_valued_month(self):
+        (ds,) = Dataset.all_from_file(Dataset.path_for("pdok"))
+        assert ds.refresh_schedule["month"] == []
+
 
 # ── themes ───────────────────────────────────────────────────────────────────
 
@@ -364,7 +368,10 @@ class TestThemes:
 
     def test_constructor_dataset_themes(self):
         ds = Dataset(
-            {"label": "a"}, {"label": "b"}, dataset_id="a_b", dataset_themes=["base"]
+            {"label": "a", "name": "A"},
+            {"label": "b", "name": "B"},
+            dataset_id="a_b",
+            dataset_themes=["base"],
         )
         assert ds.themes == ["base"]
 

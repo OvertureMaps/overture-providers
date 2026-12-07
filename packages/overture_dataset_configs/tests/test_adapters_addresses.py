@@ -745,7 +745,7 @@ class TestSocrataResourceConfig:
         cfg = SocrataResourceConfig.from_dict(
             {
                 "data_download": {"type": "http", "url": self._DOWNLOAD_URL},
-                "socrata_api": self._SOCRATA_API,
+                "api": {"url": self._SOCRATA_API},
             }
         )
         assert cfg.download_url == self._DOWNLOAD_URL
@@ -959,7 +959,3 @@ class TestConfigFieldValidation:
     def test_non_list_address_level_fields_rejected(self):
         with pytest.raises(TypeError, match="list of strings"):
             _oa_from_dict(source="at/countrywide", address_level_fields="street")
-
-    def test_non_object_section_rejected(self):
-        with pytest.raises(TypeError, match="must be an object"):
-            SIResourceConfig.from_dict({"data_download": "https://example.com"})
