@@ -31,9 +31,9 @@ Usage
 
     ds = Dataset.from_name("osm", "planet")
 
-    collection_cfg = ds.collection
-    ingestion_cfg  = ds.ingestion
-    matching_cfg   = ds.matching
+    collection = ds.resource.collection   # typed pydantic model
+    ingestion_cfg = ds.resource.ingestion
+    matching_cfg = ds.resource.matching
 
     print(ds.dataset_id)       # "osm_planet"
     print(ds.provider_name)    # "OpenStreetMap"
@@ -48,9 +48,11 @@ from __future__ import annotations
 import copy
 import json
 import logging
+import warnings
 from pathlib import Path
 from typing import cast
 
+from pydantic import ValidationError
 from typing_extensions import override
 
 from overture_dataset_configs.config_types import (
@@ -64,11 +66,23 @@ from overture_dataset_configs.config_types import (
     ResourceData,
     UrlPairData,
 )
-from overture_dataset_configs.schema import THEMES
+from overture_dataset_configs.schema import THEMES, Provider, Resource
 
 log = logging.getLogger(__name__)
 
 DATASETS_DIR = Path(__file__).parent / "datasets"
+
+# The major release that removes the deprecated dict-style access.
+_REMOVAL_VERSION = "2.0"
+
+
+def _deprecated(name: str, replacement: str) -> None:
+    warnings.warn(
+        f"Dataset.{name} is deprecated and will be removed in "
+        f"overture-dataset-configs {_REMOVAL_VERSION}; use {replacement}.",
+        DeprecationWarning,
+        stacklevel=3,
+    )
 
 
 def _read_file(path: Path) -> DatasetFileData:
@@ -110,6 +124,28 @@ class Dataset:
         self._dataset_delivery: DeliveryData = (
             dataset_delivery.copy() if dataset_delivery is not None else {}
         )
+        self._models = self._validate(provider_data, resource_data, dataset_id)
+
+    @staticmethod
+    def _validate(
+        provider_data: ProviderData, resource_data: ResourceData, dataset_id: str
+    ) -> tuple[Provider, Resource] | ValidationError:
+        """Validate the sections against the schema without failing the load."""
+        try:
+            return (
+                Provider.model_validate(provider_data),
+                Resource.model_validate(resource_data),
+            )
+        except ValidationError as exc:
+            warnings.warn(
+                f"Dataset '{dataset_id}' does not match the config schema and "
+                f"will fail to load in overture-dataset-configs {_REMOVAL_VERSION}: "
+                f"{exc.error_count()} error(s). Validate it with "
+                "overture_dataset_configs.schema.validate_file.",
+                DeprecationWarning,
+                stacklevel=3,
+            )
+            return exc
 
     # ------------------------------------------------------------------
     # Factory methods
@@ -328,6 +364,26 @@ class Dataset:
         return self._resource_data.copy()
 
     @property
+    def provider(self) -> Provider:
+        """The validated provider section.
+
+        Raises ``pydantic.ValidationError`` if the config does not match the schema.
+        """
+        if isinstance(self._models, ValidationError):
+            raise self._models
+        return self._models[0]
+
+    @property
+    def resource(self) -> Resource:
+        """The validated resource section, with typed ``collection``.
+
+        Raises ``pydantic.ValidationError`` if the config does not match the schema.
+        """
+        if isinstance(self._models, ValidationError):
+            raise self._models
+        return self._models[1]
+
+    @property
     def dataset_id(self) -> str:
         """Unique identifier: ``<provider_label>_<resource>``."""
         return self._dataset_id
@@ -379,6 +435,11 @@ class Dataset:
         refresh schedule, and any notes relevant to fetching data
         from the provider.
         """
+        _deprecated("collection", "Dataset.resource.collection")
+        return self._collection
+
+    @property
+    def _collection(self) -> CollectionData:
         return self._resource_data.get("collection", {})
 
     @property
@@ -389,6 +450,7 @@ class Dataset:
         collection.  May be empty for datasets that have not yet
         defined ingestion steps.
         """
+        _deprecated("ingestion", "Dataset.resource.ingestion")
         return self._resource_data.get("ingestion", {})
 
     @property
@@ -399,6 +461,7 @@ class Dataset:
         reconciling this dataset against other datasets.  May be
         empty for datasets without special matching logic.
         """
+        _deprecated("matching", "Dataset.resource.matching")
         return self._resource_data.get("matching", {})
 
     # ------------------------------------------------------------------
@@ -408,27 +471,31 @@ class Dataset:
     @property
     def license(self) -> LicenseData:
         """License information from the collection section."""
-        return self.collection.get("license") or {}
+        _deprecated("license", "Dataset.resource.collection.license")
+        return self._collection.get("license") or {}
 
     @property
     def license_type(self) -> str:
         """SPDX license identifier (e.g. ``"ODbL-1.0"``)."""
-        return self.license.get("type") or ""
+        return (self._collection.get("license") or {}).get("type") or ""
 
     @property
     def coverage(self) -> CoverageData:
         """Geographic coverage from the collection section."""
-        return self.collection.get("coverage", {})
+        _deprecated("coverage", "Dataset.resource.collection.coverage")
+        return self._collection.get("coverage", {})
 
     @property
     def data_location(self) -> UrlPairData:
         """Data location URLs from the collection section."""
-        return self.collection.get("data_location", {})
+        _deprecated("data_location", "Dataset.resource.collection.data_location")
+        return self._collection.get("data_location", {})
 
     @property
     def refresh_schedule(self) -> RefreshScheduleData:
         """Refresh schedule from the collection section."""
-        return self.collection.get("refresh_schedule") or {}
+        _deprecated("refresh_schedule", "Dataset.resource.collection.refresh_schedule")
+        return self._collection.get("refresh_schedule") or {}
 
     @property
     def delivery(self) -> DeliveryData:
@@ -438,13 +505,13 @@ class Dataset:
         file-level ``delivery``, otherwise ``{}``. A resource's value replaces
         the file-level one whole; fields are not merged.
         """
-        delivery = self.collection.get("delivery")
+        delivery = self._collection.get("delivery")
         return copy.deepcopy(self._dataset_delivery if delivery is None else delivery)
 
     @property
     def download_url(self) -> str:
         """Full download URL (``url`` + ``endpoint``) from ``collection.data_download``."""
-        dd = self.collection.get("data_download")
+        dd = self._collection.get("data_download")
         if not dd:
             raise ValueError(f"No data_download entry for dataset '{self._dataset_id}'")
         return dd["url"] + dd.get("endpoint", "")
@@ -452,8 +519,20 @@ class Dataset:
     @property
     def download_region(self) -> str | None:
         """AWS region of the ``s3`` download bucket, or None if unspecified."""
-        dd = self.collection.get("data_download")
+        dd = self._collection.get("data_download")
         return dd.get("region") if dd else None
+
+    @property
+    def download_type(self) -> str | None:
+        """Transport of the download (``http``, ``s3`` or ``hf``), or None if unset."""
+        dd = self._collection.get("data_download")
+        return dd.get("type") if dd else None
+
+    @property
+    def api_url(self) -> str | None:
+        """URL of the provider API from ``collection.api``, or None if unset."""
+        api = self._collection.get("api")
+        return api["url"] if api else None
 
     # ------------------------------------------------------------------
     # Dunder methods

@@ -8,7 +8,11 @@ import requests
 from typing_extensions import Self, override
 
 from overture_dataset_configs.adapters.addresses._versioning import date_version
-from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.adapters.addresses.base import (
+    CollectPlan,
+    HttpSource,
+    collection_of,
+)
 from overture_dataset_configs.config_types import CollectionData
 from overture_dataset_configs.dataset import Dataset
 
@@ -35,7 +39,7 @@ class SocrataResourceConfig(HttpSource):
     @classmethod
     @override
     def from_dataset(cls, dataset: Dataset) -> Self:
-        return cls.from_dict(dataset.collection)
+        return cls.from_dict(collection_of(dataset))
 
     @classmethod
     def from_dict(cls, d: CollectionData) -> Self:

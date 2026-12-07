@@ -98,8 +98,8 @@ def test_delivery_method_matches_data_download():
     for path in FILES:
         for ds in Dataset.all_from_file(path):
             method = ds.delivery.get("method")
-            download = ds.collection.get("data_download")
-            if method is not None and download:
-                if method not in METHODS_BY_DOWNLOAD_TYPE[download["type"]]:
-                    mismatched.append((ds.dataset_id, download["type"], method))
+            download_type = ds.download_type
+            if method is not None and download_type is not None:
+                if method not in METHODS_BY_DOWNLOAD_TYPE[download_type]:
+                    mismatched.append((ds.dataset_id, download_type, method))
     assert mismatched == []

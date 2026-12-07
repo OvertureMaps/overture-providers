@@ -525,7 +525,8 @@ class TestLoadHttpResources:
 
     def test_packaged_nyc_dcp_subdivision_from_string(self):
         datasets = Dataset.all_from_file(Dataset.path_for("nyc_dcp", DATASETS_DIR))
-        assert datasets[0].coverage["areas"][0]["iso_3166_2"] == "US-NY"
+        areas = datasets[0].resource.collection.coverage.areas
+        assert areas[0].iso_3166_2 == "US-NY"
         r = _load_one(datasets, HttpResourceConfig)
         assert r.subdivision == "US-NY"
 

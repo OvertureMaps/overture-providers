@@ -18,7 +18,11 @@ from overture_dataset_configs._json import (
     require_str,
 )
 from overture_dataset_configs.adapters.addresses._versioning import date_version
-from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
+from overture_dataset_configs.adapters.addresses.base import (
+    CollectPlan,
+    HttpSource,
+    collection_of,
+)
 from overture_dataset_configs.config_types import CoverageAreaData
 from overture_dataset_configs.dataset import Dataset
 
@@ -80,7 +84,7 @@ def area_subdivision(area: CoverageAreaData) -> str | None:
 
 def _coverage_ids(dataset: Dataset) -> tuple[str, str | None]:
     """The first coverage area's ISO 3166-1 country and optional ISO 3166-2 subdivision."""
-    areas = dataset.coverage.get("areas", [])
+    areas = collection_of(dataset).get("coverage", {}).get("areas", [])
     if not areas:
         raise ValueError(f"No coverage area for dataset '{dataset.dataset_id}'")
     area = areas[0]

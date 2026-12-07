@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from overture_dataset_configs.adapters.addresses.base import HttpSource
+from overture_dataset_configs.adapters.addresses.base import HttpSource, collection_of
 from overture_dataset_configs.adapters.addresses.cuzk import CZResourceConfig
 from overture_dataset_configs.adapters.addresses.gurs import SIResourceConfig
 from overture_dataset_configs.adapters.addresses.strategies import (
@@ -50,7 +50,7 @@ def load_oa_resources(datasets: list[Dataset]) -> list[OAResourceConfig]:
     for dataset in datasets:
         if dataset.provider_label != _OA_PROVIDER:
             continue
-        collection = dataset.collection
+        collection = collection_of(dataset)
         extras = collection.get("extras") or {}
         # US subdivision comes from coverage.areas[0].iso_3166_2 (e.g. "US-NY" → "NY").
         # Non-US resources leave subdivision_code as None — no downstream consumer today.

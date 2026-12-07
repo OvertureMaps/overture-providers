@@ -43,6 +43,8 @@ overture_dataset_configs = ["datasets/*.json", "license_policy.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# Deprecated Dataset accessors must be asserted with pytest.warns, never hit by accident.
+filterwarnings = ["error:Dataset\\.:DeprecationWarning"]
 
 [tool.coverage.run]
 source = ["overture_dataset_configs"]

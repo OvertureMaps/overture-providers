@@ -24,9 +24,13 @@ Dataset.for_theme("places")  # every packaged resource that feeds places
 load_policy().allowed("places")  # {"CDLA-Permissive-2.0", ...}
 ```
 
+`Dataset.provider` and `Dataset.resource` return the validated `schema` models, for example `ds.resource.collection.license`. They raise `pydantic.ValidationError` if the config does not match the schema. `Dataset.download_type` and `Dataset.api_url` read those two collection fields without raising.
+
+The dict-style section accessors `Dataset.collection`, `ingestion`, `matching`, `license`, `coverage`, `data_location` and `refresh_schedule` are deprecated and will be removed in 2.0. Each warns with a `DeprecationWarning` that names its replacement. Loading a config that does not match the schema also warns now and will raise in 2.0.
+
 | Module | Scope |
 | --- | --- |
-| `dataset` | `Dataset`: one provider/resource config, with its collection, ingestion and matching sections. |
+| `dataset` | `Dataset`: one provider/resource config, with typed `provider` and `resource` models. |
 | `schema` | Strict pydantic models for the config files; `python -m overture_dataset_configs.schema <files>` validates from the shell. |
 | `license_policy` | `LicensePolicy`: validating and querying the per-theme license allowlist. |
 | `attribution` | Flattening configs into license entries and rendering them as Markdown or plain text. |

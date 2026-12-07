@@ -6,6 +6,7 @@ See ``test_schema.py`` for the strict pydantic validator's tests.
 import json
 
 import pytest
+from pydantic import ValidationError
 
 from overture_dataset_configs.dataset import DATASETS_DIR, Dataset
 
@@ -102,14 +103,18 @@ class TestFromFileSingleResource:
     def test_pipeline_sections(self, single_resource_file):
         ds = Dataset.from_file(single_resource_file, resource="widgets")
         assert ds.license_type == "MIT"
-        assert ds.ingestion["format"] == "parquet"
-        assert ds.matching["strategy"] == "exact"
+        with pytest.warns(DeprecationWarning):
+            assert ds.ingestion["format"] == "parquet"
+        with pytest.warns(DeprecationWarning):
+            assert ds.matching["strategy"] == "exact"
 
     def test_convenience_properties(self, single_resource_file):
         ds = Dataset.from_file(single_resource_file, resource="widgets")
         assert ds.license_type == "MIT"
-        assert ds.coverage == {"global": True}
-        assert ds.data_location == {"primary": "s3://acme/widgets"}
+        with pytest.warns(DeprecationWarning):
+            assert ds.coverage == {"global": True}
+        with pytest.warns(DeprecationWarning):
+            assert ds.data_location == {"primary": "s3://acme/widgets"}
 
     def test_repr_and_str(self, single_resource_file):
         ds = Dataset.from_file(single_resource_file, resource="widgets")
@@ -127,7 +132,8 @@ class TestFromFileSingleResource:
 
     def test_refresh_schedule_defaults_to_empty_dict(self, single_resource_file):
         ds = Dataset.from_file(single_resource_file, resource="widgets")
-        assert ds.refresh_schedule == {}
+        with pytest.warns(DeprecationWarning):
+            assert ds.refresh_schedule == {}
 
 
 # ── from_file: multi resource ───────────────────────────────────────────────
@@ -172,9 +178,12 @@ class TestErrors:
         p = tmp_path / "bare.json"
         p.write_text(json.dumps(data), encoding="utf-8")
         ds = Dataset.from_file(p)
-        assert ds.collection == {}
-        assert ds.ingestion == {}
-        assert ds.matching == {}
+        with pytest.warns(DeprecationWarning):
+            assert ds.collection == {}
+        with pytest.warns(DeprecationWarning):
+            assert ds.ingestion == {}
+        with pytest.warns(DeprecationWarning):
+            assert ds.matching == {}
         assert ds.license_type == ""
 
 
@@ -307,7 +316,8 @@ class TestPackagedDatasets:
 
     def test_refresh_schedule_keeps_list_valued_month(self):
         (ds,) = Dataset.all_from_file(Dataset.path_for("pdok"))
-        assert ds.refresh_schedule["month"] == []
+        assert ds.resource.collection.refresh_schedule is not None
+        assert ds.resource.collection.refresh_schedule.month == []
 
 
 # ── themes ───────────────────────────────────────────────────────────────────
@@ -515,3 +525,56 @@ class TestDelivery:
     def test_packaged_resolution(self, provider, resource, expected):
         delivery = Dataset.from_name(provider, resource).delivery
         assert {k: delivery[k] for k in expected} == expected
+
+
+# ── typed models and deprecations ────────────────────────────────────────────
+
+
+class TestTypedModels:
+    def test_provider_and_resource_are_validated_models(self):
+        ds = Dataset.from_name("us_dot", "nad")
+        assert ds.provider.label == "us_dot"
+        assert ds.resource.collection.license is not None
+        assert ds.resource.collection.license.type == ds.license_type
+
+    def test_invalid_config_warns_on_load_and_raises_on_typed_access(
+        self, single_resource_file
+    ):
+        with pytest.warns(
+            DeprecationWarning, match="2.0.*acme_widgets|acme_widgets.*2.0"
+        ):
+            ds = Dataset.from_file(single_resource_file, resource="widgets")
+        with pytest.raises(ValidationError):
+            ds.resource
+        with pytest.raises(ValidationError):
+            ds.provider
+
+    def test_valid_config_does_not_warn(self, recwarn):
+        Dataset.from_name("us_dot", "nad")
+        assert not [w for w in recwarn if w.category is DeprecationWarning]
+
+    def test_download_type_and_api_url(self):
+        linz = Dataset.from_name("linz", "linz_suburbs_and_localities")
+        assert linz.download_type == "http"
+        assert linz.api_url is not None
+        bare = Dataset({"label": "a", "name": "A"}, {"label": "b", "name": "B"}, "a_b")
+        assert bare.download_type is None
+        assert bare.api_url is None
+
+
+@pytest.mark.parametrize(
+    "attr, replacement",
+    [
+        ("collection", "Dataset.resource.collection"),
+        ("ingestion", "Dataset.resource.ingestion"),
+        ("matching", "Dataset.resource.matching"),
+        ("license", "Dataset.resource.collection.license"),
+        ("coverage", "Dataset.resource.collection.coverage"),
+        ("data_location", "Dataset.resource.collection.data_location"),
+        ("refresh_schedule", "Dataset.resource.collection.refresh_schedule"),
+    ],
+)
+def test_dict_sections_are_deprecated(attr, replacement):
+    ds = Dataset.from_name("us_dot", "nad")
+    with pytest.warns(DeprecationWarning, match=f"{attr}.*2.0.*{replacement}"):
+        getattr(ds, attr)
