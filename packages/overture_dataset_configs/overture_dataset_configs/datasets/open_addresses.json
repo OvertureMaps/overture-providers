@@ -4837,8 +4837,8 @@
       "name": "de/sh/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://hub.arcgis.com/datasets/esri-de-content::adressen-schleswig-holstein/explore",
-          "archive": "https://web.archive.org/web/20250225163631/https://hub.arcgis.com/datasets/esri-de-content::adressen-schleswig-holstein/explore"
+          "primary": "https://geodaten.schleswig-holstein.de/gaialight-sh/_apps/dladownload/dl-hk_alkis.html",
+          "archive": "https://web.archive.org/web/20250225163631/https://geodaten.schleswig-holstein.de/gaialight-sh/_apps/dladownload/dl-hk_alkis.html"
         },
         "license": {
           "url": {
@@ -9783,8 +9783,8 @@
       "name": "us/ny/city_of_new_york",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.cityofnewyork.us/City-Government/AddressPoint/uf93-f8nk/about_data",
+          "archive": "https://web.archive.org/web/2026/https://data.cityofnewyork.us/City-Government/AddressPoint/uf93-f8nk/about_data"
         },
         "license": {
           "url": {
@@ -9822,8 +9822,8 @@
       "name": "us/ca/fresno",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://datasharing-cofgisonline.hub.arcgis.com/pages/our-data",
+          "archive": "https://web.archive.org/web/2025/https://datasharing-cofgisonline.hub.arcgis.com/pages/our-data"
         },
         "license": {
           "url": {
@@ -9861,8 +9861,8 @@
       "name": "us/ca/santa_cruz",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://opendata-sccgis.opendata.arcgis.com/datasets/26baf9acc787499686576b5cc2f82fc6_1/about",
+          "archive": "https://web.archive.org/web/2025/https://opendata-sccgis.opendata.arcgis.com/datasets/26baf9acc787499686576b5cc2f82fc6_1/about"
         },
         "license": {
           "url": {
@@ -9900,8 +9900,8 @@
       "name": "us/ca/san_francisco",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.sfgov.org/Geographic-Locations-and-Boundaries/Addresses-with-Units-Enterprise-Addressing-System/ramy-di5m",
+          "archive": "https://web.archive.org/web/2025/https://data.sfgov.org/Geographic-Locations-and-Boundaries/Addresses-with-Units-Enterprise-Addressing-System/ramy-di5m"
         },
         "license": {
           "url": {
@@ -9939,8 +9939,8 @@
       "name": "us/ca/los_angeles",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.lacounty.gov/datasets/cams-export-data/about",
+          "archive": "https://web.archive.org/web/2025/https://data.lacounty.gov/datasets/cams-export-data/about"
         },
         "license": {
           "url": {
@@ -9978,8 +9978,8 @@
       "name": "us/ma/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.data.mass.gov/maps/a0049ad319674c439516b2df1173d8f5/about",
+          "archive": "https://web.archive.org/web/2025/https://gis.data.mass.gov/maps/a0049ad319674c439516b2df1173d8f5/about"
         },
         "license": {
           "url": {
@@ -10016,8 +10016,8 @@
       "name": "us/fl/manatee",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://public-manateegis.opendata.arcgis.com/datasets/2ff6cd907c9b4951869e70921fd14607_5/explore?location=27.425345%2C-82.400550%2C10.54",
+          "archive": "https://web.archive.org/web/2025/https://public-manateegis.opendata.arcgis.com/datasets/2ff6cd907c9b4951869e70921fd14607_5/explore?location=27.425345%2C-82.400550%2C10.54"
         },
         "license": {
           "url": {
@@ -10055,8 +10055,8 @@
       "name": "us/ga/dekalb",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://dekalbinsights-dekalbgis.opendata.arcgis.com/datasets/DeKalbGIS::address-6/about",
+          "archive": "https://web.archive.org/web/2025/https://dekalbinsights-dekalbgis.opendata.arcgis.com/datasets/DeKalbGIS::address-6/about"
         },
         "license": {
           "url": {
@@ -10094,8 +10094,8 @@
       "name": "us/mi/oakland",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://accessoakland.oakgov.com/datasets/oakgov::oc-site-address/about",
+          "archive": "https://web.archive.org/web/2025/https://accessoakland.oakgov.com/datasets/oakgov::oc-site-address/about"
         },
         "license": {
           "url": {
@@ -10133,8 +10133,8 @@
       "name": "us/fl/hillsborough",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis2017-01-10t133755357z-hillsborough.opendata.arcgis.com/datasets/hillsborough::siteaddresspoint/about",
+          "archive": "https://web.archive.org/web/2025/https://gis2017-01-10t133755357z-hillsborough.opendata.arcgis.com/datasets/hillsborough::siteaddresspoint/about"
         },
         "license": {
           "url": {
@@ -10172,8 +10172,8 @@
       "name": "us/fl/bradford",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10211,8 +10211,8 @@
       "name": "us/fl/calhoun",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10250,8 +10250,8 @@
       "name": "us/fl/dixie",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10289,8 +10289,8 @@
       "name": "us/fl/escambia",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10328,8 +10328,8 @@
       "name": "us/fl/franklin",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10367,8 +10367,8 @@
       "name": "us/fl/gadsden",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10406,8 +10406,8 @@
       "name": "us/fl/gilchrist",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10445,8 +10445,8 @@
       "name": "us/fl/glades",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10484,8 +10484,8 @@
       "name": "us/fl/gulf",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10523,8 +10523,8 @@
       "name": "us/fl/hamilton",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10562,8 +10562,8 @@
       "name": "us/fl/jefferson",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10601,8 +10601,8 @@
       "name": "us/fl/lafayette",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10640,8 +10640,8 @@
       "name": "us/fl/levy",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10679,8 +10679,8 @@
       "name": "us/fl/liberty",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10718,8 +10718,8 @@
       "name": "us/fl/madison",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10757,8 +10757,8 @@
       "name": "us/fl/marion",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10796,8 +10796,8 @@
       "name": "us/fl/monroe",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10835,8 +10835,8 @@
       "name": "us/fl/okeechobee",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10874,8 +10874,8 @@
       "name": "us/fl/suwannee",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10913,8 +10913,8 @@
       "name": "us/fl/taylor",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10952,8 +10952,8 @@
       "name": "us/fl/union",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -10991,8 +10991,8 @@
       "name": "us/fl/wakulla",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -11030,8 +11030,8 @@
       "name": "us/fl/washington",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://pointmatch.floridarevenue.com/General/AddressFiles.aspx",
+          "archive": "https://web.archive.org/web/2025/https://pointmatch.floridarevenue.com/General/AddressFiles.aspx"
         },
         "license": {
           "url": {
@@ -11069,8 +11069,8 @@
       "name": "us/fl/alachua",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.acpafl.org/",
+          "archive": "https://web.archive.org/web/2026/https://www.acpafl.org/"
         },
         "license": {
           "url": {
@@ -11108,8 +11108,8 @@
       "name": "us/fl/baker",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.bakerpa.com",
+          "archive": "https://web.archive.org/web/2026/https://www.bakerpa.com"
         },
         "license": {
           "url": {
@@ -11147,8 +11147,8 @@
       "name": "us/fl/bay",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.baycountyfl.gov/bayview/",
+          "archive": "https://web.archive.org/web/2025/https://gis.baycountyfl.gov/bayview/"
         },
         "license": {
           "url": {
@@ -11186,8 +11186,8 @@
       "name": "us/fl/brevard",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.bcpao.us/PublicData.asp",
+          "archive": "https://web.archive.org/web/2025/https://www.bcpao.us/PublicData.asp"
         },
         "license": {
           "url": {
@@ -11225,8 +11225,8 @@
       "name": "us/fl/broward",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://geohub-bcgis.opendata.arcgis.com/datasets/40a2da92e1fc48a3a86984be0238764f_0/about",
+          "archive": "https://web.archive.org/web/2025/https://geohub-bcgis.opendata.arcgis.com/datasets/40a2da92e1fc48a3a86984be0238764f_0/about"
         },
         "license": {
           "url": {
@@ -11264,8 +11264,8 @@
       "name": "us/fl/charlotte",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.charlottecountyfl.gov/services/gis/Pages/Shapefile-Gallery.aspx",
+          "archive": "https://web.archive.org/web/2025/https://www.charlottecountyfl.gov/services/gis/Pages/Shapefile-Gallery.aspx"
         },
         "license": {
           "url": {
@@ -11303,8 +11303,8 @@
       "name": "us/fl/citrus",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.citrusbocc.com/data-downloads.html",
+          "archive": "https://web.archive.org/web/2025/https://gis.citrusbocc.com/data-downloads.html"
         },
         "license": {
           "url": {
@@ -11342,8 +11342,8 @@
       "name": "us/fl/clay",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://ccpao.com/certified-data/",
+          "archive": "https://web.archive.org/web/2025/https://ccpao.com/certified-data/"
         },
         "license": {
           "url": {
@@ -11381,8 +11381,8 @@
       "name": "us/fl/collier",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://hub-collierbcc.opendata.arcgis.com/datasets/CollierBCC::address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://hub-collierbcc.opendata.arcgis.com/datasets/CollierBCC::address-points/about"
         },
         "license": {
           "url": {
@@ -11420,8 +11420,8 @@
       "name": "us/fl/columbia",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fgis.columbiacountyfla.com%2Fhosting%2Frest%2Fservices%2FAddresses%2FFeatureServer%2F1&source=sd",
+          "archive": "https://web.archive.org/web/2025/https://www.arcgis.com/home/webmap/viewer.html?url=https%3A%2F%2Fgis.columbiacountyfla.com%2Fhosting%2Frest%2Fservices%2FAddresses%2FFeatureServer%2F1&source=sd"
         },
         "license": {
           "url": {
@@ -11459,8 +11459,8 @@
       "name": "us/fl/desoto",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://skyview.hornershifrin.com/DesotoCoFL/",
+          "archive": "https://web.archive.org/web/2025/https://skyview.hornershifrin.com/DesotoCoFL/"
         },
         "license": {
           "url": {
@@ -11498,8 +11498,8 @@
       "name": "us/fl/duval",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maps.coj.net/",
+          "archive": "https://web.archive.org/web/2025/https://maps.coj.net/"
         },
         "license": {
           "url": {
@@ -11537,8 +11537,8 @@
       "name": "us/fl/flagler",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-fcmaps.opendata.arcgis.com/datasets/FCMAPS::flagler-county-address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://data-fcmaps.opendata.arcgis.com/datasets/FCMAPS::flagler-county-address-points/about"
         },
         "license": {
           "url": {
@@ -11576,8 +11576,8 @@
       "name": "us/fl/hardee",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://hardee.maps.arcgis.com/home/index.html",
+          "archive": "https://web.archive.org/web/2025/https://hardee.maps.arcgis.com/home/index.html"
         },
         "license": {
           "url": {
@@ -11615,8 +11615,8 @@
       "name": "us/fl/hendry",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.hendryfla.net/datasets/a84275b4f69d468a883d4715c98c29bc/about",
+          "archive": "https://web.archive.org/web/2025/https://gis.hendryfla.net/datasets/a84275b4f69d468a883d4715c98c29bc/about"
         },
         "license": {
           "url": {
@@ -11654,8 +11654,8 @@
       "name": "us/fl/hernando",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-hccentralgis.hub.arcgis.com/",
+          "archive": "https://web.archive.org/web/2026/https://data-hccentralgis.hub.arcgis.com/"
         },
         "license": {
           "url": {
@@ -11693,8 +11693,8 @@
       "name": "us/fl/highlands",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://hcbcc.maps.arcgis.com/home/item.html?id=f20fc360487d4b73a55bf5930a988c53",
+          "archive": "https://web.archive.org/web/2025/https://hcbcc.maps.arcgis.com/home/item.html?id=f20fc360487d4b73a55bf5930a988c53"
         },
         "license": {
           "url": {
@@ -11732,8 +11732,8 @@
       "name": "us/fl/indian_river",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://indianriver.gov/services/it/gis/index.php",
+          "archive": "https://web.archive.org/web/2025/https://indianriver.gov/services/it/gis/index.php"
         },
         "license": {
           "url": {
@@ -11771,8 +11771,8 @@
       "name": "us/fl/lake",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.lakecountyfl.gov/gisweb/",
+          "archive": "https://web.archive.org/web/2025/https://gis.lakecountyfl.gov/gisweb/"
         },
         "license": {
           "url": {
@@ -11810,8 +11810,8 @@
       "name": "us/fl/leon",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://geodata-tlcgis.opendata.arcgis.com/datasets/tlcgis::site-address-points-tallahassee-leon-county/about",
+          "archive": "https://web.archive.org/web/2025/https://geodata-tlcgis.opendata.arcgis.com/datasets/tlcgis::site-address-points-tallahassee-leon-county/about"
         },
         "license": {
           "url": {
@@ -11849,8 +11849,8 @@
       "name": "us/fl/martin",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-mcgov.opendata.arcgis.com/",
+          "archive": "https://web.archive.org/web/2025/https://data-mcgov.opendata.arcgis.com/"
         },
         "license": {
           "url": {
@@ -11888,8 +11888,8 @@
       "name": "us/fl/miami-dade",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis-mdc.opendata.arcgis.com/datasets/MDC::address-1/about",
+          "archive": "https://web.archive.org/web/2025/https://gis-mdc.opendata.arcgis.com/datasets/MDC::address-1/about"
         },
         "license": {
           "url": {
@@ -11927,8 +11927,8 @@
       "name": "us/fl/nassau",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maps.ncpafl.com/portal/apps/sites/#/data",
+          "archive": "https://web.archive.org/web/2025/https://maps.ncpafl.com/portal/apps/sites/#/data"
         },
         "license": {
           "url": {
@@ -11966,8 +11966,8 @@
       "name": "us/fl/okaloosa",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://myokaloosa.com/gis_data",
+          "archive": "https://web.archive.org/web/2025/https://myokaloosa.com/gis_data"
         },
         "license": {
           "url": {
@@ -12005,8 +12005,8 @@
       "name": "us/fl/osceola",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.osceola.org/portal/apps/sites/#/data",
+          "archive": "https://web.archive.org/web/2025/https://gis.osceola.org/portal/apps/sites/#/data"
         },
         "license": {
           "url": {
@@ -12044,8 +12044,8 @@
       "name": "us/fl/pasco",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.pascocountyfl.net/services/gis/index.php",
+          "archive": "https://web.archive.org/web/2025/https://www.pascocountyfl.net/services/gis/index.php"
         },
         "license": {
           "url": {
@@ -12083,8 +12083,8 @@
       "name": "us/fl/pinellas",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://new-pinellas-egis.opendata.arcgis.com/maps/site-address-points-911/about",
+          "archive": "https://web.archive.org/web/2025/https://new-pinellas-egis.opendata.arcgis.com/maps/site-address-points-911/about"
         },
         "license": {
           "url": {
@@ -12122,8 +12122,8 @@
       "name": "us/fl/polk",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.polk-county.net/portal/home/",
+          "archive": "https://web.archive.org/web/2025/https://gis.polk-county.net/portal/home/"
         },
         "license": {
           "url": {
@@ -12161,8 +12161,8 @@
       "name": "us/fl/putnam",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://putnam-pcgis.hub.arcgis.com/datasets/6006770008e44a56ac751f042043b8d2_0/about",
+          "archive": "https://web.archive.org/web/2025/https://putnam-pcgis.hub.arcgis.com/datasets/6006770008e44a56ac751f042043b8d2_0/about"
         },
         "license": {
           "url": {
@@ -12200,8 +12200,8 @@
       "name": "us/fl/st-johns",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-sjcfl.hub.arcgis.com/datasets/5c6b300e4fda4964ac0694f7a266be08_0/about",
+          "archive": "https://web.archive.org/web/2025/https://data-sjcfl.hub.arcgis.com/datasets/5c6b300e4fda4964ac0694f7a266be08_0/about"
         },
         "license": {
           "url": {
@@ -12239,8 +12239,8 @@
       "name": "us/fl/st-lucie",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-slc.opendata.arcgis.com/datasets/slc::addressmaster/about",
+          "archive": "https://web.archive.org/web/2025/https://data-slc.opendata.arcgis.com/datasets/slc::addressmaster/about"
         },
         "license": {
           "url": {
@@ -12278,8 +12278,8 @@
       "name": "us/fl/santa_rosa",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "http://data1-santarosagis.opendata.arcgis.com/datasets/structures",
+          "archive": "https://web.archive.org/web/2025/http://data1-santarosagis.opendata.arcgis.com/datasets/structures"
         },
         "license": {
           "url": {
@@ -12317,8 +12317,8 @@
       "name": "us/fl/sarasota",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-sarco.opendata.arcgis.com/datasets/sarco::addresspoint/about",
+          "archive": "https://web.archive.org/web/2025/https://data-sarco.opendata.arcgis.com/datasets/sarco::addresspoint/about"
         },
         "license": {
           "url": {
@@ -12356,8 +12356,8 @@
       "name": "us/fl/seminole",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "http://www.seminolecountyfl.gov/departments-services/information-services/gis-geographic-information-systems/gis-data.stml",
+          "archive": "https://web.archive.org/web/2025/http://www.seminolecountyfl.gov/departments-services/information-services/gis-geographic-information-systems/gis-data.stml"
         },
         "license": {
           "url": {
@@ -12395,8 +12395,8 @@
       "name": "us/fl/sumter",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://sumtercountyfl.gov/105/GIS",
+          "archive": "https://web.archive.org/web/2025/https://sumtercountyfl.gov/105/GIS"
         },
         "license": {
           "url": {
@@ -12434,8 +12434,8 @@
       "name": "us/fl/volusia",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://opendata-volusiacountyfl.hub.arcgis.com/datasets/VolusiaCountyFL::address-situs/about",
+          "archive": "https://web.archive.org/web/2025/https://opendata-volusiacountyfl.hub.arcgis.com/datasets/VolusiaCountyFL::address-situs/about"
         },
         "license": {
           "url": {
@@ -12473,8 +12473,8 @@
       "name": "us/fl/walton",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.co.walton.fl.us/910/GIS-Data",
+          "archive": "https://web.archive.org/web/2025/https://www.co.walton.fl.us/910/GIS-Data"
         },
         "license": {
           "url": {
@@ -12512,8 +12512,8 @@
       "name": "us/or/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://geohub.oregon.gov/datasets/oregon-geo::oregon-address-points/about",
+          "archive": "https://web.archive.org/web/2026/https://geohub.oregon.gov/datasets/oregon-geo::oregon-address-points/about"
         },
         "license": {
           "url": {
@@ -12551,8 +12551,8 @@
       "name": "us/ca/alameda",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.acgov.org/datasets/4610acbf49364583986d45ee4106cc3f_0/about",
+          "archive": "https://web.archive.org/web/2025/https://data.acgov.org/datasets/4610acbf49364583986d45ee4106cc3f_0/about"
         },
         "license": {
           "url": {
@@ -12590,8 +12590,8 @@
       "name": "us/ca/alpine",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.acgov.org/datasets/4610acbf49364583986d45ee4106cc3f_0/about",
+          "archive": "https://web.archive.org/web/2025/https://data.acgov.org/datasets/4610acbf49364583986d45ee4106cc3f_0/about"
         },
         "license": {
           "url": {
@@ -12629,8 +12629,8 @@
       "name": "us/ca/amador",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.amadorcounty.gov/departments/planning/gis-and-mapping",
+          "archive": "https://web.archive.org/web/2026/https://www.amadorcounty.gov/departments/planning/gis-and-mapping"
         },
         "license": {
           "url": {
@@ -12668,8 +12668,8 @@
       "name": "us/ca/butte",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gisportal.buttecounty.net/portal/home/item.html?id=9144daa8e8744ebe80e587d859c0a0fe",
+          "archive": "https://web.archive.org/web/2025/https://gisportal.buttecounty.net/portal/home/item.html?id=9144daa8e8744ebe80e587d859c0a0fe"
         },
         "license": {
           "url": {
@@ -12707,8 +12707,8 @@
       "name": "us/ca/calaveras",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://opendata-calaveras-gis.opendata.arcgis.com/",
+          "archive": "https://web.archive.org/web/2025/https://opendata-calaveras-gis.opendata.arcgis.com/"
         },
         "license": {
           "url": {
@@ -12746,8 +12746,8 @@
       "name": "us/ca/colusa",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.countyofcolusaca.gov/713/GIS-Download-Library",
+          "archive": "https://web.archive.org/web/2026/https://www.countyofcolusaca.gov/713/GIS-Download-Library"
         },
         "license": {
           "url": {
@@ -12785,8 +12785,8 @@
       "name": "us/ca/contra_costa",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.contracosta.ca.gov/1818/GIS",
+          "archive": "https://web.archive.org/web/2026/https://www.contracosta.ca.gov/1818/GIS"
         },
         "license": {
           "url": {
@@ -12824,8 +12824,8 @@
       "name": "us/ca/del_norte",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "http://www.co.del-norte.ca.us/departments/information-technology/geographic-information-services-gis",
+          "archive": "https://web.archive.org/web/2025/http://www.co.del-norte.ca.us/departments/information-technology/geographic-information-services-gis"
         },
         "license": {
           "url": {
@@ -12863,8 +12863,8 @@
       "name": "us/ca/el_dorado",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "http://www.edcgov.us/Government/Surveyor/FAQs/G_I_S__FAQs.aspx",
+          "archive": "https://web.archive.org/web/2025/http://www.edcgov.us/Government/Surveyor/FAQs/G_I_S__FAQs.aspx"
         },
         "license": {
           "url": {
@@ -12902,8 +12902,8 @@
       "name": "us/ca/glenn",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://countyofglenn.maps.arcgis.com/home/index.html",
+          "archive": "https://web.archive.org/web/2025/https://countyofglenn.maps.arcgis.com/home/index.html"
         },
         "license": {
           "url": {
@@ -12941,8 +12941,8 @@
       "name": "us/ca/humboldt",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://humboldtgov.org/2495/GISMapping",
+          "archive": "https://web.archive.org/web/2025/https://humboldtgov.org/2495/GISMapping"
         },
         "license": {
           "url": {
@@ -12980,8 +12980,8 @@
       "name": "us/ca/imperial",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis-imperialcounty.opendata.arcgis.com/",
+          "archive": "https://web.archive.org/web/2025/https://gis-imperialcounty.opendata.arcgis.com/"
         },
         "license": {
           "url": {
@@ -13019,8 +13019,8 @@
       "name": "us/ca/inyo",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gisdata.inyo.gov/datasets/c9c42ea84e4a4450a6d7c5aac50ff69c_0/explore",
+          "archive": "https://web.archive.org/web/2025/https://gisdata.inyo.gov/datasets/c9c42ea84e4a4450a6d7c5aac50ff69c_0/explore"
         },
         "license": {
           "url": {
@@ -13058,8 +13058,8 @@
       "name": "us/ca/kern",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maps.kerncounty.com/H5/index.html?viewer=KCPublic",
+          "archive": "https://web.archive.org/web/2025/https://maps.kerncounty.com/H5/index.html?viewer=KCPublic"
         },
         "license": {
           "url": {
@@ -13097,8 +13097,8 @@
       "name": "us/ca/kings",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://kingscomdev.maps.arcgis.com/apps/webappviewer/index.html?id=35c6e6dac50446b9945154c9fc7f46c8",
+          "archive": "https://web.archive.org/web/2025/https://kingscomdev.maps.arcgis.com/apps/webappviewer/index.html?id=35c6e6dac50446b9945154c9fc7f46c8"
         },
         "license": {
           "url": {
@@ -13136,8 +13136,8 @@
       "name": "us/ca/lake",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.lakecountyca.gov/portal/home/index.html",
+          "archive": "https://web.archive.org/web/2026/https://gis.lakecountyca.gov/portal/home/index.html"
         },
         "license": {
           "url": {
@@ -13175,8 +13175,8 @@
       "name": "us/ca/lassen",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.lassencounty.gov/180/Assessor",
+          "archive": "https://web.archive.org/web/2026/https://www.lassencounty.gov/180/Assessor"
         },
         "license": {
           "url": {
@@ -13214,8 +13214,8 @@
       "name": "us/ca/madera",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.maderacounty.com/government/geographic-information-system-gis",
+          "archive": "https://web.archive.org/web/2025/https://www.maderacounty.com/government/geographic-information-system-gis"
         },
         "license": {
           "url": {
@@ -13253,8 +13253,8 @@
       "name": "us/ca/marin",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gisopendata.marincounty.gov/datasets/marincounty::situs-address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://gisopendata.marincounty.gov/datasets/marincounty::situs-address-points/about"
         },
         "license": {
           "url": {
@@ -13292,8 +13292,8 @@
       "name": "us/ca/mariposa",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://mariposacounty.maps.arcgis.com/apps/webappviewer/index.html?id=9bd5959421464e43b64ad0bbcc166fce",
+          "archive": "https://web.archive.org/web/2025/https://mariposacounty.maps.arcgis.com/apps/webappviewer/index.html?id=9bd5959421464e43b64ad0bbcc166fce"
         },
         "license": {
           "url": {
@@ -13331,8 +13331,8 @@
       "name": "us/ca/mendocino",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.mendocinocounty.gov/apps/mendocino-county::mendocino-county-gis-1/",
+          "archive": "https://web.archive.org/web/2026/https://gis.mendocinocounty.gov/apps/mendocino-county::mendocino-county-gis-1/"
         },
         "license": {
           "url": {
@@ -13370,8 +13370,8 @@
       "name": "us/ca/merced",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://geostack-mercedcounty.opendata.arcgis.com/datasets/MercedCounty::merced-county-site-address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://geostack-mercedcounty.opendata.arcgis.com/datasets/MercedCounty::merced-county-site-address-points/about"
         },
         "license": {
           "url": {
@@ -13448,8 +13448,8 @@
       "name": "us/ca/mono",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis-monomammoth.opendata.arcgis.com/datasets/MonoMammoth::address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://gis-monomammoth.opendata.arcgis.com/datasets/MonoMammoth::address-points/about"
         },
         "license": {
           "url": {
@@ -13487,8 +13487,8 @@
       "name": "us/ca/monterey",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis-montereyco.opendata.arcgis.com/datasets/MontereyCo::addresses/about",
+          "archive": "https://web.archive.org/web/2025/https://gis-montereyco.opendata.arcgis.com/datasets/MontereyCo::addresses/about"
         },
         "license": {
           "url": {
@@ -13526,8 +13526,8 @@
       "name": "us/ca/napa",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gisdata.countyofnapa.org/datasets/napacounty::addresses-all/about",
+          "archive": "https://web.archive.org/web/2025/https://gisdata.countyofnapa.org/datasets/napacounty::addresses-all/about"
         },
         "license": {
           "url": {
@@ -13565,8 +13565,8 @@
       "name": "us/ca/nevada",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maps-nevcounty.opendata.arcgis.com/datasets/nevcounty::parcel-situs-address/about",
+          "archive": "https://web.archive.org/web/2025/https://maps-nevcounty.opendata.arcgis.com/datasets/nevcounty::parcel-situs-address/about"
         },
         "license": {
           "url": {
@@ -13604,8 +13604,8 @@
       "name": "us/ca/orange",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-ocpw.opendata.arcgis.com/datasets/28dca2ac9290452f836906e583313eb7_0/explore",
+          "archive": "https://web.archive.org/web/2025/https://data-ocpw.opendata.arcgis.com/datasets/28dca2ac9290452f836906e583313eb7_0/explore"
         },
         "license": {
           "url": {
@@ -13643,8 +13643,8 @@
       "name": "us/ca/placer",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.placer.ca.gov/2842/GIS-and-Online-Maps",
+          "archive": "https://web.archive.org/web/2025/https://www.placer.ca.gov/2842/GIS-and-Online-Maps"
         },
         "license": {
           "url": {
@@ -13682,8 +13682,8 @@
       "name": "us/ca/plumas",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://plumascounty.us/2199/Interactive-GIS-Data-to-Download-Page",
+          "archive": "https://web.archive.org/web/2025/https://plumascounty.us/2199/Interactive-GIS-Data-to-Download-Page"
         },
         "license": {
           "url": {
@@ -13721,8 +13721,8 @@
       "name": "us/ca/riverside",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gisopendata-countyofriverside.opendata.arcgis.com/datasets/CountyofRiverside::address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://gisopendata-countyofriverside.opendata.arcgis.com/datasets/CountyofRiverside::address-points/about"
         },
         "license": {
           "url": {
@@ -13760,8 +13760,8 @@
       "name": "us/ca/sacramento",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-sacramentocounty.opendata.arcgis.com/datasets/sacramentocounty::address-1/about",
+          "archive": "https://web.archive.org/web/2025/https://data-sacramentocounty.opendata.arcgis.com/datasets/sacramentocounty::address-1/about"
         },
         "license": {
           "url": {
@@ -13799,8 +13799,8 @@
       "name": "us/ca/san_benito",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://cosb.maps.arcgis.com/home/item.html?id=f7dd7210ee114965aeeac18e9886daec",
+          "archive": "https://web.archive.org/web/2025/https://cosb.maps.arcgis.com/home/item.html?id=f7dd7210ee114965aeeac18e9886daec"
         },
         "license": {
           "url": {
@@ -13838,8 +13838,8 @@
       "name": "us/ca/san_bernardino",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://open.sbcounty.gov/datasets/sbcounty::countywide-parcels/about",
+          "archive": "https://web.archive.org/web/2025/https://open.sbcounty.gov/datasets/sbcounty::countywide-parcels/about"
         },
         "license": {
           "url": {
@@ -13877,8 +13877,8 @@
       "name": "us/ca/san_diego",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://geo.sandag.org/portal/home/item.html?id=b1c2fd749f6847ccae6040cf0f803647",
+          "archive": "https://web.archive.org/web/2025/https://geo.sandag.org/portal/home/item.html?id=b1c2fd749f6847ccae6040cf0f803647"
         },
         "license": {
           "url": {
@@ -13916,8 +13916,8 @@
       "name": "us/ca/san_joaquin",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://sjmap.org/GISDataDownload.htm",
+          "archive": "https://web.archive.org/web/2025/https://sjmap.org/GISDataDownload.htm"
         },
         "license": {
           "url": {
@@ -13955,8 +13955,8 @@
       "name": "us/ca/san_luis_obispo",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about",
+          "archive": "https://web.archive.org/web/2025/ttps://opendata.slocounty.ca.gov/datasets/SLOCounty::address-points/about"
         },
         "license": {
           "url": {
@@ -13994,8 +13994,8 @@
       "name": "us/ca/san_mateo",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.smcgov.org/",
+          "archive": "https://web.archive.org/web/2025/https://data.smcgov.org/"
         },
         "license": {
           "url": {
@@ -14033,8 +14033,8 @@
       "name": "us/ca/santa_barbara",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.countyofsb.org/1858/Mapping-GIS",
+          "archive": "https://web.archive.org/web/2025/https://www.countyofsb.org/1858/Mapping-GIS"
         },
         "license": {
           "url": {
@@ -14072,8 +14072,8 @@
       "name": "us/ca/santa_clara",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.santaclaracounty.gov/access-county-maps-portal",
+          "archive": "https://web.archive.org/web/2026/https://gis.santaclaracounty.gov/access-county-maps-portal"
         },
         "license": {
           "url": {
@@ -14111,8 +14111,8 @@
       "name": "us/ca/shasta",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-shasta.opendata.arcgis.com/datasets/Shasta::addresspoints-2/about",
+          "archive": "https://web.archive.org/web/2025/https://data-shasta.opendata.arcgis.com/datasets/Shasta::addresspoints-2/about"
         },
         "license": {
           "url": {
@@ -14150,8 +14150,8 @@
       "name": "us/ca/siskiyou",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://siskiyou.maps.arcgis.com/home/item.html?id=710e1a6aa9c949b0ab110b88b1647bc1",
+          "archive": "https://web.archive.org/web/2025/https://siskiyou.maps.arcgis.com/home/item.html?id=710e1a6aa9c949b0ab110b88b1647bc1"
         },
         "license": {
           "url": {
@@ -14189,8 +14189,8 @@
       "name": "us/ca/solano",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://solanocountygis.com/portal/home/item.html?id=e6dda522cedd4544940baf0c98bfa0ca",
+          "archive": "https://web.archive.org/web/2025/https://solanocountygis.com/portal/home/item.html?id=e6dda522cedd4544940baf0c98bfa0ca"
         },
         "license": {
           "url": {
@@ -14228,8 +14228,8 @@
       "name": "us/ca/sonoma",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis-sonomacounty.hub.arcgis.com/datasets/sonomacounty::addresses/about",
+          "archive": "https://web.archive.org/web/2025/https://gis-sonomacounty.hub.arcgis.com/datasets/sonomacounty::addresses/about"
         },
         "license": {
           "url": {
@@ -14267,8 +14267,8 @@
       "name": "us/ca/stanislaus",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://stancounty-gis.maps.arcgis.com/home/item.html?id=e8554b543e074d2d94b57dd056118119",
+          "archive": "https://web.archive.org/web/2026/https://stancounty-gis.maps.arcgis.com/home/item.html?id=e8554b543e074d2d94b57dd056118119"
         },
         "license": {
           "url": {
@@ -14306,8 +14306,8 @@
       "name": "us/ca/sutter",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.co.sutter.ca.us/doc/government/depts/cs/ps/cs_planning_services",
+          "archive": "https://web.archive.org/web/2025/https://www.co.sutter.ca.us/doc/government/depts/cs/ps/cs_planning_services"
         },
         "license": {
           "url": {
@@ -14345,8 +14345,8 @@
       "name": "us/ca/tehama",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://tehamartpa.org/gis-mapping/gis-data/",
+          "archive": "https://web.archive.org/web/2026/https://tehamartpa.org/gis-mapping/gis-data/"
         },
         "license": {
           "url": {
@@ -14384,8 +14384,8 @@
       "name": "us/ca/trinity",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://trinity-county-gis-data-portal-trinitycounty.hub.arcgis.com/",
+          "archive": "https://web.archive.org/web/2025/https://trinity-county-gis-data-portal-trinitycounty.hub.arcgis.com/"
         },
         "license": {
           "url": {
@@ -14423,8 +14423,8 @@
       "name": "us/ca/tulare",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis-tularecounty.opendata.arcgis.com/datasets/TulareCounty::site-structure-address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://gis-tularecounty.opendata.arcgis.com/datasets/TulareCounty::site-structure-address-points/about"
         },
         "license": {
           "url": {
@@ -14462,8 +14462,8 @@
       "name": "us/ca/tuolumne",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.tuolumnecounty.ca.gov/",
+          "archive": "https://web.archive.org/web/2025/https://www.tuolumnecounty.ca.gov/"
         },
         "license": {
           "url": {
@@ -14501,8 +14501,8 @@
       "name": "us/ca/yolo",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://yodata-yolo.opendata.arcgis.com/datasets/47a04e578bbe4d738569e335749d15ba_0/about",
+          "archive": "https://web.archive.org/web/2025/https://yodata-yolo.opendata.arcgis.com/datasets/47a04e578bbe4d738569e335749d15ba_0/about"
         },
         "license": {
           "url": {
@@ -14540,8 +14540,8 @@
       "name": "us/ca/yuba",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.yuba.gov/departments/community_development/gis/index.php",
+          "archive": "https://web.archive.org/web/2026/https://www.yuba.gov/departments/community_development/gis/index.php"
         },
         "license": {
           "url": {
@@ -14579,8 +14579,8 @@
       "name": "us/fl/lee",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gismapserver.leegov.com/gisserver910/rest/services/Layers/NG911AddressPoints/MapServer/0",
+          "archive": "https://web.archive.org/web/2025/https://www.leegov.com/gis/data/gis-data"
         },
         "license": {
           "url": {
@@ -14618,8 +14618,8 @@
       "name": "us/wi/waupaca",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data2017-04-05t135915451z-waupacacounty.opendata.arcgis.com/datasets/waupacacounty::addresses/about",
+          "archive": "https://web.archive.org/web/2025/https://data2017-04-05t135915451z-waupacacounty.opendata.arcgis.com/datasets/waupacacounty::addresses/about"
         },
         "license": {
           "url": {
@@ -14657,8 +14657,8 @@
       "name": "us/ca/sierra",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.sierracounty.ca.gov/249/Geographic-Information-System-GIS-Map",
+          "archive": "https://web.archive.org/web/2025/https://www.sierracounty.ca.gov/249/Geographic-Information-System-GIS-Map"
         },
         "license": {
           "url": {
@@ -14696,8 +14696,8 @@
       "name": "us/co/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://geodata.colorado.gov/datasets/b6e244650e7c472ba53667f19ee01181/",
+          "archive": "https://web.archive.org/web/2025/https://geodata.colorado.gov/datasets/b6e244650e7c472ba53667f19ee01181/"
         },
         "license": {
           "url": {
@@ -14735,8 +14735,8 @@
       "name": "us/mn/statewide",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.data.mn.gov/datasets/39e1d5e08885476c82adcad9896681b6",
+          "archive": "https://web.archive.org/web/2026/https://gis.data.mn.gov/datasets/39e1d5e08885476c82adcad9896681b6"
         },
         "license": {
           "url": {
@@ -14774,8 +14774,8 @@
       "name": "us/pa/lackawanna",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://scranton-open-data-scrantonplanning.hub.arcgis.com/datasets/6eb6dbd15aef44a0a2c2b388d893f906/about",
+          "archive": "https://web.archive.org/web/2025/https://scranton-open-data-scrantonplanning.hub.arcgis.com/datasets/6eb6dbd15aef44a0a2c2b388d893f906/about"
         },
         "license": {
           "url": {
@@ -14813,8 +14813,8 @@
       "name": "us/ga/clarke",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-athensclarke.opendata.arcgis.com/datasets/63ac622f811944588fb87371542e2979_0/explore?location=33.943554%2C-83.387600%2C11.41",
+          "archive": "https://web.archive.org/web/2026/https://data-athensclarke.opendata.arcgis.com/datasets/63ac622f811944588fb87371542e2979_0/explore?location=33.943554%2C-83.387600%2C11.41"
         },
         "license": {
           "url": {
@@ -14852,8 +14852,8 @@
       "name": "us/fl/orange",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://ocgis-datahub-ocfl.hub.arcgis.com/datasets/ocfl::address-point/about",
+          "archive": "https://web.archive.org/web/2025/https://ocgis-datahub-ocfl.hub.arcgis.com/datasets/ocfl::address-point/about"
         },
         "license": {
           "url": {
@@ -14891,8 +14891,8 @@
       "name": "us/fl/palm_beach",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://opendata2-pbcgov.opendata.arcgis.com/datasets/situs-addresses/about",
+          "archive": "https://web.archive.org/web/2025/https://opendata2-pbcgov.opendata.arcgis.com/datasets/situs-addresses/about"
         },
         "license": {
           "url": {
@@ -14930,8 +14930,8 @@
       "name": "us/nv/carson_city",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data-carsoncity.opendata.arcgis.com/datasets/CarsonCity::address-points/about",
+          "archive": "https://web.archive.org/web/2025/https://data-carsoncity.opendata.arcgis.com/datasets/CarsonCity::address-points/about"
         },
         "license": {
           "url": {
@@ -14969,8 +14969,8 @@
       "name": "us/mi/allegan",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://www.allegancounty.org/online-services/gis",
+          "archive": "https://web.archive.org/web/2025/https://www.allegancounty.org/online-services/gis"
         },
         "license": {
           "url": {
@@ -15008,8 +15008,8 @@
       "name": "us/mi/muskegon",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maps.muskegoncountygis.com/portal/apps/sites/#/gis-home",
+          "archive": "https://web.archive.org/web/2025/https://maps.muskegoncountygis.com/portal/apps/sites/#/gis-home"
         },
         "license": {
           "url": {
@@ -15047,8 +15047,8 @@
       "name": "us/mi/kent",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://gis.kentcountymi.gov/agisportal/apps/sites/#/kent-county-open-data-hub",
+          "archive": "https://web.archive.org/web/2025/https://gis.kentcountymi.gov/agisportal/apps/sites/#/kent-county-open-data-hub"
         },
         "license": {
           "url": {
@@ -15086,8 +15086,8 @@
       "name": "us/id/ada",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://city-of-boise.opendata.arcgis.com/search?q=addresses",
+          "archive": "https://web.archive.org/web/2025/https://city-of-boise.opendata.arcgis.com/search?q=addresses"
         },
         "license": {
           "url": {
@@ -15125,8 +15125,8 @@
       "name": "us/ms/adams",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15164,8 +15164,8 @@
       "name": "us/ms/alcorn",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15203,8 +15203,8 @@
       "name": "us/ms/chickasaw",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15242,8 +15242,8 @@
       "name": "us/ms/choctaw",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15281,8 +15281,8 @@
       "name": "us/ms/claiborne",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15320,8 +15320,8 @@
       "name": "us/ms/clay",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15359,8 +15359,8 @@
       "name": "us/ms/coahoma",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15398,8 +15398,8 @@
       "name": "us/ms/covington",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15437,8 +15437,8 @@
       "name": "us/ms/harrison",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15476,8 +15476,8 @@
       "name": "us/ms/itawamba",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15515,8 +15515,8 @@
       "name": "us/ms/jefferson",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15554,8 +15554,8 @@
       "name": "us/ms/jones",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15593,8 +15593,8 @@
       "name": "us/ms/lafayette",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15632,8 +15632,8 @@
       "name": "us/ms/madison",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15671,8 +15671,8 @@
       "name": "us/ms/noxubee",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15710,8 +15710,8 @@
       "name": "us/ms/oktibbeha",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15749,8 +15749,8 @@
       "name": "us/ms/pearl_river",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15788,8 +15788,8 @@
       "name": "us/ms/prentiss",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15827,8 +15827,8 @@
       "name": "us/ms/rankin",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15866,8 +15866,8 @@
       "name": "us/ms/simpson",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15905,8 +15905,8 @@
       "name": "us/ms/smith",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15944,8 +15944,8 @@
       "name": "us/ms/statewide-east",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -15983,8 +15983,8 @@
       "name": "us/ms/statewide-west",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -16022,8 +16022,8 @@
       "name": "us/ms/wayne",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -16061,8 +16061,8 @@
       "name": "us/ms/webster",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -16100,8 +16100,8 @@
       "name": "us/ms/winston",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0",
+          "archive": "https://web.archive.org/web/2025/https://maris.mississippi.edu/HTML/DATA/Cadastral.html#gsc.tab=0"
         },
         "license": {
           "url": {
@@ -16139,8 +16139,8 @@
       "name": "us/ms/desoto",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://desotocounty-dcms-gis.hub.arcgis.com/datasets/DCMS-GIS::addresses/about",
+          "archive": "https://web.archive.org/web/2025/https://desotocounty-dcms-gis.hub.arcgis.com/datasets/DCMS-GIS::addresses/about"
         },
         "license": {
           "url": {
@@ -17231,8 +17231,8 @@
       "name": "us/la/city_of_new_orleans",
       "collection": {
         "data_location": {
-          "primary": "https://batch.openaddresses.io/",
-          "archive": ""
+          "primary": "https://data.nola.gov/Public-Safety-and-Preparedness/Site-Address-Point/hfvu-md72",
+          "archive": "https://web.archive.org/web/2026/https://data.nola.gov/Public-Safety-and-Preparedness/Site-Address-Point/hfvu-md72"
         },
         "license": {
           "url": {
