@@ -2,6 +2,7 @@
 
 import datetime
 import json
+from typing import Any, TypeVar
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -163,12 +164,23 @@ class TestOAResourceConfig:
         assert _oa_from_dict(source="us/ca/alameda").country == "US"
 
 
+_T = TypeVar("_T", bound=HttpSource)
+
+
+def _load_one(datasets: list[Dataset], cls: type[_T]) -> _T:
+    [result] = load_http_resources(datasets)
+    assert isinstance(result, cls)
+    return result
+
+
 # ── load_oa_resources ─────────────────────────────────────────────────────────
 
 
-def _oa_resource(label: str, source: str, iso_3166_2: str | None = None) -> dict:
+def _oa_resource(
+    label: str, source: str, iso_3166_2: str | None = None
+) -> dict[str, Any]:
     area = {"iso_3166_1": source.split("/")[0].upper()}
-    if iso_3166_2:
+    if iso_3166_2 is not None:
         area["iso_3166_2"] = iso_3166_2
     return {
         "label": label,
@@ -498,7 +510,7 @@ class TestLoadHttpResources:
 
     def test_http_static_reads_url_and_country(self, tmp_path):
         datasets = self._datasets(tmp_path, "byggoastofnun", _HTTP_STATIC_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.url == "https://example.com/byggoastofnun.gpkg"
         assert r.country == "IS"
         assert r.provider == "byggoastofnun"
@@ -508,18 +520,18 @@ class TestLoadHttpResources:
         datasets = self._datasets(
             tmp_path, "nyc_dcp", _HTTP_STATIC_WITH_SUBDIVISION_JSON
         )
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.subdivision == "US-NY"
 
     def test_packaged_nyc_dcp_subdivision_from_string(self):
         datasets = Dataset.all_from_file(Dataset.path_for("nyc_dcp", DATASETS_DIR))
         assert datasets[0].coverage["areas"][0]["iso_3166_2"] == "US-NY"
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.subdivision == "US-NY"
 
     def test_http_static_no_subdivision(self, tmp_path):
         datasets = self._datasets(tmp_path, "byggoastofnun", _HTTP_STATIC_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.subdivision is None
 
     def test_http_monthly_probe_returns_cz_config(self, tmp_path):
@@ -530,7 +542,7 @@ class TestLoadHttpResources:
 
     def test_http_monthly_probe_uses_url_template(self, tmp_path):
         datasets = self._datasets(tmp_path, "cuzk", _HTTP_MONTHLY_PROBE_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, CZResourceConfig)
         assert r.url_template == "https://example.com/{date}_data.zip"
 
     def test_http_signed_api_returns_si_config(self, tmp_path):
@@ -541,7 +553,7 @@ class TestLoadHttpResources:
 
     def test_http_signed_api_uses_url(self, tmp_path):
         datasets = self._datasets(tmp_path, "gurs", _HTTP_SIGNED_API_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, SIResourceConfig)
         assert r.api_url == "https://example.com/signed-api"
 
     def test_skips_unregistered_provider(self, tmp_path):
@@ -708,7 +720,7 @@ class TestLoadHttpResourcesHeadProbe:
         assert isinstance(results[0], HttpHeadProbeConfig)
 
     def test_http_head_probe_reads_url_and_country(self, tmp_path):
-        r = load_http_resources(self._datasets(tmp_path))[0]
+        r = _load_one(self._datasets(tmp_path), HttpHeadProbeConfig)
         assert r.download_url == "https://example.com/bag.gpkg"
         assert r.country == "NL"
         assert r.provider == "pdok"

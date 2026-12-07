@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import datetime
+from typing import Any
 
 import requests
+from typing_extensions import override
 from overture_core.versioning import parse_http_last_modified_version
 
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
@@ -24,7 +26,7 @@ class CZResourceConfig(HttpSource):
         self.url_template = url_template
 
     @classmethod
-    def from_dict(cls, d: dict) -> "CZResourceConfig":
+    def from_dict(cls, d: dict[str, Any]) -> "CZResourceConfig":
         dd = d.get("data_download") or {}
         return cls(
             url_template=(dd.get("url", "") + dd.get("endpoint", ""))
@@ -67,10 +69,11 @@ class CZResourceConfig(HttpSource):
         url, _ = self._resolve()
         return url
 
-    def resolve_version(self, _context: dict) -> str:
+    def resolve_version(self, _context: dict[str, Any]) -> str:
         _, version = self._resolve()
         return version
 
+    @override
     def plan(self, run_date: datetime.date) -> CollectPlan:
         url, version = self._resolve(run_date)
         return self._download_plan(url, version)

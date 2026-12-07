@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import datetime
+from typing import Any
 
 import requests
+from typing_extensions import override
 
 from overture_dataset_configs.adapters.addresses._versioning import date_version
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
@@ -30,7 +32,7 @@ class SocrataResourceConfig(HttpSource):
         self.socrata_api = socrata_api
 
     @classmethod
-    def from_dict(cls, d: dict) -> "SocrataResourceConfig":
+    def from_dict(cls, d: dict[str, Any]) -> "SocrataResourceConfig":
         dd = d["data_download"]
         return cls(
             download_url=dd["url"] + dd.get("endpoint", ""),
@@ -49,6 +51,7 @@ class SocrataResourceConfig(HttpSource):
         )
         return self.download_url, version
 
+    @override
     def plan(self, run_date: datetime.date) -> CollectPlan:
         url, version = self._resolve()
         return self._download_plan(url, version)

@@ -19,7 +19,7 @@ import re
 import sys
 from functools import cache
 from pathlib import Path
-from typing import Annotated, Any, Literal, get_args
+from typing import Annotated, Any, Literal, cast, get_args
 
 import botocore
 import botocore.session
@@ -52,7 +52,7 @@ Month = Annotated[int, Field(ge=1, le=12)]
 Theme = Literal[
     "addresses", "base", "buildings", "divisions", "places", "transportation"
 ]
-THEMES: tuple[str, ...] = get_args(Theme)
+THEMES: tuple[Theme, ...] = cast("tuple[Theme, ...]", get_args(Theme))
 
 
 def _no_duplicates(kind: str):
@@ -84,7 +84,7 @@ Frequency = Literal[
     "Annually",
     "Infrequent",
 ]
-FREQUENCIES: tuple[str, ...] = get_args(Frequency)
+FREQUENCIES: tuple[Frequency, ...] = cast("tuple[Frequency, ...]", get_args(Frequency))
 
 # How raw data reaches Overture. See `Delivery`.
 DeliveryMethod = Literal["api", "bucket", "file_download"]
@@ -102,11 +102,21 @@ DataFormat = Literal[
     "tsv",
     "xlsx",
 ]
-DELIVERY_METHODS: tuple[str, ...] = get_args(DeliveryMethod)
-DELIVERY_DIRECTIONS: tuple[str, ...] = get_args(DeliveryDirection)
-DELIVERY_AUTHS: tuple[str, ...] = get_args(DeliveryAuth)
-DELIVERY_TRIGGERS: tuple[str, ...] = get_args(DeliveryTrigger)
-DATA_FORMATS: tuple[str, ...] = get_args(DataFormat)
+DELIVERY_METHODS: tuple[DeliveryMethod, ...] = cast(
+    "tuple[DeliveryMethod, ...]", get_args(DeliveryMethod)
+)
+DELIVERY_DIRECTIONS: tuple[DeliveryDirection, ...] = cast(
+    "tuple[DeliveryDirection, ...]", get_args(DeliveryDirection)
+)
+DELIVERY_AUTHS: tuple[DeliveryAuth, ...] = cast(
+    "tuple[DeliveryAuth, ...]", get_args(DeliveryAuth)
+)
+DELIVERY_TRIGGERS: tuple[DeliveryTrigger, ...] = cast(
+    "tuple[DeliveryTrigger, ...]", get_args(DeliveryTrigger)
+)
+DATA_FORMATS: tuple[DataFormat, ...] = cast(
+    "tuple[DataFormat, ...]", get_args(DataFormat)
+)
 
 
 class _StrictModel(BaseModel):

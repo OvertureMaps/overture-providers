@@ -8,6 +8,7 @@ explicit file list.
 """
 
 import json
+from typing import Any
 
 import pytest
 
@@ -28,7 +29,7 @@ from overture_dataset_configs.schema import (
 )
 
 
-def _valid_doc() -> dict:
+def _valid_doc() -> dict[str, Any]:
     """A minimal document exercising every optional section, kept valid."""
     return {
         "provider": {
@@ -447,6 +448,7 @@ def test_accepts_delivery_at_both_levels(tmp_path, fields):
     doc["delivery"] = fields
     doc["resources"][0]["collection"]["delivery"] = fields
     parsed = validate_file(_write(tmp_path, doc))
+    assert parsed.delivery is not None
     assert parsed.delivery.model_dump(exclude_none=True) == fields
     assert parsed.resources[0].collection.delivery == Delivery(**fields)
 

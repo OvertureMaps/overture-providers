@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import datetime
-from typing import Optional
+from typing import Any, Optional
 from urllib.parse import urlparse, parse_qs
 
 import requests
+from typing_extensions import override
 from overture_core.versioning import parse_http_last_modified_version
 
 from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
@@ -36,7 +37,7 @@ class OAResourceConfig:
         self.dataset = dataset
 
     @classmethod
-    def from_dict(cls, d: dict) -> "OAResourceConfig":
+    def from_dict(cls, d: dict[str, Any]) -> "OAResourceConfig":
         return cls(
             source=d["source"],
             batch_api=d["batch_api"],
@@ -73,7 +74,7 @@ class HttpResourceConfig(HttpSource):
         self.subdivision = subdivision
 
     @classmethod
-    def from_dict(cls, d: dict) -> "HttpResourceConfig":
+    def from_dict(cls, d: dict[str, Any]) -> "HttpResourceConfig":
         return cls(
             name=d["name"],
             url=d["url"],
@@ -87,7 +88,7 @@ class HttpResourceConfig(HttpSource):
         # WFS URLs have a meaningless path segment; derive filename from outputFormat.
         parsed = urlparse(self.url)
         fmt = parse_qs(parsed.query).get("outputFormat", [None])[0]
-        if fmt:
+        if fmt is not None and fmt:
             return f"source.{fmt.split('/')[-1].lower()}"
         path_name = parsed.path.split("/")[-1]
         return path_name if path_name else "source"
@@ -95,9 +96,10 @@ class HttpResourceConfig(HttpSource):
     def resolve_url(self) -> str:
         return self.url
 
-    def resolve_version(self, context: dict) -> str:
-        return context["ds"]
+    def resolve_version(self, context: dict[str, Any]) -> str:
+        return str(context["ds"])
 
+    @override
     def plan(self, run_date: datetime.date) -> CollectPlan:
         return self._download_plan(self.url, date_version(run_date))
 
@@ -138,6 +140,7 @@ class HttpHeadProbeConfig(HttpSource):
         )
         return self.download_url, version
 
+    @override
     def plan(self, run_date: datetime.date) -> CollectPlan:
         url, version = self._resolve(run_date)
         return self._download_plan(url, version)

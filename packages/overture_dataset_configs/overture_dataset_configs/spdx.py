@@ -35,7 +35,7 @@ class LicenseTextError(Exception):
 def _get(name: str) -> str:
     url = SPDX_TEXT_URL.format(id=urllib.parse.quote(name))
     with urllib.request.urlopen(url, timeout=_TIMEOUT_SECONDS) as response:
-        return response.read().decode("utf-8")
+        return str(response.read().decode("utf-8"))
 
 
 def fetch_license_text(spdx_id: str) -> str:

@@ -77,34 +77,47 @@ def load_http_resources(
     datasets: list[Dataset],
 ) -> list[HttpSource]:
     """Build HTTP resource configs from datasets, dispatching by provider and resource label."""
-    results = []
+    results: list[HttpSource] = []
     for dataset in datasets:
         cls = _http_loader_for(dataset)
         if cls is None:
             continue
-        collection = dataset.collection
 
         if cls in (HttpResourceConfig, HttpHeadProbeConfig):
             areas = dataset.coverage.get("areas", [])
-            country = areas[0]["iso_3166_1"] if areas else None
-            iso_3166_2 = areas[0].get("iso_3166_2") if areas else None
+            if not areas:
+                raise ValueError(f"No coverage area for dataset '{dataset.dataset_id}'")
+            country = str(areas[0]["iso_3166_1"])
+            iso_3166_2 = areas[0].get("iso_3166_2")
             # The schema types iso_3166_2 as a string; a list from an
             # unvalidated config yields its first entry.
             if isinstance(iso_3166_2, list):
                 iso_3166_2 = iso_3166_2[0] if iso_3166_2 else None
-            subdivision = iso_3166_2 or None
-            common = {
-                "name": dataset.resource_label,
-                "provider": dataset.provider_label,
-                "country": country,
-                "subdivision": subdivision,
-            }
+            subdivision = str(iso_3166_2) if iso_3166_2 else None
             if cls is HttpResourceConfig:
-                results.append(HttpResourceConfig(url=dataset.download_url, **common))
+                results.append(
+                    HttpResourceConfig(
+                        name=dataset.resource_label,
+                        url=dataset.download_url,
+                        provider=dataset.provider_label,
+                        country=country,
+                        subdivision=subdivision,
+                    )
+                )
             else:
                 results.append(
-                    HttpHeadProbeConfig(download_url=dataset.download_url, **common)
+                    HttpHeadProbeConfig(
+                        name=dataset.resource_label,
+                        provider=dataset.provider_label,
+                        country=country,
+                        download_url=dataset.download_url,
+                        subdivision=subdivision,
+                    )
                 )
+        elif issubclass(
+            cls, (CZResourceConfig, SIResourceConfig, SocrataResourceConfig)
+        ):
+            results.append(cls.from_dict(dataset.collection))
         else:
-            results.append(cls.from_dict(collection))
+            raise TypeError(f"No dict loader for {cls.__name__}")
     return results

@@ -1,8 +1,10 @@
 """Tests for the ``overture-datasets`` CLI."""
 
 import json
+from typing import Any, cast
 
 import pytest
+from rich.style import Style
 
 from overture_dataset_configs import banner, cli
 from overture_dataset_configs.cli import (
@@ -24,7 +26,7 @@ def fake_spdx(monkeypatch):
     )
 
 
-def run(capsys, *argv) -> tuple[int, str, str]:
+def run(capsys: pytest.CaptureFixture[str], *argv: object) -> tuple[int, str, str]:
     rc = main([str(a) for a in argv])
     captured = capsys.readouterr()
     return rc, captured.out, captured.err
@@ -552,7 +554,8 @@ class TestMenu:
 
     def test_menu_covers_every_command(self):
         parser = cli.build_parser()
-        top = {a.dest for a in parser._subparsers._group_actions[0]._choices_actions}
+        subparsers = cast("Any", parser._subparsers)
+        top = {a.dest for a in subparsers._group_actions[0]._choices_actions}
         assert top <= {name.split()[0] for name, _summary in cli.MENU}
 
     def test_banner_shown_with_color_always(self, capsys):
@@ -563,5 +566,9 @@ class TestMenu:
     def test_banner_renders_gradient(self):
         text = banner.render_banner()
         assert "█" in text.plain
-        colors = {s.style.color.triplet for s in text.spans if s.style.color}
+        colors = {
+            s.style.color.triplet
+            for s in text.spans
+            if isinstance(s.style, Style) and s.style.color is not None
+        }
         assert len(colors) > 10  # a gradient, not a flat color

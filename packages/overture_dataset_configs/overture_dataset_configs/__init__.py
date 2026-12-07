@@ -3,9 +3,10 @@
 import json
 from importlib.resources import files
 from importlib.resources.abc import Traversable
-from typing import Any
+from typing import Any, cast
 
-_DATASETS = files(__package__) / "datasets"
+_PACKAGE = __name__
+_DATASETS = files(_PACKAGE) / "datasets"
 
 
 def _path(provider: str) -> Traversable:
@@ -34,6 +35,9 @@ def load_config(provider: str) -> dict[str, Any]:
 
 def load_license_policy() -> dict[str, list[str]]:
     """Return the per-theme allowlist of license identifiers."""
-    return json.loads(
-        (files(__package__) / "license_policy.json").read_text(encoding="utf-8")
+    return cast(
+        "dict[str, list[str]]",
+        json.loads(
+            (files(_PACKAGE) / "license_policy.json").read_text(encoding="utf-8")
+        ),
     )
