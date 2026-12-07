@@ -7807,7 +7807,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/yun/regionwide.json.",
         "api": {
@@ -7845,7 +7845,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/khh/regionwide.json.",
         "api": {
@@ -7883,7 +7883,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/txg/regionwide.json.",
         "api": {
@@ -7921,7 +7921,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/kee/regionwide.json.",
         "api": {
@@ -7959,7 +7959,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/cha/regionwide.json.",
         "api": {
@@ -7997,7 +7997,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/tpe/regionwide.json.",
         "api": {
@@ -8035,7 +8035,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/tnn/regionwide.json.",
         "api": {
@@ -8073,7 +8073,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/nwt/regionwide.json.",
         "api": {
@@ -8966,7 +8966,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/kin/regionwide.json.",
         "api": {
@@ -9004,7 +9004,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/pen/regionwide.json.",
         "api": {
@@ -9042,7 +9042,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/hsz/regionwide.json.",
         "api": {
@@ -9080,7 +9080,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/hsq/regionwide.json.",
         "api": {
@@ -9118,7 +9118,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/pif/regionwide.json.",
         "api": {
@@ -9156,7 +9156,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/hua/regionwide.json.",
         "api": {
@@ -9194,7 +9194,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/cyq/regionwide.json.",
         "api": {
@@ -9232,7 +9232,7 @@
               "iso_3166_1": "TW"
             }
           ],
-          "description": "Local"
+          "description": "Regional"
         },
         "notes": "Distributed by OpenAddresses. See also: https://github.com/openaddresses/openaddresses/blob/master/sources/tw/ttt/regionwide.json.",
         "api": {
