@@ -13,6 +13,7 @@ dependencies = [
     "botocore>=1.31",
     "requests>=2.31",
     "rich>=13.0",
+    "typing-extensions>=4.4",
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -38,7 +39,7 @@ build-backend = "setuptools.build_meta"
 include = ["overture_dataset_configs*"]
 
 [tool.setuptools.package-data]
-overture_dataset_configs = ["datasets/*.json", "license_policy.json", "license_priority.json"]
+overture_dataset_configs = ["datasets/*.json", "license_policy.json", "license_priority.json", "py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

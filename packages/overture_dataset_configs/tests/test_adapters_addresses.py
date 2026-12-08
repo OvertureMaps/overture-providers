@@ -2,9 +2,11 @@
 
 import datetime
 import json
+from typing import Any, TypeVar
 from unittest.mock import MagicMock, patch
 
 import pytest
+from typing_extensions import override
 from requests.exceptions import HTTPError
 
 from overture_dataset_configs.adapters.addresses.collect import fetch_all_oa_jobs
@@ -22,6 +24,7 @@ from overture_dataset_configs.adapters.addresses import (
     SIResourceConfig,
     SocrataResourceConfig,
 )
+from config_factory import EMPTY_URLS, resource, write_dataset
 from overture_dataset_configs.dataset import Dataset
 from overture_dataset_configs.dataset import DATASETS_DIR
 
@@ -163,12 +166,42 @@ class TestOAResourceConfig:
         assert _oa_from_dict(source="us/ca/alameda").country == "US"
 
 
+_T = TypeVar("_T", bound=HttpSource)
+
+
+def _load_one(datasets: list[Dataset], cls: type[_T]) -> _T:
+    [result] = load_http_resources(datasets)
+    assert isinstance(result, cls)
+    return result
+
+
+def _complete(content: str) -> str:
+    """Fill the sections the schema requires and the tests below leave out."""
+    doc = json.loads(content)
+    doc["provider"]["url"] = EMPTY_URLS
+    for res in doc["resources"]:
+        coverage = res["collection"].get("coverage", {"areas": [{"iso_3166_1": "XX"}]})
+        coverage.setdefault("description", "")
+        res["collection"] = resource(res["label"], res["collection"])["collection"]
+        res["collection"]["coverage"] = coverage
+    return json.dumps(doc)
+
+
+def _dataset(tmp_path, provider: str, collection=None) -> Dataset:
+    """A schema-valid single-resource dataset whose collection merges ``collection``."""
+    return Dataset.from_file(
+        write_dataset(tmp_path, provider, [resource("r", collection)])
+    )
+
+
 # ── load_oa_resources ─────────────────────────────────────────────────────────
 
 
-def _oa_resource(label: str, source: str, iso_3166_2: str | None = None) -> dict:
+def _oa_resource(
+    label: str, source: str, iso_3166_2: str | None = None
+) -> dict[str, Any]:
     area = {"iso_3166_1": source.split("/")[0].upper()}
-    if iso_3166_2:
+    if iso_3166_2 is not None:
         area["iso_3166_2"] = iso_3166_2
     return {
         "label": label,
@@ -226,12 +259,12 @@ _NON_OA_JSON = json.dumps(
 class TestLoadOaResources:
     def _oa_datasets(self, tmp_path) -> list[Dataset]:
         f = tmp_path / "open_addresses.json"
-        f.write_text(_OA_JSON)
+        f.write_text(_complete(_OA_JSON))
         return Dataset.all_from_file(f)
 
     def _non_oa_datasets(self, tmp_path) -> list[Dataset]:
         f = tmp_path / "some_other.json"
-        f.write_text(_NON_OA_JSON)
+        f.write_text(_complete(_NON_OA_JSON))
         return Dataset.all_from_file(f)
 
     def test_returns_one_config_per_resource(self, tmp_path):
@@ -408,33 +441,6 @@ _HTTP_STATIC_JSON = json.dumps(
     }
 )
 
-_HTTP_STATIC_WITH_SUBDIVISION_JSON = json.dumps(
-    {
-        "provider": {
-            "label": "nyc_dcp",
-            "name": "NYC DCP",
-            "url": {},
-        },
-        "resources": [
-            {
-                "label": "test_resource",
-                "name": "Test Resource",
-                "collection": {
-                    "data_download": {
-                        "type": "http",
-                        "url": "https://example.com/data.zip",
-                    },
-                    "coverage": {
-                        "areas": [{"iso_3166_1": "US", "iso_3166_2": ["US-NY"]}]
-                    },
-                },
-                "ingestion": {},
-                "matching": {},
-            }
-        ],
-    }
-)
-
 _HTTP_MONTHLY_PROBE_JSON = json.dumps(
     {
         "provider": {
@@ -487,7 +493,7 @@ _HTTP_SIGNED_API_JSON = json.dumps(
 class TestLoadHttpResources:
     def _datasets(self, tmp_path, label: str, content: str) -> list[Dataset]:
         f = tmp_path / f"{label}.json"
-        f.write_text(content)
+        f.write_text(_complete(content))
         return Dataset.all_from_file(f)
 
     def test_http_static_returns_http_resource_config(self, tmp_path):
@@ -498,28 +504,21 @@ class TestLoadHttpResources:
 
     def test_http_static_reads_url_and_country(self, tmp_path):
         datasets = self._datasets(tmp_path, "byggoastofnun", _HTTP_STATIC_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.url == "https://example.com/byggoastofnun.gpkg"
         assert r.country == "IS"
         assert r.provider == "byggoastofnun"
         assert r.name == "byggoastofnun"
 
-    def test_http_static_subdivision_from_list(self, tmp_path):
-        datasets = self._datasets(
-            tmp_path, "nyc_dcp", _HTTP_STATIC_WITH_SUBDIVISION_JSON
-        )
-        r = load_http_resources(datasets)[0]
-        assert r.subdivision == "US-NY"
-
     def test_packaged_nyc_dcp_subdivision_from_string(self):
         datasets = Dataset.all_from_file(Dataset.path_for("nyc_dcp", DATASETS_DIR))
-        assert datasets[0].coverage["areas"][0]["iso_3166_2"] == "US-NY"
-        r = load_http_resources(datasets)[0]
+        assert datasets[0].coverage.areas[0].iso_3166_2 == "US-NY"
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.subdivision == "US-NY"
 
     def test_http_static_no_subdivision(self, tmp_path):
         datasets = self._datasets(tmp_path, "byggoastofnun", _HTTP_STATIC_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, HttpResourceConfig)
         assert r.subdivision is None
 
     def test_http_monthly_probe_returns_cz_config(self, tmp_path):
@@ -530,7 +529,7 @@ class TestLoadHttpResources:
 
     def test_http_monthly_probe_uses_url_template(self, tmp_path):
         datasets = self._datasets(tmp_path, "cuzk", _HTTP_MONTHLY_PROBE_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, CZResourceConfig)
         assert r.url_template == "https://example.com/{date}_data.zip"
 
     def test_http_signed_api_returns_si_config(self, tmp_path):
@@ -541,7 +540,7 @@ class TestLoadHttpResources:
 
     def test_http_signed_api_uses_url(self, tmp_path):
         datasets = self._datasets(tmp_path, "gurs", _HTTP_SIGNED_API_JSON)
-        r = load_http_resources(datasets)[0]
+        r = _load_one(datasets, SIResourceConfig)
         assert r.api_url == "https://example.com/signed-api"
 
     def test_skips_unregistered_provider(self, tmp_path):
@@ -593,14 +592,24 @@ class TestSIResourceConfig:
     def _si(self) -> SIResourceConfig:
         return SIResourceConfig(api_url=self._API_URL)
 
-    def test_from_dict_uses_url(self):
-        r = SIResourceConfig.from_dict(
-            {"data_download": {"type": "http", "url": "https://custom.example.com/api"}}
+    def test_from_dataset_uses_url(self, tmp_path):
+        ds = _dataset(
+            tmp_path,
+            "gurs",
+            {
+                "data_download": {
+                    "type": "http",
+                    "url": "https://custom.example.com/api",
+                }
+            },
         )
-        assert r.api_url == "https://custom.example.com/api"
+        assert (
+            SIResourceConfig.from_dataset(ds).api_url
+            == "https://custom.example.com/api"
+        )
 
-    def test_from_dict_falls_back_to_default(self):
-        r = SIResourceConfig.from_dict({})
+    def test_from_dataset_falls_back_to_default(self, tmp_path):
+        r = SIResourceConfig.from_dataset(_dataset(tmp_path, "gurs"))
         from overture_dataset_configs.adapters.addresses.gurs import (
             _SI_API_URL,
         )
@@ -699,7 +708,7 @@ class TestHttpHeadProbeConfig:
 class TestLoadHttpResourcesHeadProbe:
     def _datasets(self, tmp_path) -> list[Dataset]:
         f = tmp_path / "pdok.json"
-        f.write_text(_HTTP_HEAD_PROBE_JSON)
+        f.write_text(_complete(_HTTP_HEAD_PROBE_JSON))
         return Dataset.all_from_file(f)
 
     def test_http_head_probe_returns_head_probe_config(self, tmp_path):
@@ -708,7 +717,7 @@ class TestLoadHttpResourcesHeadProbe:
         assert isinstance(results[0], HttpHeadProbeConfig)
 
     def test_http_head_probe_reads_url_and_country(self, tmp_path):
-        r = load_http_resources(self._datasets(tmp_path))[0]
+        r = _load_one(self._datasets(tmp_path), HttpHeadProbeConfig)
         assert r.download_url == "https://example.com/bag.gpkg"
         assert r.country == "NL"
         assert r.provider == "pdok"
@@ -729,19 +738,27 @@ class TestSocrataResourceConfig:
             download_url=self._DOWNLOAD_URL, socrata_api=self._SOCRATA_API
         )
 
-    def test_from_dict(self):
-        cfg = SocrataResourceConfig.from_dict(
-            {
-                "data_download": {"type": "http", "url": self._DOWNLOAD_URL},
-                "socrata_api": self._SOCRATA_API,
-            }
+    def test_from_dataset(self, tmp_path):
+        cfg = SocrataResourceConfig.from_dataset(
+            _dataset(
+                tmp_path,
+                "us_dot",
+                {
+                    "data_download": {"type": "http", "url": self._DOWNLOAD_URL},
+                    "api": {"url": self._SOCRATA_API},
+                },
+            )
         )
         assert cfg.download_url == self._DOWNLOAD_URL
         assert cfg.socrata_api == self._SOCRATA_API
 
-    def test_from_dict_defaults_socrata_api(self):
-        cfg = SocrataResourceConfig.from_dict(
-            {"data_download": {"type": "http", "url": self._DOWNLOAD_URL}}
+    def test_from_dataset_defaults_socrata_api(self, tmp_path):
+        cfg = SocrataResourceConfig.from_dataset(
+            _dataset(
+                tmp_path,
+                "us_dot",
+                {"data_download": {"type": "http", "url": self._DOWNLOAD_URL}},
+            )
         )
         # Default falls back to the NAD Socrata endpoint constant.
         assert "data.transportation.gov" in cfg.socrata_api
@@ -816,7 +833,40 @@ class TestPlan:
             *loaders._HTTP_LOADER_BY_RESOURCE.values(),
         }
         for cls in registered:
-            assert issubclass(cls, HttpSource) and not inspect.isabstract(cls), cls
+            assert not inspect.isabstract(cls), cls
+            assert "from_dataset" in vars(cls), cls
+
+    def test_plan_only_subclass_is_instantiable_without_from_dataset(self):
+        class PlanOnly(HttpSource):
+            @override
+            def plan(self, run_date: datetime.date) -> CollectPlan:
+                return CollectPlan("http_download", "v", "f", url="https://x")
+
+        assert PlanOnly().plan(_RUN_DATE).url == "https://x"
+        with pytest.raises(NotImplementedError, match="PlanOnly"):
+            PlanOnly.from_dataset(Dataset.from_name("us_dot", "nad"))
+
+    def test_strategy_filename_follows_url_until_assigned(self):
+        r = HttpResourceConfig("x", "https://example.com/a.gpkg", "p", "IS")
+        assert r.filename == "a.gpkg"
+        r.url = "https://example.com/b.gpkg"
+        assert r.filename == "b.gpkg"
+        r.filename = "fixed.gpkg"
+        assert r.filename == "fixed.gpkg"
+
+    def test_class_level_filename_override_is_kept(self):
+        assert SocrataResourceConfig("https://example.com/x").filename == "source.zip"
+
+    def test_subclass_can_assign_filename(self):
+        class Named(HttpSource):
+            def __init__(self) -> None:
+                self.filename = "custom.csv"
+
+            @override
+            def plan(self, run_date: datetime.date) -> CollectPlan:
+                return self._download_plan("https://x/a", "v")
+
+        assert Named().plan(_RUN_DATE).filename == "custom.csv"
 
     def test_static_uses_run_date_and_url_basename(self):
         r = HttpResourceConfig("x", "https://example.com/a.gpkg", "p", "IS")
@@ -923,15 +973,34 @@ def test_cz_raises_on_redirect_instead_of_falling_back():
 
 
 def test_oa_null_iso_3166_2_leaves_subdivision_unset(tmp_path):
-    doc = json.loads(_OA_JSON)
+    doc = json.loads(_complete(_OA_JSON))
     doc["resources"][0]["collection"]["coverage"]["areas"][0]["iso_3166_2"] = None
     f = tmp_path / "open_addresses.json"
     f.write_text(json.dumps(doc))
     assert load_oa_resources(Dataset.all_from_file(f))[0].subdivision_code is None
 
 
-def test_socrata_null_api_uses_default_endpoint():
-    cfg = SocrataResourceConfig.from_dict(
-        {"data_download": {"type": "http", "url": "https://example.com/x"}, "api": None}
+def test_socrata_null_api_uses_default_endpoint(tmp_path):
+    cfg = SocrataResourceConfig.from_dataset(
+        _dataset(
+            tmp_path,
+            "us_dot",
+            {
+                "data_download": {"type": "http", "url": "https://example.com/x"},
+                "api": None,
+            },
+        )
     )
     assert cfg.socrata_api == "https://data.transportation.gov/api/views/fc2s-wawr.json"
+
+
+class TestConfigFieldValidation:
+    def test_non_string_field_rejected(self):
+        with pytest.raises(TypeError, match="must be a string"):
+            HttpResourceConfig.from_dict(
+                {"name": "n", "url": 1, "provider": "p", "country": "NL"}
+            )
+
+    def test_non_list_address_level_fields_rejected(self):
+        with pytest.raises(TypeError, match="list of strings"):
+            _oa_from_dict(source="at/countrywide", address_level_fields="street")

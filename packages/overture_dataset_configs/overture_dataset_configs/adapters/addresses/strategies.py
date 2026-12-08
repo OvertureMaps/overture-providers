@@ -3,15 +3,26 @@
 from __future__ import annotations
 
 import datetime
+from collections.abc import Mapping
 from typing import Optional
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import parse_qs, urlparse
 
 import requests
 from overture_core.versioning import parse_http_last_modified_version
+from typing_extensions import Self, override
 
-from overture_dataset_configs.adapters.addresses.base import CollectPlan, HttpSource
-
+from overture_dataset_configs._json import (
+    JsonObject,
+    optional_str,
+    optional_str_list,
+    require_str,
+)
 from overture_dataset_configs.adapters.addresses._versioning import date_version
+from overture_dataset_configs.adapters.addresses.base import (
+    CollectPlan,
+    HttpSource,
+)
+from overture_dataset_configs.dataset import Dataset
 
 
 class OAResourceConfig:
@@ -36,16 +47,16 @@ class OAResourceConfig:
         self.dataset = dataset
 
     @classmethod
-    def from_dict(cls, d: dict) -> "OAResourceConfig":
+    def from_dict(cls, d: JsonObject) -> "OAResourceConfig":
         return cls(
-            source=d["source"],
-            batch_api=d["batch_api"],
-            batch_bucket=d["batch_bucket"],
-            label=d.get("label"),
-            handler=d.get("handler"),
-            subdivision_code=d.get("subdivision_code"),
-            address_level_fields=d.get("address_level_fields", []),
-            dataset=d.get("dataset"),
+            source=require_str(d, "source"),
+            batch_api=require_str(d, "batch_api"),
+            batch_bucket=require_str(d, "batch_bucket"),
+            label=optional_str(d, "label"),
+            handler=optional_str(d, "handler"),
+            subdivision_code=optional_str(d, "subdivision_code"),
+            address_level_fields=optional_str_list(d, "address_level_fields"),
+            dataset=optional_str(d, "dataset"),
         )
 
     @property
@@ -55,6 +66,26 @@ class OAResourceConfig:
     @property
     def subdivision_code(self) -> Optional[str]:
         return self._subdivision_code
+
+
+def _coverage_ids(dataset: Dataset) -> tuple[str, str | None]:
+    """The first coverage area's ISO 3166-1 country and optional ISO 3166-2 subdivision."""
+    area = dataset.coverage.areas[0]
+    return area.iso_3166_1, area.iso_3166_2
+
+
+def _path_filename(url: str) -> str:
+    path_name = urlparse(url).path.split("/")[-1]
+    return path_name if path_name else "source"
+
+
+def _wfs_filename(url: str) -> str:
+    # WFS URLs have a meaningless path segment; derive filename from outputFormat.
+    parsed = urlparse(url)
+    fmt = parse_qs(parsed.query).get("outputFormat", [""])[0]
+    if fmt:
+        return f"source.{fmt.split('/')[-1].lower()}"
+    return _path_filename(url)
 
 
 class HttpResourceConfig(HttpSource):
@@ -73,31 +104,38 @@ class HttpResourceConfig(HttpSource):
         self.subdivision = subdivision
 
     @classmethod
-    def from_dict(cls, d: dict) -> "HttpResourceConfig":
+    @override
+    def from_dataset(cls, dataset: Dataset) -> Self:
+        country, subdivision = _coverage_ids(dataset)
         return cls(
-            name=d["name"],
-            url=d["url"],
-            provider=d["provider"],
-            country=d["country"],
-            subdivision=d.get("subdivision"),
+            name=dataset.resource_label,
+            url=dataset.download_url,
+            provider=dataset.provider_label,
+            country=country,
+            subdivision=subdivision,
         )
 
-    @property
-    def filename(self) -> str:
-        # WFS URLs have a meaningless path segment; derive filename from outputFormat.
-        parsed = urlparse(self.url)
-        fmt = parse_qs(parsed.query).get("outputFormat", [None])[0]
-        if fmt:
-            return f"source.{fmt.split('/')[-1].lower()}"
-        path_name = parsed.path.split("/")[-1]
-        return path_name if path_name else "source"
+    @override
+    def _default_filename(self) -> str:
+        return _wfs_filename(self.url)
+
+    @classmethod
+    def from_dict(cls, d: JsonObject) -> Self:
+        return cls(
+            name=require_str(d, "name"),
+            url=require_str(d, "url"),
+            provider=require_str(d, "provider"),
+            country=require_str(d, "country"),
+            subdivision=optional_str(d, "subdivision"),
+        )
 
     def resolve_url(self) -> str:
         return self.url
 
-    def resolve_version(self, context: dict) -> str:
+    def resolve_version(self, context: Mapping[str, str]) -> str:
         return context["ds"]
 
+    @override
     def plan(self, run_date: datetime.date) -> CollectPlan:
         return self._download_plan(self.url, date_version(run_date))
 
@@ -121,10 +159,21 @@ class HttpHeadProbeConfig(HttpSource):
         self.download_url = download_url
         self.subdivision = subdivision
 
-    @property
-    def filename(self) -> str:
-        path_name = urlparse(self.download_url).path.split("/")[-1]
-        return path_name if path_name else "source"
+    @classmethod
+    @override
+    def from_dataset(cls, dataset: Dataset) -> Self:
+        country, subdivision = _coverage_ids(dataset)
+        return cls(
+            name=dataset.resource_label,
+            provider=dataset.provider_label,
+            country=country,
+            download_url=dataset.download_url,
+            subdivision=subdivision,
+        )
+
+    @override
+    def _default_filename(self) -> str:
+        return _path_filename(self.download_url)
 
     def _resolve(self, run_date: datetime.date | None = None) -> tuple[str, str]:
         """Return the URL and version; ``run_date`` (default today) is the fallback version."""
@@ -138,6 +187,7 @@ class HttpHeadProbeConfig(HttpSource):
         )
         return self.download_url, version
 
+    @override
     def plan(self, run_date: datetime.date) -> CollectPlan:
         url, version = self._resolve(run_date)
         return self._download_plan(url, version)

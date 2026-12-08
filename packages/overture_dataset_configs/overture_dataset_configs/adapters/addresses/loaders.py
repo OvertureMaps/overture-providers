@@ -50,24 +50,25 @@ def load_oa_resources(datasets: list[Dataset]) -> list[OAResourceConfig]:
         if dataset.provider_label != _OA_PROVIDER:
             continue
         collection = dataset.collection
-        extras = collection.get("extras") or {}
+        extras = collection.extras or {}
+        if collection.api is None:
+            raise KeyError("api")
         # US subdivision comes from coverage.areas[0].iso_3166_2 (e.g. "US-NY" → "NY").
         # Non-US resources leave subdivision_code as None — no downstream consumer today.
-        areas = collection.get("coverage", {}).get("areas", [])
-        iso_3166_2 = (areas[0].get("iso_3166_2") or "") if areas else ""
+        iso_3166_2 = collection.coverage.areas[0].iso_3166_2
         subdivision_code = (
-            iso_3166_2.split("-", 1)[1] if iso_3166_2.startswith("US-") else None
+            iso_3166_2.split("-", 1)[1]
+            if iso_3166_2 is not None and iso_3166_2.startswith("US-")
+            else None
         )
         results.append(
-            OAResourceConfig.from_dict(
-                {
-                    "source": extras["oa_batch_source"],
-                    "batch_api": collection["api"]["url"],
-                    "batch_bucket": extras["batch_bucket"],
-                    "label": dataset.resource_label,
-                    "subdivision_code": subdivision_code,
-                    "dataset": dataset.resource_name,
-                }
+            OAResourceConfig(
+                source=extras["oa_batch_source"],
+                batch_api=collection.api.url,
+                batch_bucket=extras["batch_bucket"],
+                label=dataset.resource_label,
+                subdivision_code=subdivision_code,
+                dataset=dataset.resource_name,
             )
         )
     return results
@@ -77,34 +78,8 @@ def load_http_resources(
     datasets: list[Dataset],
 ) -> list[HttpSource]:
     """Build HTTP resource configs from datasets, dispatching by provider and resource label."""
-    results = []
-    for dataset in datasets:
-        cls = _http_loader_for(dataset)
-        if cls is None:
-            continue
-        collection = dataset.collection
-
-        if cls in (HttpResourceConfig, HttpHeadProbeConfig):
-            areas = dataset.coverage.get("areas", [])
-            country = areas[0]["iso_3166_1"] if areas else None
-            iso_3166_2 = areas[0].get("iso_3166_2") if areas else None
-            # The schema types iso_3166_2 as a string; a list from an
-            # unvalidated config yields its first entry.
-            if isinstance(iso_3166_2, list):
-                iso_3166_2 = iso_3166_2[0] if iso_3166_2 else None
-            subdivision = iso_3166_2 or None
-            common = {
-                "name": dataset.resource_label,
-                "provider": dataset.provider_label,
-                "country": country,
-                "subdivision": subdivision,
-            }
-            if cls is HttpResourceConfig:
-                results.append(HttpResourceConfig(url=dataset.download_url, **common))
-            else:
-                results.append(
-                    HttpHeadProbeConfig(download_url=dataset.download_url, **common)
-                )
-        else:
-            results.append(cls.from_dict(collection))
-    return results
+    return [
+        loader.from_dataset(dataset)
+        for dataset in datasets
+        if (loader := _http_loader_for(dataset)) is not None
+    ]

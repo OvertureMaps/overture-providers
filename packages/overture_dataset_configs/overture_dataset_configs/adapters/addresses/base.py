@@ -7,6 +7,10 @@ from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from typing import Literal, Optional
 
+from typing_extensions import Self
+
+from overture_dataset_configs.dataset import Dataset
+
 
 @dataclass(frozen=True)
 class CollectPlan:
@@ -33,6 +37,34 @@ class HttpSource(ABC):
 
     provider: str
     name: str
+    _filename: str | None = None
+
+    def _default_filename(self) -> str:
+        """The filename when none was assigned; subclasses derive it from their URL."""
+        return "source"
+
+    @property
+    def filename(self) -> str:
+        """Name of the downloaded file when the URL is not a ZIP archive.
+
+        Subclasses may assign it on an instance or shadow it with a class attribute.
+        """
+        return (
+            self._filename if self._filename is not None else self._default_filename()
+        )
+
+    @filename.setter
+    def filename(self, value: str) -> None:
+        self._filename = value
+
+    @classmethod
+    def from_dataset(cls, dataset: Dataset) -> Self:
+        """Build this source from a dataset config.
+
+        Sources registered in ``loaders`` override this; a subclass that only
+        implements ``plan`` can still be instantiated directly.
+        """
+        raise NotImplementedError(f"{cls.__name__} does not build from a dataset")
 
     @abstractmethod
     def plan(self, run_date: datetime.date) -> CollectPlan:
@@ -40,9 +72,5 @@ class HttpSource(ABC):
 
     def _download_plan(self, url: str, version: str) -> CollectPlan:
         # ZIP archives land as source.zip and are extracted at ingest time.
-        filename = (
-            "source.zip"
-            if url.lower().endswith(".zip")
-            else (getattr(self, "filename", None) or "source")
-        )
+        filename = "source.zip" if url.lower().endswith(".zip") else self.filename
         return CollectPlan("http_download", version, filename, url=url)
