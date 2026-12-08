@@ -41,10 +41,11 @@
                     "areas": [
                         {
                             "iso_3166_1": "BE",
-                            "division_id": "3b17bdf3-f498-4c72-a5ff-8b281a9ee37d"
+                            "iso_3166_2": "BE-WAL",
+                            "division_id": "35a36044-ac48-4742-8ee0-e97e63af28eb"
                         }
                     ],
-                    "description": "National"
+                    "description": "Regional"
                 },
                 "refresh_schedule": {
                     "frequency": "Daily",
