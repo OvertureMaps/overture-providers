@@ -5,7 +5,12 @@ import json
 import pytest
 
 from overture_dataset_configs.attribution import entries_from_file
-from overture_dataset_configs.license_policy import LicensePolicy, load_policy
+from overture_dataset_configs.license_policy import (
+    LicensePolicy,
+    LicensePriority,
+    load_policy,
+    load_priority,
+)
 from overture_dataset_configs.schema import validate_file
 
 
@@ -89,3 +94,58 @@ class TestChecks:
         assert policy.unlisted_licenses(all_entries) == {
             "CDLA-Permissive-2.0": ["globex_places"]
         }
+
+
+class TestLicensePriority:
+    def test_loads_and_ranks(self, tmp_path):
+        p = tmp_path / "prio.json"
+        p.write_text(
+            json.dumps({"places": {"CDLA-Permissive-2.0": 0, "Apache-2.0": 1}}),
+            encoding="utf-8",
+        )
+        prio = load_priority(p)
+        assert prio.themes == ["places"]
+        assert prio.theme_ranks("places") == {"CDLA-Permissive-2.0": 0, "Apache-2.0": 1}
+        assert prio.license_rank("places", "Apache-2.0") == 1
+
+    def test_unknown_theme_and_license(self):
+        prio = LicensePriority.model_validate({"places": {"CC0-1.0": 0}})
+        with pytest.raises(KeyError, match="unknown theme 'base'"):
+            prio.theme_ranks("base")
+        with pytest.raises(KeyError, match="no rank"):
+            prio.license_rank("places", "Apache-2.0")
+
+    def test_top_level_must_be_object(self, tmp_path):
+        p = tmp_path / "p.json"
+        p.write_text("[]", encoding="utf-8")
+        with pytest.raises(ValueError, match="top level must be a JSON object"):
+            load_priority(p)
+
+    @pytest.mark.parametrize(
+        "doc, match",
+        [
+            pytest.param(
+                {"Places": {"CC0-1.0": 0}}, "Places", id="theme-not-snake-case"
+            ),
+            pytest.param({"places": {}}, "places", id="theme-empty"),
+            pytest.param({"places": {"CC0 1.0": 0}}, "CC0 1.0", id="license-has-space"),
+            pytest.param(
+                {"places": {"CC0-1.0": -1}}, "greater than or equal", id="negative-rank"
+            ),
+            pytest.param({"places": {"CC0-1.0": "0"}}, "integer", id="rank-not-int"),
+            pytest.param({"places": {"CC0-1.0": True}}, "integer", id="rank-bool"),
+            pytest.param({"places": ["CC0-1.0"]}, "places", id="value-not-object"),
+        ],
+    )
+    def test_rejects_invalid(self, tmp_path, doc, match):
+        p = tmp_path / "p.json"
+        p.write_text(json.dumps(doc), encoding="utf-8")
+        with pytest.raises(ValueError, match=match):
+            load_priority(p)
+
+    def test_not_in_policy(self, policy_path):
+        policy = load_policy(policy_path)
+        prio = LicensePriority.model_validate(
+            {"places": {"CDLA-Permissive-2.0": 0, "ODbL-1.0": 1}}
+        )
+        assert prio.not_in_policy(policy) == {"places": ["ODbL-1.0"]}

@@ -41,3 +41,13 @@ def load_license_policy() -> dict[str, list[str]]:
             (files(_PACKAGE) / "license_policy.json").read_text(encoding="utf-8")
         ),
     )
+
+
+def load_license_priority() -> dict[str, dict[str, int]]:
+    """Return the per-theme license merge ranks (lower is preferred)."""
+    return cast(
+        "dict[str, dict[str, int]]",
+        json.loads(
+            (files(_PACKAGE) / "license_priority.json").read_text(encoding="utf-8")
+        ),
+    )
