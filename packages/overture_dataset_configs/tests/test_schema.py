@@ -211,6 +211,22 @@ INVALID_CASES = [
         "iso_3166_2",
         id="iso2-suffix-too-long",
     ),
+    pytest.param(
+        _col(
+            "coverage",
+            "areas",
+            0,
+            "division_id",
+            "A4C73B33-CE85-45AC-99E5-44ABE35B6732",
+        ),
+        "division_id",
+        id="division-id-uppercase",
+    ),
+    pytest.param(
+        _col("coverage", "areas", 0, "division_id", "a4c73b33ce8545ac99e544abe35b6732"),
+        "division_id",
+        id="division-id-no-hyphens",
+    ),
     pytest.param(_col("coverage", "areas", []), "areas", id="coverage-areas-empty"),
     pytest.param(_col("coverage", "US"), "coverage", id="coverage-wrong-type"),
     # license rules

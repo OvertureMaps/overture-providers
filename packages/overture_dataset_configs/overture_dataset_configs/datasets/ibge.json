@@ -30,7 +30,8 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BR"
+                            "iso_3166_1": "BR",
+                            "division_id": "6dd0e3d7-b16a-4d38-bffd-9f7e17627b40"
                         }
                     ],
                     "description": "National"

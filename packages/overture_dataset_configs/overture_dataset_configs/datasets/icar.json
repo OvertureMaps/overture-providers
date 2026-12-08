@@ -40,10 +40,12 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BE"
+                            "iso_3166_1": "BE",
+                            "iso_3166_2": "BE-WAL",
+                            "division_id": "35a36044-ac48-4742-8ee0-e97e63af28eb"
                         }
                     ],
-                    "description": "National"
+                    "description": "Regional"
                 },
                 "refresh_schedule": {
                     "frequency": "Daily",

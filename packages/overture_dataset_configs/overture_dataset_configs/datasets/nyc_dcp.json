@@ -42,7 +42,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-NY"
+              "iso_3166_2": "US-NY",
+              "division_id": "a4c73b33-ce85-45ac-99e5-44abe35b6732"
             }
           ],
           "description": "New York City — 5 boroughs, water-included boundaries"

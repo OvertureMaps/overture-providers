@@ -42,10 +42,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "AO"
+                            "iso_3166_1": "AO",
+                            "division_id": "1276fb9a-4ec3-4b74-a7a3-97ce3ff5fd57"
                         }
                     ],
-                    "description": "Angola"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -82,10 +83,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BI"
+                            "iso_3166_1": "BI",
+                            "division_id": "83ab52a5-6c35-4c9d-a64a-e0713a39634f"
                         }
                     ],
-                    "description": "Burundi"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -122,10 +124,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BN"
+                            "iso_3166_1": "BN",
+                            "division_id": "13920282-51ea-4366-917f-9558e16e739c"
                         }
                     ],
-                    "description": "Brunei Darussalam"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -162,10 +165,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BW"
+                            "iso_3166_1": "BW",
+                            "division_id": "4a78abec-6933-45af-ac57-5f9109b53dc2"
                         }
                     ],
-                    "description": "Botswana"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -202,10 +206,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CF"
+                            "iso_3166_1": "CF",
+                            "division_id": "816d2258-6ced-452b-a1df-e9de5b5057a2"
                         }
                     ],
-                    "description": "Central African Republic"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -242,10 +247,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CH"
+                            "iso_3166_1": "CH",
+                            "division_id": "b9aa06a1-b832-451f-bcf2-051719e749dd"
                         }
                     ],
-                    "description": "Switzerland"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -282,10 +288,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CD"
+                            "iso_3166_1": "CD",
+                            "division_id": "63015fdd-9139-467e-8597-0671c1a8bf84"
                         }
                     ],
-                    "description": "Democratic Republic of the Congo"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -322,10 +329,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CG"
+                            "iso_3166_1": "CG",
+                            "division_id": "d6265beb-7446-4e39-bba6-72603355c2de"
                         }
                     ],
-                    "description": "Republic of the Congo"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -362,10 +370,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CO"
+                            "iso_3166_1": "CO",
+                            "division_id": "c7545d7e-b711-4ec3-aae9-6b41a386923c"
                         }
                     ],
-                    "description": "Colombia"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -402,10 +411,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "KM"
+                            "iso_3166_1": "KM",
+                            "division_id": "6e91cf86-f410-4c1e-a6df-a3696ba9463e"
                         }
                     ],
-                    "description": "Comoros"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -442,10 +452,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CV"
+                            "iso_3166_1": "CV",
+                            "division_id": "24305e21-b192-432c-8c49-16122da49f53"
                         }
                     ],
-                    "description": "Cabo Verde"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -482,10 +493,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CY"
+                            "iso_3166_1": "CY",
+                            "division_id": "8d41f9ea-39ea-478e-a882-4c3e4ca8d8a4"
                         }
                     ],
-                    "description": "Cyprus"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -522,10 +534,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "EG"
+                            "iso_3166_1": "EG",
+                            "division_id": "1f67a0a2-4291-43ec-9395-76f3bc95e1b3"
                         }
                     ],
-                    "description": "Egypt"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -562,10 +575,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "ER"
+                            "iso_3166_1": "ER",
+                            "division_id": "bd30ee08-8085-4195-a6f7-4d3f0b107b4b"
                         }
                     ],
-                    "description": "Eritrea"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -602,10 +616,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "ET"
+                            "iso_3166_1": "ET",
+                            "division_id": "9a5b49e8-ab53-4f46-945c-d580303e1551"
                         }
                     ],
-                    "description": "Ethiopia"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -642,10 +657,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "GA"
+                            "iso_3166_1": "GA",
+                            "division_id": "d6aa2afc-1582-43a3-98b6-6c1e2387d802"
                         }
                     ],
-                    "description": "Gabon"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -682,10 +698,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "GB"
+                            "iso_3166_1": "GB",
+                            "division_id": "ce3429b1-d5c6-4763-91e7-0107e26d613e"
                         }
                     ],
-                    "description": "United Kingdom"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -722,10 +739,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "GN"
+                            "iso_3166_1": "GN",
+                            "division_id": "9769da35-8443-4c32-8ce7-f9e0f8b3437a"
                         }
                     ],
-                    "description": "Guinea"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -762,10 +780,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "GM"
+                            "iso_3166_1": "GM",
+                            "division_id": "04b8a6ab-a5a1-45fe-a569-1d296454f583"
                         }
                     ],
-                    "description": "Gambia"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -802,10 +821,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "GQ"
+                            "iso_3166_1": "GQ",
+                            "division_id": "487889c7-ab81-4a8a-a273-69b6d7c96c09"
                         }
                     ],
-                    "description": "Equatorial Guinea"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -842,10 +862,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "JP"
+                            "iso_3166_1": "JP",
+                            "division_id": "6956b2db-e5bc-4dd0-a39b-fe62c1709b62"
                         }
                     ],
-                    "description": "Japan"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -882,10 +903,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "KH"
+                            "iso_3166_1": "KH",
+                            "division_id": "22775a03-7aa1-4648-a5f3-9167786b9488"
                         }
                     ],
-                    "description": "Cambodia"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -922,10 +944,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "KW"
+                            "iso_3166_1": "KW",
+                            "division_id": "1fd8b17b-04a4-40ec-ae6c-880216f4316a"
                         }
                     ],
-                    "description": "Kuwait"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -962,10 +985,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "LS"
+                            "iso_3166_1": "LS",
+                            "division_id": "c330690e-de0e-47b7-a127-5cbedb66d465"
                         }
                     ],
-                    "description": "Lesotho"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1002,10 +1026,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "MG"
+                            "iso_3166_1": "MG",
+                            "division_id": "0fdb7417-2dc7-4819-9a10-ffd8926bcd99"
                         }
                     ],
-                    "description": "Madagascar"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1042,10 +1067,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "MR"
+                            "iso_3166_1": "MR",
+                            "division_id": "2fd6dc3b-cdbb-4562-8115-1e87597a8b6c"
                         }
                     ],
-                    "description": "Mauritania"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1082,10 +1108,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "NA"
+                            "iso_3166_1": "NA",
+                            "division_id": "feef3e6a-c35d-4fd7-9b28-20d2dd1f77b0"
                         }
                     ],
-                    "description": "Namibia"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1122,10 +1149,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "NZ"
+                            "iso_3166_1": "NZ",
+                            "division_id": "89e73df8-d5ab-4156-9e83-140d1ee694c5"
                         }
                     ],
-                    "description": "New Zealand"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1162,10 +1190,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "OM"
+                            "iso_3166_1": "OM",
+                            "division_id": "9a6dd1e2-e8d2-47ce-bb8d-02735f0df319"
                         }
                     ],
-                    "description": "Oman"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1202,10 +1231,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "PG"
+                            "iso_3166_1": "PG",
+                            "division_id": "bcb071fa-c8aa-4b60-a008-3d9ff4077b67"
                         }
                     ],
-                    "description": "Papua New Guinea"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1242,10 +1272,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "QA"
+                            "iso_3166_1": "QA",
+                            "division_id": "ac2141f0-368f-41a6-920d-4b893aebe5b0"
                         }
                     ],
-                    "description": "Qatar"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1282,10 +1313,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "SD"
+                            "iso_3166_1": "SD",
+                            "division_id": "dcb936d9-7dd4-479e-a80c-aeeca9e565ca"
                         }
                     ],
-                    "description": "Sudan"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1322,10 +1354,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "SV"
+                            "iso_3166_1": "SV",
+                            "division_id": "adfa9189-2e5b-4d7e-9229-fda26e64f44c"
                         }
                     ],
-                    "description": "El Salvador"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1362,10 +1395,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "TD"
+                            "iso_3166_1": "TD",
+                            "division_id": "4b39fda1-0f7d-4548-b62c-71216ca16cdf"
                         }
                     ],
-                    "description": "Chad"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1402,10 +1436,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "TG"
+                            "iso_3166_1": "TG",
+                            "division_id": "1d9869a5-eb06-46f4-a6cf-871b8d780065"
                         }
                     ],
-                    "description": "Togo"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1442,10 +1477,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "TH"
+                            "iso_3166_1": "TH",
+                            "division_id": "dcbafa0d-6c38-47d0-8ffd-0eed94ba1061"
                         }
                     ],
-                    "description": "Thailand"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1482,10 +1518,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "TV"
+                            "iso_3166_1": "TV",
+                            "division_id": "90a28439-aa87-4241-8bce-fe40a1680b52"
                         }
                     ],
-                    "description": "Tuvalu"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1522,10 +1559,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "UY"
+                            "iso_3166_1": "UY",
+                            "division_id": "8274404c-03ab-41c9-8886-a83fe3925f03"
                         }
                     ],
-                    "description": "Uruguay"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"
@@ -1562,10 +1600,11 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "VU"
+                            "iso_3166_1": "VU",
+                            "division_id": "7df07e3e-b552-48b6-a465-25ec46430fcf"
                         }
                     ],
-                    "description": "Vanuatu"
+                    "description": "National"
                 },
                 "refresh_schedule": {
                     "frequency": "Infrequent"

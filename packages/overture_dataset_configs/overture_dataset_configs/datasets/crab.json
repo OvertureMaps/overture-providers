@@ -40,7 +40,9 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BE"
+                            "iso_3166_1": "BE",
+                            "iso_3166_2": "BE-VLG",
+                            "division_id": "5f5c9898-672a-4afc-aa46-a27d3ebce45c"
                         }
                     ],
                     "description": "Regional"

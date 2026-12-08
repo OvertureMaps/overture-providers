@@ -41,7 +41,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "NZ"
+              "iso_3166_1": "NZ",
+              "division_id": "89e73df8-d5ab-4156-9e83-140d1ee694c5"
             }
           ],
           "description": "National"
@@ -84,7 +85,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "NZ"
+              "iso_3166_1": "NZ",
+              "division_id": "89e73df8-d5ab-4156-9e83-140d1ee694c5"
             }
           ],
           "description": "National"

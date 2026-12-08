@@ -41,7 +41,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "NL"
+              "iso_3166_1": "NL",
+              "division_id": "08dcf896-627e-46e8-9439-3d905390b7c3"
             }
           ],
           "description": "National"

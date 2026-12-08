@@ -36,19 +36,24 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CN"
+                            "iso_3166_1": "CN",
+                            "division_id": "fb68fc73-3ac6-41c9-a692-22fcf20cb5be"
                         },
                         {
-                            "iso_3166_1": "JP"
+                            "iso_3166_1": "JP",
+                            "division_id": "6956b2db-e5bc-4dd0-a39b-fe62c1709b62"
                         },
                         {
-                            "iso_3166_1": "KP"
+                            "iso_3166_1": "KP",
+                            "division_id": "146be124-a2f6-4991-8368-9428379a4476"
                         },
                         {
-                            "iso_3166_1": "KR"
+                            "iso_3166_1": "KR",
+                            "division_id": "69419ef1-bd58-4528-a597-332702995ba4"
                         },
                         {
-                            "iso_3166_1": "MN"
+                            "iso_3166_1": "MN",
+                            "division_id": "f9f08704-08fa-463e-89b9-b634fbe8f55b"
                         }
                     ],
                     "description": "National"

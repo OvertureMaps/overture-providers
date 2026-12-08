@@ -47,6 +47,8 @@ def get_s3_regions() -> frozenset[str]:
 LABEL_PATTERN = r"^[a-z0-9_]+$"
 ISO_3166_1_PATTERN = r"^([A-Z]{2}|GLOBAL)$"
 ISO_3166_2_PATTERN = r"^[A-Z]{2}-[A-Z0-9]{1,3}$"
+# Overture GERS id of the division the area matches (lowercase UUID).
+DIVISION_ID_PATTERN = r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
 
 Label = Annotated[str, Field(pattern=LABEL_PATTERN)]
 NonEmptyStr = Annotated[str, Field(min_length=1)]
@@ -158,6 +160,7 @@ class License(_StrictModel):
 class CoverageArea(_StrictModel):
     iso_3166_1: Annotated[str, Field(pattern=ISO_3166_1_PATTERN)]
     iso_3166_2: Annotated[str, Field(pattern=ISO_3166_2_PATTERN)] | None = None
+    division_id: Annotated[str, Field(pattern=DIVISION_ID_PATTERN)] | None = None
 
 
 class Coverage(_StrictModel):
