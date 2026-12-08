@@ -144,7 +144,7 @@ class TestNoticesAndLicenseTexts:
 
     def test_defaults_match_attribution_only(self, entries):
         assert render_markdown(entries) == render_markdown(
-            entries, attribution=True, notices=False, license_texts={}
+            entries, attribution=True, notices=False, license_texts=None
         )
         assert "Notices" not in render_markdown(entries)
         assert "Notices" not in render_text(entries)

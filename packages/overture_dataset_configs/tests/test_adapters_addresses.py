@@ -846,6 +846,17 @@ class TestPlan:
         with pytest.raises(NotImplementedError, match="PlanOnly"):
             PlanOnly.from_dataset(Dataset.from_name("us_dot", "nad"))
 
+    def test_strategy_filename_follows_url_until_assigned(self):
+        r = HttpResourceConfig("x", "https://example.com/a.gpkg", "p", "IS")
+        assert r.filename == "a.gpkg"
+        r.url = "https://example.com/b.gpkg"
+        assert r.filename == "b.gpkg"
+        r.filename = "fixed.gpkg"
+        assert r.filename == "fixed.gpkg"
+
+    def test_class_level_filename_override_is_kept(self):
+        assert SocrataResourceConfig("https://example.com/x").filename == "source.zip"
+
     def test_subclass_can_assign_filename(self):
         class Named(HttpSource):
             def __init__(self) -> None:

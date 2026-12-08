@@ -102,7 +102,6 @@ class HttpResourceConfig(HttpSource):
         self.provider = provider
         self.country = country
         self.subdivision = subdivision
-        self.filename = _wfs_filename(url)
 
     @classmethod
     @override
@@ -115,6 +114,10 @@ class HttpResourceConfig(HttpSource):
             country=country,
             subdivision=subdivision,
         )
+
+    @override
+    def _default_filename(self) -> str:
+        return _wfs_filename(self.url)
 
     @classmethod
     def from_dict(cls, d: JsonObject) -> Self:
@@ -155,7 +158,6 @@ class HttpHeadProbeConfig(HttpSource):
         self.country = country
         self.download_url = download_url
         self.subdivision = subdivision
-        self.filename = _path_filename(download_url)
 
     @classmethod
     @override
@@ -168,6 +170,10 @@ class HttpHeadProbeConfig(HttpSource):
             download_url=dataset.download_url,
             subdivision=subdivision,
         )
+
+    @override
+    def _default_filename(self) -> str:
+        return _path_filename(self.download_url)
 
     def _resolve(self, run_date: datetime.date | None = None) -> tuple[str, str]:
         """Return the URL and version; ``run_date`` (default today) is the fallback version."""

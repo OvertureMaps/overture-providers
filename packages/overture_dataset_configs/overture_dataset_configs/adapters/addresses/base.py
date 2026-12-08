@@ -37,9 +37,25 @@ class HttpSource(ABC):
 
     provider: str
     name: str
-    # Name of the downloaded file when the URL is not a ZIP archive; subclasses
-    # may set it as a class attribute, in ``__init__``, or override it as a property.
-    filename: str = "source"
+    _filename: str | None = None
+
+    def _default_filename(self) -> str:
+        """The filename when none was assigned; subclasses derive it from their URL."""
+        return "source"
+
+    @property
+    def filename(self) -> str:
+        """Name of the downloaded file when the URL is not a ZIP archive.
+
+        Subclasses may assign it on an instance or shadow it with a class attribute.
+        """
+        return (
+            self._filename if self._filename is not None else self._default_filename()
+        )
+
+    @filename.setter
+    def filename(self, value: str) -> None:
+        self._filename = value
 
     @classmethod
     def from_dataset(cls, dataset: Dataset) -> Self:
