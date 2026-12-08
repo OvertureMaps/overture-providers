@@ -1,11 +1,17 @@
-"""Pydantic schema for the per-theme license allowlist file.
+"""Pydantic schemas for the per-theme license allowlist and merge priority files.
 
-The file maps each released theme to the license identifiers (SPDX or
+The allowlist maps each released theme to the license identifiers (SPDX or
 ``LicenseRef-*``) its inputs are allowed to carry::
 
     {"base": ["ODbL-1.0", "CC-BY-4.0"], "places": ["CDLA-Permissive-2.0"]}
 
-``load_policy`` reads the policy shipped in this package unless given a path.
+The priority file ranks licenses for themes that merge one feature from several
+sources; a lower rank is preferred::
+
+    {"places": {"CDLA-Permissive-2.0": 0, "CC0-1.0": 0, "Apache-2.0": 1}}
+
+``load_policy`` and ``load_priority`` read the files shipped in this package
+unless given a path.
 """
 
 from __future__ import annotations
@@ -86,7 +92,55 @@ def _dataset_id(entry: Mapping[str, Any]) -> str:
     return f"{entry.get('provider_label', '')}_{entry.get('resource_label', '')}"
 
 
+class LicensePriority(
+    RootModel[
+        dict[
+            ThemeLabel,
+            Annotated[
+                dict[LicenseId, Annotated[int, Field(ge=0, strict=True)]],
+                Field(min_length=1),
+            ],
+        ]
+    ]
+):
+    """Theme -> license identifier -> merge rank; a lower rank is preferred.
+
+    Licenses that share a rank are equally preferred. Used where a theme merges
+    the same feature from several sources and keeps the most permissive license.
+    """
+
+    @property
+    def themes(self) -> list[str]:
+        return sorted(self.root)
+
+    def ranks(self, theme: str) -> dict[str, int]:
+        """License -> rank for *theme*; raises ``KeyError`` for an unknown theme."""
+        if theme not in self.root:
+            raise KeyError(f"unknown theme '{theme}'; known themes: {self.themes}")
+        return dict(self.root[theme])
+
+    def rank(self, theme: str, license_type: str) -> int:
+        """Rank of *license_type* under *theme*; raises ``KeyError`` if it has none."""
+        ranks = self.ranks(theme)
+        if license_type not in ranks:
+            raise KeyError(
+                f"license '{license_type}' has no rank under theme '{theme}'"
+            )
+        return ranks[license_type]
+
+    def unallowed(self, policy: LicensePolicy) -> dict[str, list[str]]:
+        """Ranked licenses that *policy* does not allow for their theme, by theme."""
+        out: dict[str, list[str]] = {}
+        for theme, ranks in self.root.items():
+            allowed = policy.allowed(theme)
+            bad = sorted(lic for lic in ranks if lic not in allowed)
+            if bad:
+                out[theme] = bad
+        return out
+
+
 POLICY_FILE = Path(__file__).parent / "license_policy.json"
+PRIORITY_FILE = Path(__file__).parent / "license_priority.json"
 
 
 def load_policy(path: str | Path | None = None) -> LicensePolicy:
@@ -102,3 +156,18 @@ def load_policy(path: str | Path | None = None) -> LicensePolicy:
             f"{path.name}: top level must be a JSON object of theme -> licenses"
         )
     return LicensePolicy.model_validate(data)
+
+
+def load_priority(path: str | Path | None = None) -> LicensePriority:
+    """Load and validate a license priority file, by default ``PRIORITY_FILE``.
+
+    Raises ``OSError`` if the file can't be read and ``ValueError`` if its content is invalid.
+    """
+    path = Path(path or PRIORITY_FILE)
+    with open(path, "r", encoding="utf-8") as fh:
+        data: Any = json.load(fh)
+    if not isinstance(data, dict):
+        raise ValueError(
+            f"{path.name}: top level must be a JSON object of theme -> license ranks"
+        )
+    return LicensePriority.model_validate(data)

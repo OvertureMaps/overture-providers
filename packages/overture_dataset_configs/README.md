@@ -5,12 +5,12 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-4051CC?labelColor=001A39)](https://github.com/OvertureMaps/overture-providers/blob/main/packages/overture_dataset_configs/pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-05A5AF?labelColor=001A39)](https://github.com/OvertureMaps/overture-providers/blob/main/packages/overture_dataset_configs/LICENSE)
 
-Dataset configs for Overture providers, the per-theme license policy, and the classes that validate, load and render them.
+Dataset configs for Overture providers, the per-theme license policy and merge priority, and the classes that validate, load and render them.
 
 ```python
 from overture_dataset_configs import load_config, provider_names
 from overture_dataset_configs.dataset import Dataset
-from overture_dataset_configs.license_policy import load_policy
+from overture_dataset_configs.license_policy import load_policy, load_priority
 
 provider_names()  # ["alltheplaces", "birdeye", ...]
 load_config("linz")  # raw dict from overture_dataset_configs/datasets/linz.json
@@ -22,13 +22,14 @@ ds.delivery  # {"method": "bucket", "direction": "pull", "auth": "none", ...}
 Dataset.for_theme("places")  # every packaged resource that feeds places
 
 load_policy().allowed("places")  # {"CDLA-Permissive-2.0", ...}
+load_priority().rank("places", "Apache-2.0")  # 1; lower ranks win a merge
 ```
 
 | Module | Scope |
 | --- | --- |
 | `dataset` | `Dataset`: one provider/resource config, with its collection, ingestion and matching sections. |
 | `schema` | Strict pydantic models for the config files; `python -m overture_dataset_configs.schema <files>` validates from the shell. |
-| `license_policy` | `LicensePolicy`: validating and querying the per-theme license allowlist. |
+| `license_policy` | `LicensePolicy` and `LicensePriority`: validating and querying the per-theme license allowlist and merge ranks. |
 | `attribution` | Flattening configs into license entries and rendering them as Markdown or plain text. |
 | `spdx` | Fetching canonical SPDX license texts from a pinned `license-list-data` release. |
 | `adapters.addresses` | Address source adapters: one class per fetch strategy, and loaders that pick one for each address dataset. |
@@ -100,6 +101,7 @@ Loaders choose a class by provider label, or by provider and resource label for 
 - **Provider**: an organization Overture takes data from, such as Land Information New Zealand.
 - **Dataset** (a `resources` entry): one licensed collection of data from a provider, such as a single layer or file set. A provider can have many datasets, and each has its own license, coverage and refresh cadence.
 - **License policy**: per theme, the license identifiers Overture accepts. Every dataset's license type should appear in it.
+- **License priority**: for themes that merge one feature from several sources (`places`), a rank per license; when sources conflict, the lower rank wins. Every resource feeding such a theme needs a ranked license, and every ranked license must be in the theme's allowlist.
 - **Themes**: the Overture themes a dataset feeds: `addresses`, `base`, `buildings`, `divisions`, `places` or `transportation`.
 
 For how themes, attribution, and licensing work across Overture data, see the [Overture documentation](https://docs.overturemaps.org/): the [schema](https://docs.overturemaps.org/schema/) for themes, and the [attribution page](https://docs.overturemaps.org/attribution/) for the terms published with each release.
