@@ -41,7 +41,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CZ"
+              "iso_3166_1": "CZ",
+              "division_id": "c168e1f7-0cd7-42f2-9ae9-77932106476d"
             }
           ],
           "description": "National"

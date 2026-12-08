@@ -37,7 +37,8 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "ES"
+                            "iso_3166_1": "ES",
+                            "division_id": "a1848d2c-d37f-4009-9410-e13a97d9e6ae"
                         }
                     ],
                     "description": "National"

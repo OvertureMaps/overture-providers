@@ -41,7 +41,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "SI"
+              "iso_3166_1": "SI",
+              "division_id": "e9e6d91f-4d6f-4872-a15e-391a963c90e1"
             }
           ],
           "description": "National"

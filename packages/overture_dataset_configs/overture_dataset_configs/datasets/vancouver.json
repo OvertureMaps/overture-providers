@@ -37,7 +37,9 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "CA"
+                            "iso_3166_1": "CA",
+                            "iso_3166_2": "CA-BC",
+                            "division_id": "934bf9c5-f0ab-478f-8a1a-73c9427eb784"
                         }
                     ],
                     "description": "Local"
