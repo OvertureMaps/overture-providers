@@ -74,6 +74,20 @@ def _coverage_ids(dataset: Dataset) -> tuple[str, str | None]:
     return area.iso_3166_1, area.iso_3166_2
 
 
+def _path_filename(url: str) -> str:
+    path_name = urlparse(url).path.split("/")[-1]
+    return path_name if path_name else "source"
+
+
+def _wfs_filename(url: str) -> str:
+    # WFS URLs have a meaningless path segment; derive filename from outputFormat.
+    parsed = urlparse(url)
+    fmt = parse_qs(parsed.query).get("outputFormat", [""])[0]
+    if fmt:
+        return f"source.{fmt.split('/')[-1].lower()}"
+    return _path_filename(url)
+
+
 class HttpResourceConfig(HttpSource):
     def __init__(
         self,
@@ -88,6 +102,7 @@ class HttpResourceConfig(HttpSource):
         self.provider = provider
         self.country = country
         self.subdivision = subdivision
+        self.filename = _wfs_filename(url)
 
     @classmethod
     @override
@@ -110,17 +125,6 @@ class HttpResourceConfig(HttpSource):
             country=require_str(d, "country"),
             subdivision=optional_str(d, "subdivision"),
         )
-
-    @property
-    @override
-    def filename(self) -> str:
-        # WFS URLs have a meaningless path segment; derive filename from outputFormat.
-        parsed = urlparse(self.url)
-        fmt = parse_qs(parsed.query).get("outputFormat", [""])[0]
-        if fmt:
-            return f"source.{fmt.split('/')[-1].lower()}"
-        path_name = parsed.path.split("/")[-1]
-        return path_name if path_name else "source"
 
     def resolve_url(self) -> str:
         return self.url
@@ -151,6 +155,7 @@ class HttpHeadProbeConfig(HttpSource):
         self.country = country
         self.download_url = download_url
         self.subdivision = subdivision
+        self.filename = _path_filename(download_url)
 
     @classmethod
     @override
@@ -163,12 +168,6 @@ class HttpHeadProbeConfig(HttpSource):
             download_url=dataset.download_url,
             subdivision=subdivision,
         )
-
-    @property
-    @override
-    def filename(self) -> str:
-        path_name = urlparse(self.download_url).path.split("/")[-1]
-        return path_name if path_name else "source"
 
     def _resolve(self, run_date: datetime.date | None = None) -> tuple[str, str]:
         """Return the URL and version; ``run_date`` (default today) is the fallback version."""

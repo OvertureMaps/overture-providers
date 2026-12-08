@@ -37,6 +37,9 @@ class HttpSource(ABC):
 
     provider: str
     name: str
+    # Name of the downloaded file when the URL is not a ZIP archive; subclasses
+    # may set it as a class attribute, in ``__init__``, or override it as a property.
+    filename: str = "source"
 
     @classmethod
     def from_dataset(cls, dataset: Dataset) -> Self:
@@ -50,11 +53,6 @@ class HttpSource(ABC):
     @abstractmethod
     def plan(self, run_date: datetime.date) -> CollectPlan:
         """Resolve the URL and version to collect for a run on ``run_date``."""
-
-    @property
-    def filename(self) -> str:
-        """Name of the downloaded file when the URL is not a ZIP archive."""
-        return "source"
 
     def _download_plan(self, url: str, version: str) -> CollectPlan:
         # ZIP archives land as source.zip and are extracted at ingest time.

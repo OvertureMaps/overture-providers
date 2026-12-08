@@ -31,22 +31,48 @@ jobs:
           args: "check"
           version-file: "pyproject.toml"
 
+  discover-packages:
+    name: discover-packages
+    permissions:
+      contents: read # forwarded to discover-packages.yml's checkout step
+    uses: $/.github/workflows/discover-packages.yml
+    with:
+      all: true # ty.toml is outside packages/, so a change to it must recheck every package
+
+  # overture_sources is deprecated and stays untyped.
+  typed-packages:
+    name: typed-packages
+    needs: discover-packages
+    runs-on: ubuntu-latest
+    permissions: {} # only filters the discovered list
+    outputs:
+      packages: ${{ steps.filter.outputs.packages }}
+    steps:
+      - name: Filter packages
+        id: filter
+        env:
+          PACKAGES: ${{ needs.discover-packages.outputs.packages }}
+        run: |
+          echo "packages=$(jq -c 'map(select(. != "overture_sources"))' <<< "$PACKAGES")" >> "$GITHUB_OUTPUT"
+
   types:
     name: types (${{ matrix.package }})
+    needs: typed-packages
+    if: needs.typed-packages.outputs.packages != '[]'
     runs-on: ubuntu-latest
     permissions:
       contents: read # checkout
     strategy:
       fail-fast: false
       matrix:
-        package: [overture_dataset_configs]
+        package: ${{ fromJSON(needs.typed-packages.outputs.packages) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - name: Install package
-        run: uv sync --extra dev
+        run: uv sync --all-extras
         working-directory: packages/${{ matrix.package }}
       - name: ty check
         # PACKAGE is passed as an env var, not interpolated into the script
@@ -62,6 +88,8 @@ jobs:
     permissions: {} # are-we-good only reads job results from `needs` context
     needs:
       - python
+      - discover-packages
+      - typed-packages
       - types
     if: always()
     steps:

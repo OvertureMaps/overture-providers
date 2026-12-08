@@ -846,6 +846,17 @@ class TestPlan:
         with pytest.raises(NotImplementedError, match="PlanOnly"):
             PlanOnly.from_dataset(Dataset.from_name("us_dot", "nad"))
 
+    def test_subclass_can_assign_filename(self):
+        class Named(HttpSource):
+            def __init__(self) -> None:
+                self.filename = "custom.csv"
+
+            @override
+            def plan(self, run_date: datetime.date) -> CollectPlan:
+                return self._download_plan("https://x/a", "v")
+
+        assert Named().plan(_RUN_DATE).filename == "custom.csv"
+
     def test_static_uses_run_date_and_url_basename(self):
         r = HttpResourceConfig("x", "https://example.com/a.gpkg", "p", "IS")
         assert r.plan(_RUN_DATE) == CollectPlan(

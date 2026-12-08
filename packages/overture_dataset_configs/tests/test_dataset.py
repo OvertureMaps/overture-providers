@@ -172,6 +172,12 @@ class TestErrors:
         assert ds.ingestion == {}
         assert ds.matching == {}
 
+    def test_explicit_null_license_type_is_preserved(self, tmp_path):
+        path = _write(
+            tmp_path, "nulltype", [_resource("r", {"license": _license(None)})]
+        )
+        assert Dataset.from_file(path).license_type is None
+
 
 # ── download_url ─────────────────────────────────────────────────────────────
 

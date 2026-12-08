@@ -400,12 +400,16 @@ class Dataset:
         return self.collection.license
 
     @property
-    def license_type(self) -> str:
-        """SPDX license identifier (e.g. ``"ODbL-1.0"``), or ``""`` if none."""
+    def license_type(self) -> str | None:
+        """SPDX license identifier (e.g. ``"ODbL-1.0"``).
+
+        ``""`` when there is no license or its ``type`` is omitted; ``None``
+        when the file sets ``"type": null`` explicitly.
+        """
         license_ = self.collection.license
-        return (
-            license_.type if license_ is not None and license_.type is not None else ""
-        )
+        if license_ is None or "type" not in license_.model_fields_set:
+            return ""
+        return license_.type
 
     @property
     def coverage(self) -> Coverage:
