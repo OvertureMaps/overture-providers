@@ -41,7 +41,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "IS"
+              "iso_3166_1": "IS",
+              "division_id": "911c2bdf-e87d-4b11-9aa7-162dcf129c7c"
             }
           ],
           "description": "Iceland"

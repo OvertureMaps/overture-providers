@@ -41,7 +41,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "US"
+              "iso_3166_1": "US",
+              "division_id": "f39eb4af-5206-481b-b19e-bd784ded3f05"
             }
           ],
           "description": "US county boundaries — TIGER/Line 2024 release"

@@ -41,10 +41,12 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BR"
+                            "iso_3166_1": "BR",
+                            "iso_3166_2": "BR-SP",
+                            "division_id": "da93f482-8f04-4e8d-aec2-f0884d9c0ed2"
                         }
                     ],
-                    "description": "Municipality of São Paulo"
+                    "description": "Local"
                 },
                 "refresh_schedule": {
                     "frequency": ""
@@ -80,10 +82,12 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BR"
+                            "iso_3166_1": "BR",
+                            "iso_3166_2": "BR-SP",
+                            "division_id": "da93f482-8f04-4e8d-aec2-f0884d9c0ed2"
                         }
                     ],
-                    "description": "Municipality of São Paulo"
+                    "description": "Local"
                 },
                 "refresh_schedule": {
                     "frequency": ""

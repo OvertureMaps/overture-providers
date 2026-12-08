@@ -40,7 +40,8 @@
                 "coverage": {
                     "areas": [
                         {
-                            "iso_3166_1": "BE"
+                            "iso_3166_1": "BE",
+                            "division_id": "3b17bdf3-f498-4c72-a5ff-8b281a9ee37d"
                         }
                     ],
                     "description": "National"

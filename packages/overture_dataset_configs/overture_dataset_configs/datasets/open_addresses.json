@@ -37,7 +37,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "AT"
+              "iso_3166_1": "AT",
+              "division_id": "ddfa4a50-340b-4432-abe4-215c72e6ebca"
             }
           ],
           "description": "National"
@@ -84,7 +85,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "AU"
+              "iso_3166_1": "AU",
+              "division_id": "0ca3bee0-1166-43e1-a82d-f49e41127170"
             }
           ],
           "description": "National"
@@ -134,7 +136,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CA"
+              "iso_3166_1": "CA",
+              "division_id": "d5654a87-5adf-42b3-9ff7-c656797a1776"
             }
           ],
           "description": "National"
@@ -182,7 +185,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CO"
+              "iso_3166_1": "CO",
+              "division_id": "c7545d7e-b711-4ec3-aae9-6b41a386923c"
             }
           ],
           "description": "National"
@@ -226,7 +230,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "DK"
+              "iso_3166_1": "DK",
+              "division_id": "443c66c5-ab9d-4b7a-9223-e5b0811a21b1"
             }
           ],
           "description": "National"
@@ -275,7 +280,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "EE"
+              "iso_3166_1": "EE",
+              "division_id": "948cfb4d-18d0-4340-bd0d-6b52f65716b4"
             }
           ],
           "description": "National"
@@ -321,7 +327,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-01"
+              "iso_3166_2": "FR-01",
+              "division_id": "41a66572-eaae-4c21-82f7-d0194cfe3d44"
             }
           ],
           "description": "Regional"
@@ -366,7 +373,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-02"
+              "iso_3166_2": "FR-02",
+              "division_id": "aa49b7ac-b168-4250-bb34-fd2334094a65"
             }
           ],
           "description": "Regional"
@@ -411,7 +419,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-03"
+              "iso_3166_2": "FR-03",
+              "division_id": "df02778d-31f0-48df-a353-05b23324f02e"
             }
           ],
           "description": "Regional"
@@ -456,7 +465,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-04"
+              "iso_3166_2": "FR-04",
+              "division_id": "921e7b63-4a0f-4dda-ae4d-591c163ea05a"
             }
           ],
           "description": "Regional"
@@ -501,7 +511,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-05"
+              "iso_3166_2": "FR-05",
+              "division_id": "ee4033d9-23f6-4a41-aede-fbdfb64a6304"
             }
           ],
           "description": "Regional"
@@ -546,7 +557,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-06"
+              "iso_3166_2": "FR-06",
+              "division_id": "a11bcdbb-2dc3-4a8f-81ae-1684f2737d7d"
             }
           ],
           "description": "Regional"
@@ -591,7 +603,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-07"
+              "iso_3166_2": "FR-07",
+              "division_id": "4e16a16a-258c-4794-927b-20c20e9239cf"
             }
           ],
           "description": "Regional"
@@ -636,7 +649,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-08"
+              "iso_3166_2": "FR-08",
+              "division_id": "63063191-865e-4567-a23e-1ce2b97fd5ac"
             }
           ],
           "description": "Regional"
@@ -681,7 +695,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-09"
+              "iso_3166_2": "FR-09",
+              "division_id": "4a89669f-6938-489c-bf4e-47e3b322e521"
             }
           ],
           "description": "Regional"
@@ -726,7 +741,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-10"
+              "iso_3166_2": "FR-10",
+              "division_id": "e6c19909-7ee0-4f7b-a2ea-42b286d6af46"
             }
           ],
           "description": "Regional"
@@ -771,7 +787,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-11"
+              "iso_3166_2": "FR-11",
+              "division_id": "01dcaae0-1a97-4f2a-ab3a-a7493d136e87"
             }
           ],
           "description": "Regional"
@@ -816,7 +833,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-12"
+              "iso_3166_2": "FR-12",
+              "division_id": "e51a7176-c277-49df-b865-e51143e16c2f"
             }
           ],
           "description": "Regional"
@@ -861,7 +879,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-13"
+              "iso_3166_2": "FR-13",
+              "division_id": "6491f860-b587-42a3-b5a7-816da48d36da"
             }
           ],
           "description": "Regional"
@@ -906,7 +925,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-14"
+              "iso_3166_2": "FR-14",
+              "division_id": "f7ac22c3-2e3e-45df-a58a-413d0dc23da8"
             }
           ],
           "description": "Regional"
@@ -951,7 +971,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-15"
+              "iso_3166_2": "FR-15",
+              "division_id": "a727700e-dd87-42f9-9ef9-1c4177301811"
             }
           ],
           "description": "Regional"
@@ -996,7 +1017,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-16"
+              "iso_3166_2": "FR-16",
+              "division_id": "4fba3d8f-aafa-4e6d-8b93-a36476980cd4"
             }
           ],
           "description": "Regional"
@@ -1041,7 +1063,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-17"
+              "iso_3166_2": "FR-17",
+              "division_id": "87e39c1a-660c-47d2-b5f6-116c60f5dab0"
             }
           ],
           "description": "Regional"
@@ -1086,7 +1109,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-18"
+              "iso_3166_2": "FR-18",
+              "division_id": "46f8dd01-7224-4c98-a57f-f6f3f08cc842"
             }
           ],
           "description": "Regional"
@@ -1131,7 +1155,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-19"
+              "iso_3166_2": "FR-19",
+              "division_id": "ae002716-a9ef-48f4-8b4e-3763f04da9d6"
             }
           ],
           "description": "Regional"
@@ -1176,7 +1201,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-21"
+              "iso_3166_2": "FR-21",
+              "division_id": "019e5db1-c180-4d02-b011-bfd7a4a4f98a"
             }
           ],
           "description": "Regional"
@@ -1221,7 +1247,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-22"
+              "iso_3166_2": "FR-22",
+              "division_id": "5d8c4a8b-c924-4fcd-8747-b31716ffe446"
             }
           ],
           "description": "Regional"
@@ -1266,7 +1293,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-23"
+              "iso_3166_2": "FR-23",
+              "division_id": "b0bc4428-1648-479d-a1e8-1af615190c47"
             }
           ],
           "description": "Regional"
@@ -1311,7 +1339,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-24"
+              "iso_3166_2": "FR-24",
+              "division_id": "862fae36-37c3-463f-8ac1-72944412904d"
             }
           ],
           "description": "Regional"
@@ -1356,7 +1385,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-25"
+              "iso_3166_2": "FR-25",
+              "division_id": "cd08273f-a6ea-4a09-9668-a900187dc3e6"
             }
           ],
           "description": "Regional"
@@ -1401,7 +1431,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-26"
+              "iso_3166_2": "FR-26",
+              "division_id": "7f4b06fd-b797-4466-b1c8-7fbbbb02ac29"
             }
           ],
           "description": "Regional"
@@ -1446,7 +1477,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-27"
+              "iso_3166_2": "FR-27",
+              "division_id": "05bcccf8-4cbe-4e9c-a5b7-f2dfd2872657"
             }
           ],
           "description": "Regional"
@@ -1491,7 +1523,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-28"
+              "iso_3166_2": "FR-28",
+              "division_id": "262e002e-ca4a-4b5e-b152-8f34ff278a85"
             }
           ],
           "description": "Regional"
@@ -1536,7 +1569,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-29"
+              "iso_3166_2": "FR-29",
+              "division_id": "76b050e6-22df-4e53-8bb0-b1383bba8ff0"
             }
           ],
           "description": "Regional"
@@ -1581,7 +1615,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-2A"
+              "iso_3166_2": "FR-2A",
+              "division_id": "95119446-e481-4142-a654-6ceab9efa18c"
             }
           ],
           "description": "Regional"
@@ -1626,7 +1661,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-2B"
+              "iso_3166_2": "FR-2B",
+              "division_id": "eca6d8ba-49c3-45f5-9dff-8b2bed29e591"
             }
           ],
           "description": "Regional"
@@ -1671,7 +1707,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-30"
+              "iso_3166_2": "FR-30",
+              "division_id": "d2b99848-ee81-4147-a062-424343e1252f"
             }
           ],
           "description": "Regional"
@@ -1716,7 +1753,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-31"
+              "iso_3166_2": "FR-31",
+              "division_id": "4e4f2145-5b4a-488e-82a4-2b7264a5a804"
             }
           ],
           "description": "Regional"
@@ -1761,7 +1799,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-32"
+              "iso_3166_2": "FR-32",
+              "division_id": "99e7b0a1-3521-4218-ae0d-e345123d8dcd"
             }
           ],
           "description": "Regional"
@@ -1806,7 +1845,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-33"
+              "iso_3166_2": "FR-33",
+              "division_id": "9929738e-5d89-4777-90b2-0d3fce0d0014"
             }
           ],
           "description": "Regional"
@@ -1851,7 +1891,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-34"
+              "iso_3166_2": "FR-34",
+              "division_id": "83c5fc54-8c79-428e-a783-e92b5acceb3b"
             }
           ],
           "description": "Regional"
@@ -1896,7 +1937,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-35"
+              "iso_3166_2": "FR-35",
+              "division_id": "89f0fd39-f62b-488d-a68e-1c5d5de1ed9d"
             }
           ],
           "description": "Regional"
@@ -1941,7 +1983,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-36"
+              "iso_3166_2": "FR-36",
+              "division_id": "5d619d47-67ef-42a8-902c-27127c8a9b60"
             }
           ],
           "description": "Regional"
@@ -1986,7 +2029,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-37"
+              "iso_3166_2": "FR-37",
+              "division_id": "e7977a0f-452f-40f7-80bd-0e8924baffff"
             }
           ],
           "description": "Regional"
@@ -2031,7 +2075,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-38"
+              "iso_3166_2": "FR-38",
+              "division_id": "6f17cbde-77e3-414d-8655-0dc9b8ad65e0"
             }
           ],
           "description": "Regional"
@@ -2076,7 +2121,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-39"
+              "iso_3166_2": "FR-39",
+              "division_id": "33feca2f-f623-4f4d-a559-0d957e742ba4"
             }
           ],
           "description": "Regional"
@@ -2121,7 +2167,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-40"
+              "iso_3166_2": "FR-40",
+              "division_id": "0e57c959-e9ed-470f-96ae-8218304f9af1"
             }
           ],
           "description": "Regional"
@@ -2166,7 +2213,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-41"
+              "iso_3166_2": "FR-41",
+              "division_id": "2c6dc25d-99fb-4754-804d-c9b4ce9458d0"
             }
           ],
           "description": "Regional"
@@ -2211,7 +2259,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-42"
+              "iso_3166_2": "FR-42",
+              "division_id": "aa424386-c4ff-425a-bc7a-b9886a6715a5"
             }
           ],
           "description": "Regional"
@@ -2256,7 +2305,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-43"
+              "iso_3166_2": "FR-43",
+              "division_id": "eb163fc7-793d-4736-b88a-8408ed5cc2ea"
             }
           ],
           "description": "Regional"
@@ -2301,7 +2351,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-44"
+              "iso_3166_2": "FR-44",
+              "division_id": "f10093c5-87ef-4901-9953-c38e9be88c14"
             }
           ],
           "description": "Regional"
@@ -2346,7 +2397,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-45"
+              "iso_3166_2": "FR-45",
+              "division_id": "722694c0-6237-4921-b15a-ae4c45208075"
             }
           ],
           "description": "Regional"
@@ -2391,7 +2443,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-46"
+              "iso_3166_2": "FR-46",
+              "division_id": "5749ea76-0a69-46da-90c0-dd9647bb5797"
             }
           ],
           "description": "Regional"
@@ -2436,7 +2489,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-47"
+              "iso_3166_2": "FR-47",
+              "division_id": "49ed9d23-5f7b-4d37-aa1d-dd366dce6b67"
             }
           ],
           "description": "Regional"
@@ -2481,7 +2535,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-48"
+              "iso_3166_2": "FR-48",
+              "division_id": "e083c1d7-5169-4786-9c8a-cc01b477bb99"
             }
           ],
           "description": "Regional"
@@ -2526,7 +2581,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-49"
+              "iso_3166_2": "FR-49",
+              "division_id": "7648cf62-baf7-4d1c-87e4-5203e3cf9c0d"
             }
           ],
           "description": "Regional"
@@ -2571,7 +2627,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-50"
+              "iso_3166_2": "FR-50",
+              "division_id": "c0917eb5-a2d9-453d-9561-e8870ab10f24"
             }
           ],
           "description": "Regional"
@@ -2616,7 +2673,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-51"
+              "iso_3166_2": "FR-51",
+              "division_id": "bc86afad-b421-4b20-8c3a-0107ba97c242"
             }
           ],
           "description": "Regional"
@@ -2661,7 +2719,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-52"
+              "iso_3166_2": "FR-52",
+              "division_id": "fda09400-7ae7-4b9f-b8e2-faeaaca5c6b0"
             }
           ],
           "description": "Regional"
@@ -2706,7 +2765,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-53"
+              "iso_3166_2": "FR-53",
+              "division_id": "37cf86cd-ad1d-4c29-a3ca-b8a6ce962c2d"
             }
           ],
           "description": "Regional"
@@ -2751,7 +2811,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-54"
+              "iso_3166_2": "FR-54",
+              "division_id": "1018a68d-14e9-455b-a94d-8cb7e55b6cc4"
             }
           ],
           "description": "Regional"
@@ -2796,7 +2857,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-55"
+              "iso_3166_2": "FR-55",
+              "division_id": "f62d8ce9-820d-4bd3-a248-41d629046d60"
             }
           ],
           "description": "Regional"
@@ -2841,7 +2903,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-56"
+              "iso_3166_2": "FR-56",
+              "division_id": "dff4e1bd-4c9b-4f9a-9313-9ae9144da60d"
             }
           ],
           "description": "Regional"
@@ -2886,7 +2949,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-57"
+              "iso_3166_2": "FR-57",
+              "division_id": "a16912ee-b036-4d52-bb75-6812389e3ee8"
             }
           ],
           "description": "Regional"
@@ -2931,7 +2995,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-58"
+              "iso_3166_2": "FR-58",
+              "division_id": "93325a3f-ed5a-4e9d-ac0d-d9d039a301c8"
             }
           ],
           "description": "Regional"
@@ -2976,7 +3041,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-59"
+              "iso_3166_2": "FR-59",
+              "division_id": "9e3eef13-61c6-452d-ac9c-9db42cfc360d"
             }
           ],
           "description": "Regional"
@@ -3021,7 +3087,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-60"
+              "iso_3166_2": "FR-60",
+              "division_id": "18f676d4-37b6-430c-a01e-45f186499fdb"
             }
           ],
           "description": "Regional"
@@ -3066,7 +3133,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-61"
+              "iso_3166_2": "FR-61",
+              "division_id": "e7987545-c5f9-4c60-9dea-4f30270090d4"
             }
           ],
           "description": "Regional"
@@ -3111,7 +3179,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-62"
+              "iso_3166_2": "FR-62",
+              "division_id": "80698a0f-83f8-4f5b-940d-aef0e4768018"
             }
           ],
           "description": "Regional"
@@ -3156,7 +3225,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-63"
+              "iso_3166_2": "FR-63",
+              "division_id": "afad8a69-3090-4005-8592-e10e879affcb"
             }
           ],
           "description": "Regional"
@@ -3201,7 +3271,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-64"
+              "iso_3166_2": "FR-64",
+              "division_id": "d1d0b507-5962-46f2-b322-a966ec307933"
             }
           ],
           "description": "Regional"
@@ -3246,7 +3317,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-65"
+              "iso_3166_2": "FR-65",
+              "division_id": "27fabc05-1f9c-41d8-8829-948f01227049"
             }
           ],
           "description": "Regional"
@@ -3291,7 +3363,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-66"
+              "iso_3166_2": "FR-66",
+              "division_id": "e89bf55b-ac69-4560-9b75-8ba83ef6ab86"
             }
           ],
           "description": "Regional"
@@ -3336,7 +3409,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-67"
+              "iso_3166_2": "FR-67",
+              "division_id": "176bdc4e-acdd-47af-8036-35518de53f3e"
             }
           ],
           "description": "Regional"
@@ -3381,7 +3455,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-68"
+              "iso_3166_2": "FR-68",
+              "division_id": "7ac55542-84ab-4699-ba8f-1aaf2f30303b"
             }
           ],
           "description": "Regional"
@@ -3426,7 +3501,13 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-69"
+              "iso_3166_2": "FR-69",
+              "division_id": "efa93813-0cdc-4234-ad96-caaae73c64ba"
+            },
+            {
+              "iso_3166_1": "FR",
+              "iso_3166_2": "FR-69M",
+              "division_id": "007ea0ef-3df0-458d-a184-198e1f7f80b5"
             }
           ],
           "description": "Regional"
@@ -3471,7 +3552,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-70"
+              "iso_3166_2": "FR-70",
+              "division_id": "8ac64b3f-9e66-4f66-a6b2-40e0671eb131"
             }
           ],
           "description": "Regional"
@@ -3516,7 +3598,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-71"
+              "iso_3166_2": "FR-71",
+              "division_id": "1c026f22-2140-441a-9889-911017733742"
             }
           ],
           "description": "Regional"
@@ -3561,7 +3644,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-72"
+              "iso_3166_2": "FR-72",
+              "division_id": "91a8d9d4-33de-4588-aa7e-f9a24c507b50"
             }
           ],
           "description": "Regional"
@@ -3606,7 +3690,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-73"
+              "iso_3166_2": "FR-73",
+              "division_id": "b36ad3a1-a688-463d-b7bf-773f4deb6638"
             }
           ],
           "description": "Regional"
@@ -3651,7 +3736,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-74"
+              "iso_3166_2": "FR-74",
+              "division_id": "17a7910e-0b78-4232-a0a8-4086f256dbcf"
             }
           ],
           "description": "Regional"
@@ -3696,7 +3782,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-75"
+              "iso_3166_2": "FR-75C",
+              "division_id": "880f15ef-2f48-4504-9d13-e7de2ce08a64"
             }
           ],
           "description": "Regional"
@@ -3741,7 +3828,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-76"
+              "iso_3166_2": "FR-76",
+              "division_id": "1ef2513c-1eae-44e0-a8c6-0a430db71b47"
             }
           ],
           "description": "Regional"
@@ -3786,7 +3874,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-77"
+              "iso_3166_2": "FR-77",
+              "division_id": "616feb90-41f5-4653-96c9-622e9975d9d7"
             }
           ],
           "description": "Regional"
@@ -3831,7 +3920,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-78"
+              "iso_3166_2": "FR-78",
+              "division_id": "23ced85a-4360-4b2f-86da-e6a0cd5e4349"
             }
           ],
           "description": "Regional"
@@ -3876,7 +3966,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-79"
+              "iso_3166_2": "FR-79",
+              "division_id": "1dbbc8eb-c9db-4d10-a86e-51925860e2ce"
             }
           ],
           "description": "Regional"
@@ -3921,7 +4012,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-80"
+              "iso_3166_2": "FR-80",
+              "division_id": "cacd5c96-e22a-43f5-bc92-0e82da78137c"
             }
           ],
           "description": "Regional"
@@ -3966,7 +4058,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-81"
+              "iso_3166_2": "FR-81",
+              "division_id": "667ed836-5d88-4543-b8c5-82eb58f80027"
             }
           ],
           "description": "Regional"
@@ -4011,7 +4104,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-82"
+              "iso_3166_2": "FR-82",
+              "division_id": "334d6db9-d5d4-43a6-80a2-bf402db66b0b"
             }
           ],
           "description": "Regional"
@@ -4056,7 +4150,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-83"
+              "iso_3166_2": "FR-83",
+              "division_id": "2a052f64-d156-4699-9512-6377df241b6a"
             }
           ],
           "description": "Regional"
@@ -4101,7 +4196,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-84"
+              "iso_3166_2": "FR-84",
+              "division_id": "204d0077-4917-43c2-aa8c-e487682d49f4"
             }
           ],
           "description": "Regional"
@@ -4146,7 +4242,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-85"
+              "iso_3166_2": "FR-85",
+              "division_id": "d25cc19b-c6d3-4532-93d0-7e6ad3e8d752"
             }
           ],
           "description": "Regional"
@@ -4191,7 +4288,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-86"
+              "iso_3166_2": "FR-86",
+              "division_id": "e50d6aa0-36cf-438f-9c2f-2cec4d8780bd"
             }
           ],
           "description": "Regional"
@@ -4236,7 +4334,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-87"
+              "iso_3166_2": "FR-87",
+              "division_id": "dd59408b-824b-4f51-a28f-c4343738bd3f"
             }
           ],
           "description": "Regional"
@@ -4281,7 +4380,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-88"
+              "iso_3166_2": "FR-88",
+              "division_id": "070010bf-f55e-4087-91a0-9b932fb02cbc"
             }
           ],
           "description": "Regional"
@@ -4326,7 +4426,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-89"
+              "iso_3166_2": "FR-89",
+              "division_id": "b99cc6c0-018a-4a49-9f95-5b281a4c31ff"
             }
           ],
           "description": "Regional"
@@ -4371,7 +4472,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-90"
+              "iso_3166_2": "FR-90",
+              "division_id": "ff1bcd57-545e-4b6c-9df3-fc7b69c663f2"
             }
           ],
           "description": "Regional"
@@ -4416,7 +4518,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-91"
+              "iso_3166_2": "FR-91",
+              "division_id": "5f4ea989-6ec6-41ba-9704-525605a4783a"
             }
           ],
           "description": "Regional"
@@ -4461,7 +4564,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-92"
+              "iso_3166_2": "FR-92",
+              "division_id": "df51b3fa-220f-49f0-8847-142d0c9df9d3"
             }
           ],
           "description": "Regional"
@@ -4506,7 +4610,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-93"
+              "iso_3166_2": "FR-93",
+              "division_id": "37e0df1d-45b4-4ad8-9212-e68cf0040247"
             }
           ],
           "description": "Regional"
@@ -4551,7 +4656,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-94"
+              "iso_3166_2": "FR-94",
+              "division_id": "8f411f65-e740-46ad-be8e-291db4040349"
             }
           ],
           "description": "Regional"
@@ -4596,7 +4702,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-95"
+              "iso_3166_2": "FR-95",
+              "division_id": "998c7a9e-5211-4508-b142-0f133df0bda5"
             }
           ],
           "description": "Regional"
@@ -4641,7 +4748,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-971"
+              "iso_3166_2": "FR-971",
+              "division_id": "e8086a8c-692b-4201-94ce-5ce9d3af1042"
             }
           ],
           "description": "Regional"
@@ -4686,7 +4794,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-972"
+              "iso_3166_2": "FR-972",
+              "division_id": "30db0f36-df81-45dd-91f5-92d71dfb08f7"
             }
           ],
           "description": "Regional"
@@ -4731,7 +4840,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-973"
+              "iso_3166_2": "FR-973",
+              "division_id": "99714011-1540-446e-930f-a2cd83d5a665"
             }
           ],
           "description": "Regional"
@@ -4776,7 +4886,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-974"
+              "iso_3166_2": "FR-974",
+              "division_id": "2fe18db3-7f0d-4fd0-9da1-69b3d4364426"
             }
           ],
           "description": "Regional"
@@ -4821,7 +4932,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-976"
+              "iso_3166_2": "FR-976",
+              "division_id": "c8a7df0c-a9c8-4685-a6ca-3c14e897a2c4"
             }
           ],
           "description": "Regional"
@@ -4866,7 +4978,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-BL"
+              "iso_3166_2": "FR-BL",
+              "division_id": "f7f00ea7-cbae-46f3-86e2-10a910f00c2e"
             }
           ],
           "description": "Regional"
@@ -4911,7 +5024,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-MF"
+              "iso_3166_2": "FR-MF",
+              "division_id": "52aaf555-6f01-4444-8f47-307e37ffc8a8"
             }
           ],
           "description": "Regional"
@@ -4956,7 +5070,8 @@
           "areas": [
             {
               "iso_3166_1": "FR",
-              "iso_3166_2": "FR-PM"
+              "iso_3166_2": "FR-PM",
+              "division_id": "fa36e93d-6e34-4369-bfe7-05b8425603a6"
             }
           ],
           "description": "Regional"
@@ -5000,7 +5115,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "NC"
+              "iso_3166_1": "NC",
+              "division_id": "03b42acc-982c-4ba3-8984-0a97358507be"
             }
           ],
           "description": "National"
@@ -5044,7 +5160,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "PF"
+              "iso_3166_1": "PF",
+              "division_id": "2e2c31a0-14c0-4805-bca5-1092d8dfcd2d"
             }
           ],
           "description": "National"
@@ -5088,7 +5205,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "LT"
+              "iso_3166_1": "LT",
+              "division_id": "28f9d46b-3910-46ad-93ee-076b69c1d4b1"
             }
           ],
           "description": "National"
@@ -5132,7 +5250,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "LU"
+              "iso_3166_1": "LU",
+              "division_id": "4e4c6e15-5f5d-40ca-93ad-6f0931ed0cd9"
             }
           ],
           "description": "National"
@@ -5176,7 +5295,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "MX"
+              "iso_3166_1": "MX",
+              "division_id": "fc20aaf8-7a12-4cb2-9b0b-ebb1a4b652aa"
             }
           ],
           "description": "National"
@@ -5220,7 +5340,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "NZ"
+              "iso_3166_1": "NZ",
+              "division_id": "89e73df8-d5ab-4156-9e83-140d1ee694c5"
             }
           ],
           "description": "National"
@@ -5264,7 +5385,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CH"
+              "iso_3166_1": "CH",
+              "division_id": "b9aa06a1-b832-451f-bcf2-051719e749dd"
             }
           ],
           "description": "National"
@@ -5309,7 +5431,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "CL"
+              "iso_3166_1": "CL",
+              "division_id": "2d446e66-eb0d-4fb5-9df3-d0652f6a1e42"
             }
           ],
           "description": "National"
@@ -5354,7 +5477,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-BE"
+              "iso_3166_2": "DE-BE",
+              "division_id": "59f212f3-4e73-45d4-aca6-a8c5cb0c2bfd"
             }
           ],
           "description": "Regional"
@@ -5399,7 +5523,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-BB"
+              "iso_3166_2": "DE-BB",
+              "division_id": "b1758af9-74d8-42a6-a1c7-726195112cdd"
             }
           ],
           "description": "Regional"
@@ -5447,7 +5572,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-HH"
+              "iso_3166_2": "DE-HH",
+              "division_id": "4c1ca808-40a6-4573-aed0-cec8ca74cc41"
             }
           ],
           "description": "Regional"
@@ -5497,7 +5623,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-HE"
+              "iso_3166_2": "DE-HE",
+              "division_id": "0fb59a86-de4f-4dea-b574-ac1d89e16f9d"
             }
           ],
           "description": "Regional"
@@ -5547,7 +5674,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-NW"
+              "iso_3166_2": "DE-NW",
+              "division_id": "b05dccde-9d9b-4179-b466-2d9c64d2e4a0"
             }
           ],
           "description": "Regional"
@@ -5592,7 +5720,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-SN"
+              "iso_3166_2": "DE-SN",
+              "division_id": "3e1aa55a-1b9b-4d9b-8072-38ba413f6d2b"
             }
           ],
           "description": "Regional"
@@ -5637,7 +5766,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-SH"
+              "iso_3166_2": "DE-SH",
+              "division_id": "dd779b54-ab37-4fa1-ade8-7b4d8cd5b157"
             }
           ],
           "description": "Regional"
@@ -5682,7 +5812,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-TH"
+              "iso_3166_2": "DE-TH",
+              "division_id": "e0ff5492-5758-4335-aabd-af1747925cd1"
             }
           ],
           "description": "Regional"
@@ -5726,7 +5857,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "FI"
+              "iso_3166_1": "FI",
+              "division_id": "f768eb0c-a2a9-47d3-8ce3-99a522ca6d82"
             }
           ],
           "description": "National"
@@ -5775,7 +5907,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "HR"
+              "iso_3166_1": "HR",
+              "division_id": "f73deb60-0560-48b5-a704-8739747c4ab5"
             }
           ],
           "description": "National"
@@ -5820,7 +5953,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-23"
+              "iso_3166_2": "JP-23",
+              "division_id": "8e3d8369-516e-4688-a5bf-5d4d388d8bb2"
             }
           ],
           "description": "Regional"
@@ -5867,7 +6001,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-05"
+              "iso_3166_2": "JP-05",
+              "division_id": "e21fb08c-616c-430e-b555-a39e412f4728"
             }
           ],
           "description": "Regional"
@@ -5914,7 +6049,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-02"
+              "iso_3166_2": "JP-02",
+              "division_id": "943b8216-30b5-40fe-bfa1-ccd5607ff80a"
             }
           ],
           "description": "Regional"
@@ -5961,7 +6097,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-12"
+              "iso_3166_2": "JP-12",
+              "division_id": "a0331576-7983-4cc9-ace1-e34800bedb64"
             }
           ],
           "description": "Regional"
@@ -6008,7 +6145,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-38"
+              "iso_3166_2": "JP-38",
+              "division_id": "c4fe3a1c-b64f-468a-9476-ff7e2029d34c"
             }
           ],
           "description": "Regional"
@@ -6055,7 +6193,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-18"
+              "iso_3166_2": "JP-18",
+              "division_id": "b0e5f0c1-95e6-4f70-b271-985dfeea279c"
             }
           ],
           "description": "Regional"
@@ -6102,7 +6241,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-40"
+              "iso_3166_2": "JP-40",
+              "division_id": "69e429e0-423c-4ff1-979d-d0784ec6f330"
             }
           ],
           "description": "Regional"
@@ -6149,7 +6289,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-07"
+              "iso_3166_2": "JP-07",
+              "division_id": "9b9c14ef-d016-4283-9c90-e5951c7a0eab"
             }
           ],
           "description": "Regional"
@@ -6196,7 +6337,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-21"
+              "iso_3166_2": "JP-21",
+              "division_id": "0865e673-bcf3-46d9-9c78-c8edee06e2fc"
             }
           ],
           "description": "Regional"
@@ -6243,7 +6385,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-10"
+              "iso_3166_2": "JP-10",
+              "division_id": "5e8cd7c0-b98f-48a5-a178-5f6880366166"
             }
           ],
           "description": "Regional"
@@ -6290,7 +6433,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-34"
+              "iso_3166_2": "JP-34",
+              "division_id": "1603d950-72a9-410a-b7ff-784a93056953"
             }
           ],
           "description": "Regional"
@@ -6337,7 +6481,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-01"
+              "iso_3166_2": "JP-01",
+              "division_id": "2fd443b9-2e07-41d0-a23d-09391905b646"
             }
           ],
           "description": "Regional"
@@ -6384,7 +6529,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-28"
+              "iso_3166_2": "JP-28",
+              "division_id": "9c3b46c3-532f-44a3-ac47-2677d60a8831"
             }
           ],
           "description": "Regional"
@@ -6431,7 +6577,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-08"
+              "iso_3166_2": "JP-08",
+              "division_id": "b984f7a7-c9fb-48bf-94b6-cb68e2289031"
             }
           ],
           "description": "Regional"
@@ -6478,7 +6625,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-17"
+              "iso_3166_2": "JP-17",
+              "division_id": "d1b422db-7797-498b-b591-a4152334beb0"
             }
           ],
           "description": "Regional"
@@ -6525,7 +6673,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-03"
+              "iso_3166_2": "JP-03",
+              "division_id": "a3fe6c25-4ebc-41d9-bdf2-492164d58dbc"
             }
           ],
           "description": "Regional"
@@ -6572,7 +6721,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-37"
+              "iso_3166_2": "JP-37",
+              "division_id": "f61bb42b-535a-4b71-8bd6-fd0ac0e66eaa"
             }
           ],
           "description": "Regional"
@@ -6619,7 +6769,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-46"
+              "iso_3166_2": "JP-46",
+              "division_id": "da5d1ec9-1b16-447f-933b-c8ff69e5894f"
             }
           ],
           "description": "Regional"
@@ -6666,7 +6817,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-14"
+              "iso_3166_2": "JP-14",
+              "division_id": "8f519338-f94b-4947-ad47-d2e7cbeaf795"
             }
           ],
           "description": "Regional"
@@ -6713,7 +6865,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-39"
+              "iso_3166_2": "JP-39",
+              "division_id": "0c876c45-ff52-4023-9c2c-d875859152e9"
             }
           ],
           "description": "Regional"
@@ -6760,7 +6913,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-43"
+              "iso_3166_2": "JP-43",
+              "division_id": "d2cf6e9e-2398-4e86-9658-2f5a581a7aea"
             }
           ],
           "description": "Regional"
@@ -6807,7 +6961,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-26"
+              "iso_3166_2": "JP-26",
+              "division_id": "ff26e266-55bc-45e0-b43e-b7dae13aedac"
             }
           ],
           "description": "Regional"
@@ -6854,7 +7009,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-24"
+              "iso_3166_2": "JP-24",
+              "division_id": "0b463aae-7b7d-499e-a61e-c8e550aa3f95"
             }
           ],
           "description": "Regional"
@@ -6901,7 +7057,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-04"
+              "iso_3166_2": "JP-04",
+              "division_id": "26e6cbde-bc59-47c6-b50e-3b9b9a41256b"
             }
           ],
           "description": "Regional"
@@ -6948,7 +7105,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-45"
+              "iso_3166_2": "JP-45",
+              "division_id": "3d9bbecf-3826-4558-ba9a-d8a5fdcd6873"
             }
           ],
           "description": "Regional"
@@ -6995,7 +7153,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-20"
+              "iso_3166_2": "JP-20",
+              "division_id": "adc281cf-054e-4d43-8ab5-83a2a2b8bd36"
             }
           ],
           "description": "Regional"
@@ -7042,7 +7201,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-42"
+              "iso_3166_2": "JP-42",
+              "division_id": "46e1d991-e27b-4bd5-a7d7-109b31282c2c"
             }
           ],
           "description": "Regional"
@@ -7089,7 +7249,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-29"
+              "iso_3166_2": "JP-29",
+              "division_id": "2dfa3fa9-ffd3-42ee-9ef4-30633c0e2b8a"
             }
           ],
           "description": "Regional"
@@ -7136,7 +7297,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-15"
+              "iso_3166_2": "JP-15",
+              "division_id": "41d9953e-e7ba-4f30-8773-b55c8ca59cce"
             }
           ],
           "description": "Regional"
@@ -7183,7 +7345,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-44"
+              "iso_3166_2": "JP-44",
+              "division_id": "bb999ffe-8f51-4784-b85d-5276c91d2158"
             }
           ],
           "description": "Regional"
@@ -7230,7 +7393,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-33"
+              "iso_3166_2": "JP-33",
+              "division_id": "b23cdf12-dc33-4864-b106-dd055b461b94"
             }
           ],
           "description": "Regional"
@@ -7277,7 +7441,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-47"
+              "iso_3166_2": "JP-47",
+              "division_id": "c7a0b463-40ba-48ab-b131-f7a6a6267687"
             }
           ],
           "description": "Regional"
@@ -7324,7 +7489,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-27"
+              "iso_3166_2": "JP-27",
+              "division_id": "8a36c8e2-5e0e-47e0-8c52-9e13dfde120d"
             }
           ],
           "description": "Regional"
@@ -7371,7 +7537,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-41"
+              "iso_3166_2": "JP-41",
+              "division_id": "4f924240-3859-4d8e-93b6-6fb45c8e3b1c"
             }
           ],
           "description": "Regional"
@@ -7418,7 +7585,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-11"
+              "iso_3166_2": "JP-11",
+              "division_id": "4a5970f1-c19c-48dd-9963-2c6d2cd26090"
             }
           ],
           "description": "Regional"
@@ -7465,7 +7633,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-25"
+              "iso_3166_2": "JP-25",
+              "division_id": "c396702a-1870-4704-ad22-b631ea5ea8d1"
             }
           ],
           "description": "Regional"
@@ -7512,7 +7681,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-32"
+              "iso_3166_2": "JP-32",
+              "division_id": "e9b6781e-f0e4-43a9-a51a-d7b40973e34e"
             }
           ],
           "description": "Regional"
@@ -7559,7 +7729,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-22"
+              "iso_3166_2": "JP-22",
+              "division_id": "03a4eb34-b8c7-445c-a756-dba260b1a0a9"
             }
           ],
           "description": "Regional"
@@ -7606,7 +7777,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-09"
+              "iso_3166_2": "JP-09",
+              "division_id": "fe1c05aa-2548-44bd-9929-339b5615882c"
             }
           ],
           "description": "Regional"
@@ -7653,7 +7825,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-36"
+              "iso_3166_2": "JP-36",
+              "division_id": "95fee220-2dbc-4612-9871-829b6e311ea2"
             }
           ],
           "description": "Regional"
@@ -7700,7 +7873,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-13"
+              "iso_3166_2": "JP-13",
+              "division_id": "689e36ca-18f4-4801-b6d9-daab18f22de9"
             }
           ],
           "description": "Regional"
@@ -7747,7 +7921,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-31"
+              "iso_3166_2": "JP-31",
+              "division_id": "e1e9dcae-ca8f-4610-836d-8415feb850e5"
             }
           ],
           "description": "Regional"
@@ -7794,7 +7969,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-16"
+              "iso_3166_2": "JP-16",
+              "division_id": "3cde95ba-0c06-4b35-a10f-f2c09e208ce8"
             }
           ],
           "description": "Regional"
@@ -7841,7 +8017,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-30"
+              "iso_3166_2": "JP-30",
+              "division_id": "8c63f458-2310-4cf2-a8a2-ef7e7476c39e"
             }
           ],
           "description": "Regional"
@@ -7888,7 +8065,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-06"
+              "iso_3166_2": "JP-06",
+              "division_id": "cd27ed56-14bf-47e3-b242-4b5b36b5fffc"
             }
           ],
           "description": "Regional"
@@ -7935,7 +8113,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-35"
+              "iso_3166_2": "JP-35",
+              "division_id": "c2a18454-60ea-454a-8128-f4cbb34f0c6c"
             }
           ],
           "description": "Regional"
@@ -7982,7 +8161,8 @@
           "areas": [
             {
               "iso_3166_1": "JP",
-              "iso_3166_2": "JP-19"
+              "iso_3166_2": "JP-19",
+              "division_id": "b96178a0-b4b2-4c47-85a1-d7f8825e9474"
             }
           ],
           "description": "Regional"
@@ -8029,7 +8209,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-02"
+              "iso_3166_2": "PL-02",
+              "division_id": "7eb231dd-dee0-4842-aa9b-f5db04262215"
             }
           ],
           "description": "Regional"
@@ -8074,7 +8255,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-04"
+              "iso_3166_2": "PL-04",
+              "division_id": "317f80f5-1c5a-4449-93d8-a71920c2c78c"
             }
           ],
           "description": "Regional"
@@ -8119,7 +8301,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-10"
+              "iso_3166_2": "PL-10",
+              "division_id": "257799a4-e40f-4c2b-bc96-e033084e7853"
             }
           ],
           "description": "Regional"
@@ -8164,7 +8347,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-06"
+              "iso_3166_2": "PL-06",
+              "division_id": "6d089fa7-ab0e-4c41-9a51-58089e77e7bd"
             }
           ],
           "description": "Regional"
@@ -8209,7 +8393,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-08"
+              "iso_3166_2": "PL-08",
+              "division_id": "71214a63-15df-4147-9837-779a87f36d93"
             }
           ],
           "description": "Regional"
@@ -8254,7 +8439,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-12"
+              "iso_3166_2": "PL-12",
+              "division_id": "b7ccc85c-d3c6-4c8a-8a8e-46c238596f77"
             }
           ],
           "description": "Regional"
@@ -8299,7 +8485,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-14"
+              "iso_3166_2": "PL-14",
+              "division_id": "d04dd4df-d587-4397-90cd-d81a0045ffd8"
             }
           ],
           "description": "Regional"
@@ -8344,7 +8531,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-16"
+              "iso_3166_2": "PL-16",
+              "division_id": "ae2d3852-f2af-4493-a4cd-4cac8c33e48f"
             }
           ],
           "description": "Regional"
@@ -8389,7 +8577,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-18"
+              "iso_3166_2": "PL-18",
+              "division_id": "f958cb00-2742-4163-87df-cab471461e2e"
             }
           ],
           "description": "Regional"
@@ -8434,7 +8623,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-20"
+              "iso_3166_2": "PL-20",
+              "division_id": "d8d88449-337e-443f-a0d5-ee6370325ed0"
             }
           ],
           "description": "Regional"
@@ -8479,7 +8669,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-22"
+              "iso_3166_2": "PL-22",
+              "division_id": "cbef0963-fc19-45b4-9837-e3cf73ecd7f3"
             }
           ],
           "description": "Regional"
@@ -8524,7 +8715,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-24"
+              "iso_3166_2": "PL-24",
+              "division_id": "1b5550b4-dab5-450f-a3f7-d26b95d1fe06"
             }
           ],
           "description": "Regional"
@@ -8569,7 +8761,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-26"
+              "iso_3166_2": "PL-26",
+              "division_id": "79c2bb79-ff2d-431c-aaef-95a6df9b2146"
             }
           ],
           "description": "Regional"
@@ -8614,7 +8807,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-28"
+              "iso_3166_2": "PL-28",
+              "division_id": "23cc556d-1004-4064-8358-0571ac47ee9e"
             }
           ],
           "description": "Regional"
@@ -8659,7 +8853,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-30"
+              "iso_3166_2": "PL-30",
+              "division_id": "2857eaf3-134d-4a25-b838-4f7ee938a124"
             }
           ],
           "description": "Regional"
@@ -8704,7 +8899,8 @@
           "areas": [
             {
               "iso_3166_1": "PL",
-              "iso_3166_2": "PL-32"
+              "iso_3166_2": "PL-32",
+              "division_id": "fa606bc6-840b-456e-9e95-e227c6ccf533"
             }
           ],
           "description": "Regional"
@@ -8748,7 +8944,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "SK"
+              "iso_3166_1": "SK",
+              "division_id": "484850bb-5eaa-4b61-9e74-908f2a11628a"
             }
           ],
           "description": "National"
@@ -8797,7 +8994,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "PT"
+              "iso_3166_1": "PT",
+              "division_id": "ae51c810-75b9-4be9-87d2-65238a469505"
             }
           ],
           "description": "National"
@@ -8845,7 +9043,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-RP"
+              "iso_3166_2": "DE-RP",
+              "division_id": "fe87cffd-bfcd-47b2-b6cc-c4b483e1c287"
             }
           ],
           "description": "Regional"
@@ -8890,7 +9089,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-BW"
+              "iso_3166_2": "DE-BW",
+              "division_id": "1513c96f-ac49-48ff-8f8c-fb0a566c5fa5"
             }
           ],
           "description": "Regional"
@@ -8935,7 +9135,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-ST"
+              "iso_3166_2": "DE-ST",
+              "division_id": "a36e56da-bdb7-4a55-9234-aab6144a7ab4"
             }
           ],
           "description": "Regional"
@@ -8980,7 +9181,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-HB"
+              "iso_3166_2": "DE-HB",
+              "division_id": "19df434f-cb19-43d7-95e4-4af77f29f605"
             }
           ],
           "description": "Regional"
@@ -9024,7 +9226,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "ES"
+              "iso_3166_1": "ES",
+              "division_id": "a1848d2c-d37f-4009-9410-e13a97d9e6ae"
             }
           ],
           "description": "National"
@@ -9073,7 +9276,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "LV"
+              "iso_3166_1": "LV",
+              "division_id": "e737cba5-45cb-411d-bb26-390f949393f3"
             }
           ],
           "description": "National"
@@ -9118,7 +9322,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-TAO"
+              "iso_3166_2": "TW-TAO",
+              "division_id": "331ddd73-1805-4fff-bc4c-03a1e09db3c4"
             }
           ],
           "description": "Regional"
@@ -9166,7 +9371,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-YUN"
+              "iso_3166_2": "TW-YUN",
+              "division_id": "6ee1a330-2acb-4cd5-9aef-333223bc3f7e"
             }
           ],
           "description": "Regional"
@@ -9213,7 +9419,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-KHH"
+              "iso_3166_2": "TW-KHH",
+              "division_id": "266948b4-f117-456c-819d-1989e3f8a7ee"
             }
           ],
           "description": "Regional"
@@ -9261,7 +9468,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-TXG"
+              "iso_3166_2": "TW-TXG",
+              "division_id": "0c37967c-3aa1-452f-9f5b-debe4b567472"
             }
           ],
           "description": "Regional"
@@ -9309,7 +9517,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-KEE"
+              "iso_3166_2": "TW-KEE",
+              "division_id": "0fcdd8c7-198a-4209-bf16-620e250eae7e"
             }
           ],
           "description": "Regional"
@@ -9357,7 +9566,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-CHA"
+              "iso_3166_2": "TW-CHA",
+              "division_id": "4f32804d-c439-4668-a6e2-3053a924a8fb"
             }
           ],
           "description": "Regional"
@@ -9404,7 +9614,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-TPE"
+              "iso_3166_2": "TW-TPE",
+              "division_id": "09f24415-835c-41d7-be7e-1790ab0f24ff"
             }
           ],
           "description": "Regional"
@@ -9452,7 +9663,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-TNN"
+              "iso_3166_2": "TW-TNN",
+              "division_id": "084832ae-b8b3-4c78-8110-c6e75d10f90c"
             }
           ],
           "description": "Regional"
@@ -9499,7 +9711,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-NWT"
+              "iso_3166_2": "TW-NWT",
+              "division_id": "7b0cecbe-4955-4200-b28c-2cfdec227bfc"
             }
           ],
           "description": "Regional"
@@ -9547,7 +9760,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-MIA"
+              "iso_3166_2": "TW-MIA",
+              "division_id": "3dca32a2-a97f-4b24-b3b1-2fe76b66fb4d"
             }
           ],
           "description": "Regional"
@@ -9595,7 +9809,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-SL"
+              "iso_3166_2": "DE-SL",
+              "division_id": "67d6a83b-f76c-4a93-ad96-ab884ebc4cc8"
             }
           ],
           "description": "Regional"
@@ -9644,7 +9859,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "LI"
+              "iso_3166_1": "LI",
+              "division_id": "a0214888-0987-4cad-94a9-a4833b1529e0"
             }
           ],
           "description": "National"
@@ -9689,7 +9905,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-AR"
+              "iso_3166_2": "UY-AR",
+              "division_id": "fd2774b6-4c51-4c8e-8947-76a3efb0248c"
             }
           ],
           "description": "Regional"
@@ -9734,7 +9951,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-CA"
+              "iso_3166_2": "UY-CA",
+              "division_id": "c1c908b7-ef1d-42a7-9374-7b0854dddb14"
             }
           ],
           "description": "Regional"
@@ -9779,7 +9997,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-CL"
+              "iso_3166_2": "UY-CL",
+              "division_id": "22ee8209-6501-4eba-a3ba-43a69fdfb57e"
             }
           ],
           "description": "Regional"
@@ -9824,7 +10043,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-CO"
+              "iso_3166_2": "UY-CO",
+              "division_id": "d6a271ab-7696-4790-b2a5-99d908d83d8a"
             }
           ],
           "description": "Regional"
@@ -9869,7 +10089,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-DU"
+              "iso_3166_2": "UY-DU",
+              "division_id": "5a64308e-83ba-49e9-a5a0-dc3284eac7a2"
             }
           ],
           "description": "Regional"
@@ -9914,7 +10135,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-FS"
+              "iso_3166_2": "UY-FS",
+              "division_id": "57d766a0-941f-4b18-b035-1d25f3484922"
             }
           ],
           "description": "Regional"
@@ -9959,7 +10181,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-FD"
+              "iso_3166_2": "UY-FD",
+              "division_id": "e2c6813e-e67f-48e8-a3e4-d246a54b0921"
             }
           ],
           "description": "Regional"
@@ -10004,7 +10227,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-LA"
+              "iso_3166_2": "UY-LA",
+              "division_id": "e4a28dc5-e48e-4e09-8d0d-2904058c28e5"
             }
           ],
           "description": "Regional"
@@ -10049,7 +10273,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-MA"
+              "iso_3166_2": "UY-MA",
+              "division_id": "a8432bbc-b454-4cf6-99e3-110fea7ada5b"
             }
           ],
           "description": "Regional"
@@ -10094,7 +10319,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-MO"
+              "iso_3166_2": "UY-MO",
+              "division_id": "7cc28e73-71e4-4033-ab91-bffa666ba99e"
             }
           ],
           "description": "Regional"
@@ -10139,7 +10365,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-PA"
+              "iso_3166_2": "UY-PA",
+              "division_id": "90155185-c617-4428-99a5-6a4b82d1754c"
             }
           ],
           "description": "Regional"
@@ -10184,7 +10411,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-RN"
+              "iso_3166_2": "UY-RN",
+              "division_id": "c19b3ed5-6eb8-4a32-9cc4-d42bb324c18f"
             }
           ],
           "description": "Regional"
@@ -10229,7 +10457,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-RV"
+              "iso_3166_2": "UY-RV",
+              "division_id": "7a0bcf99-76ed-44b2-8956-46a20e4a50b7"
             }
           ],
           "description": "Regional"
@@ -10274,7 +10503,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-RO"
+              "iso_3166_2": "UY-RO",
+              "division_id": "c9e8265b-612a-47db-82f5-d3b2862e57fd"
             }
           ],
           "description": "Regional"
@@ -10319,7 +10549,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-SA"
+              "iso_3166_2": "UY-SA",
+              "division_id": "9355b676-4c46-47cd-b48a-525c14245252"
             }
           ],
           "description": "Regional"
@@ -10364,7 +10595,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-SJ"
+              "iso_3166_2": "UY-SJ",
+              "division_id": "47421b11-9569-4e57-80b4-18ac8fe210dd"
             }
           ],
           "description": "Regional"
@@ -10409,7 +10641,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-SO"
+              "iso_3166_2": "UY-SO",
+              "division_id": "b6b5a5d4-f9bc-4cc3-a1b5-b3e3353d340c"
             }
           ],
           "description": "Regional"
@@ -10454,7 +10687,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-TA"
+              "iso_3166_2": "UY-TA",
+              "division_id": "b9e9e298-f063-4afe-ba75-4327b6df3485"
             }
           ],
           "description": "Regional"
@@ -10499,7 +10733,8 @@
           "areas": [
             {
               "iso_3166_1": "UY",
-              "iso_3166_2": "UY-TT"
+              "iso_3166_2": "UY-TT",
+              "division_id": "db8b6ff5-206a-4df2-aea6-510efb83f3b0"
             }
           ],
           "description": "Regional"
@@ -10544,7 +10779,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-KIN"
+              "iso_3166_2": "TW-KIN",
+              "division_id": "4d315911-7bfe-41f1-9e15-1db154b0d40c"
             }
           ],
           "description": "Regional"
@@ -10591,7 +10827,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-PEN"
+              "iso_3166_2": "TW-PEN",
+              "division_id": "bb96fec5-c8d3-420f-8754-e3db70672434"
             }
           ],
           "description": "Regional"
@@ -10638,7 +10875,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-HSZ"
+              "iso_3166_2": "TW-HSZ",
+              "division_id": "36412119-6961-4dc8-b174-4cfa47f44015"
             }
           ],
           "description": "Regional"
@@ -10685,7 +10923,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-HSQ"
+              "iso_3166_2": "TW-HSQ",
+              "division_id": "60d652b7-b727-48f6-8261-0d5ddf2c2ffc"
             }
           ],
           "description": "Regional"
@@ -10732,7 +10971,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-PIF"
+              "iso_3166_2": "TW-PIF",
+              "division_id": "0be5719e-ed72-4c35-9dd0-0959ef0c391a"
             }
           ],
           "description": "Regional"
@@ -10779,7 +11019,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-HUA"
+              "iso_3166_2": "TW-HUA",
+              "division_id": "04fd9e54-a541-4bc2-8df4-61b1c4fca389"
             }
           ],
           "description": "Regional"
@@ -10826,7 +11067,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-CYQ"
+              "iso_3166_2": "TW-CYQ",
+              "division_id": "595df6e7-5b8c-48a0-b2bf-ff0269085dc3"
             }
           ],
           "description": "Regional"
@@ -10873,7 +11115,8 @@
           "areas": [
             {
               "iso_3166_1": "TW",
-              "iso_3166_2": "TW-TTT"
+              "iso_3166_2": "TW-TTT",
+              "division_id": "4d010e6e-0bfb-4466-9bde-d9fc05d1755b"
             }
           ],
           "description": "Regional"
@@ -10920,7 +11163,8 @@
           "areas": [
             {
               "iso_3166_1": "CA",
-              "iso_3166_2": "CA-YT"
+              "iso_3166_2": "CA-YT",
+              "division_id": "43109bf1-5780-4da9-a112-e6ab16d60d67"
             }
           ],
           "description": "Regional"
@@ -10964,7 +11208,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "HK"
+              "iso_3166_1": "HK",
+              "division_id": "b4f09a9f-4cba-4a7c-bf58-2e63bc2e913d"
             }
           ],
           "description": "National"
@@ -11011,7 +11256,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "IT"
+              "iso_3166_1": "IT",
+              "division_id": "ce63abf0-b955-4f29-b40a-20c569b53da4"
             }
           ],
           "description": "National"
@@ -11058,7 +11304,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "GL"
+              "iso_3166_1": "GL",
+              "division_id": "3299e155-a679-4baa-acbd-8e42624af862"
             }
           ],
           "description": "National"
@@ -11105,7 +11352,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "SG"
+              "iso_3166_1": "SG",
+              "division_id": "a07c1a9f-48a2-4331-a662-29074182da31"
             }
           ],
           "description": "National"
@@ -11152,7 +11400,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "FO"
+              "iso_3166_1": "FO",
+              "division_id": "d27543ff-a161-4fee-921e-466a6638a90b"
             }
           ],
           "description": "National"
@@ -11196,7 +11445,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "RS"
+              "iso_3166_1": "RS",
+              "division_id": "9e3b1d8c-933c-4a13-b99e-a1bc166f35c1"
             }
           ],
           "description": "National"
@@ -11244,7 +11494,8 @@
           "areas": [
             {
               "iso_3166_1": "CA",
-              "iso_3166_2": "CA-QC"
+              "iso_3166_2": "CA-QC",
+              "division_id": "a792deed-ea07-45bc-9950-f601840db392"
             }
           ],
           "description": "Regional"
@@ -11289,7 +11540,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-MV"
+              "iso_3166_2": "DE-MV",
+              "division_id": "c4669c5e-f44d-4805-ac78-bbc95a7f05f1"
             }
           ],
           "description": "Regional"
@@ -11339,7 +11591,8 @@
           "areas": [
             {
               "iso_3166_1": "DE",
-              "iso_3166_2": "DE-NI"
+              "iso_3166_2": "DE-NI",
+              "division_id": "968663d1-e16d-4444-aab8-f458482c5d2a"
             }
           ],
           "description": "Regional"
@@ -11388,7 +11641,8 @@
         "coverage": {
           "areas": [
             {
-              "iso_3166_1": "NO"
+              "iso_3166_1": "NO",
+              "division_id": "7dc338b3-52c8-4707-8e36-17ae035a64dd"
             }
           ],
           "description": "National"
@@ -11433,7 +11687,8 @@
           "areas": [
             {
               "iso_3166_1": "BE",
-              "iso_3166_2": "BE-BRU"
+              "iso_3166_2": "BE-BRU",
+              "division_id": "5cbce05b-ffe3-41cf-afdd-b41d3b9352c7"
             }
           ],
           "description": "Regional"
@@ -11478,7 +11733,8 @@
           "areas": [
             {
               "iso_3166_1": "BE",
-              "iso_3166_2": "BE-VLG"
+              "iso_3166_2": "BE-VLG",
+              "division_id": "5f5c9898-672a-4afc-aa46-a27d3ebce45c"
             }
           ],
           "description": "Regional"
@@ -11523,7 +11779,8 @@
           "areas": [
             {
               "iso_3166_1": "BE",
-              "iso_3166_2": "BE-WAL"
+              "iso_3166_2": "BE-WAL",
+              "division_id": "35a36044-ac48-4742-8ee0-e97e63af28eb"
             }
           ],
           "description": "Regional"
@@ -11568,7 +11825,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-NY"
+              "iso_3166_2": "US-NY",
+              "division_id": "a4c73b33-ce85-45ac-99e5-44abe35b6732"
             }
           ],
           "description": "Local"
@@ -11613,7 +11871,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "a4d09263-14ed-416f-90e5-fb1ac6e413eb"
             }
           ],
           "description": "Local"
@@ -11658,7 +11917,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "ac9cf168-10ef-4a32-9fab-62d2c149ebe2"
             }
           ],
           "description": "Local"
@@ -11703,7 +11963,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "713e9077-600c-4f06-84b9-6bae6e559c34"
             }
           ],
           "description": "Local"
@@ -11748,7 +12009,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "9b3d1c83-d266-4c67-b21f-6ff37f4d6ccb"
             }
           ],
           "description": "Local"
@@ -11793,7 +12055,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MA"
+              "iso_3166_2": "US-MA",
+              "division_id": "305f503f-b9db-400d-b588-6ed38b456ed5"
             }
           ],
           "description": "Regional"
@@ -11838,7 +12101,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "aca4ce00-effa-4c53-bc58-f1c131f33a90"
             }
           ],
           "description": "Local"
@@ -11883,7 +12147,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-GA"
+              "iso_3166_2": "US-GA",
+              "division_id": "1a168d20-0e22-4018-a88a-c90d806a5078"
             }
           ],
           "description": "Local"
@@ -11928,7 +12193,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MI"
+              "iso_3166_2": "US-MI",
+              "division_id": "0845a4a3-a5bd-4496-9f48-b702a14bf0ce"
             }
           ],
           "description": "Local"
@@ -11973,7 +12239,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "73b36d59-8d30-4c43-90da-8d362a1c2ecc"
             }
           ],
           "description": "Local"
@@ -12018,7 +12285,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "5b2a9f9f-6bad-45e5-85f9-d917fb554f8b"
             }
           ],
           "description": "Local"
@@ -12067,7 +12335,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "d7e89887-e33c-4365-bcf4-11129db6ee7d"
             }
           ],
           "description": "Local"
@@ -12116,7 +12385,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "fbfda217-a1a5-4f04-a11c-e6fa0c275020"
             }
           ],
           "description": "Local"
@@ -12165,7 +12435,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "2b17e0be-8cff-46d0-9ad5-d5856b02e5b4"
             }
           ],
           "description": "Local"
@@ -12214,7 +12485,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "c0e5f702-5f3b-43d1-8896-9c61d5580cb2"
             }
           ],
           "description": "Local"
@@ -12263,7 +12535,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "d073df8c-0c78-4484-9143-d24e5d6d7f0d"
             }
           ],
           "description": "Local"
@@ -12312,7 +12585,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "e95fd289-0e84-4166-89f7-116ced1d64dc"
             }
           ],
           "description": "Local"
@@ -12361,7 +12635,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "8fb39450-5958-4d42-aa91-12a94c0f5bac"
             }
           ],
           "description": "Local"
@@ -12410,7 +12685,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "df531bc1-be3f-43d3-a8f1-50b15f2c48d8"
             }
           ],
           "description": "Local"
@@ -12459,7 +12735,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "76319a95-b439-4286-9610-47a0b0b3b598"
             }
           ],
           "description": "Local"
@@ -12508,7 +12785,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "f62d6bc5-cd70-4d62-a086-e8476f3de2ad"
             }
           ],
           "description": "Local"
@@ -12557,7 +12835,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "f3d11e2d-9ab0-4cf8-aed6-35a93648310e"
             }
           ],
           "description": "Local"
@@ -12606,7 +12885,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "4f5feaa5-9ba9-4876-97ce-86e3fc8a7a56"
             }
           ],
           "description": "Local"
@@ -12655,7 +12935,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "d83f3362-2077-4d39-b458-24dfe725422c"
             }
           ],
           "description": "Local"
@@ -12704,7 +12985,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "d1d4e4a3-aac6-4ccc-9a8f-b12721161190"
             }
           ],
           "description": "Local"
@@ -12753,7 +13035,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "bf13f8d5-f38d-4754-ba70-a02440e23eea"
             }
           ],
           "description": "Local"
@@ -12802,7 +13085,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "72059240-7ec2-4300-bcb3-e6613b8ef516"
             }
           ],
           "description": "Local"
@@ -12851,7 +13135,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "adf780b6-4e0b-4b04-bf51-84744d5aef0e"
             }
           ],
           "description": "Local"
@@ -12900,7 +13185,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "b9a3c3e7-5f43-4b6c-84e2-d698371986af"
             }
           ],
           "description": "Local"
@@ -12949,7 +13235,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "c576010d-6f4e-4f8a-b4b6-c4dc27a49b7a"
             }
           ],
           "description": "Local"
@@ -12998,7 +13285,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "6a8c7e67-28c2-4201-948e-677489181fa1"
             }
           ],
           "description": "Local"
@@ -13047,7 +13335,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "e3d0fcae-8653-44d2-8291-5bcd740871ef"
             }
           ],
           "description": "Local"
@@ -13096,7 +13385,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "c23e2526-47d7-44a8-a9d0-6c2f9dd4b6ef"
             }
           ],
           "description": "Local"
@@ -13145,7 +13435,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "87883023-bd23-4bae-a3d7-6c5cb26b7d09"
             }
           ],
           "description": "Local"
@@ -13191,7 +13482,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "3393244c-9433-425a-a28e-dfc9c03efe0d"
             }
           ],
           "description": "Local"
@@ -13237,7 +13529,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "636ead02-2f6c-495c-a01e-e5740ee452fa"
             }
           ],
           "description": "Local"
@@ -13283,7 +13576,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "c0f1b9b1-bf7c-4c48-a8da-39f3908642f6"
             }
           ],
           "description": "Local"
@@ -13329,7 +13623,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "1e4e44a7-5234-4814-bdd9-e8d6f02277da"
             }
           ],
           "description": "Local"
@@ -13375,7 +13670,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "0d7d46be-0241-434b-b43a-c8c3d0127a28"
             }
           ],
           "description": "Local"
@@ -13421,7 +13717,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "5dcb3431-3e98-4c8a-a6bd-d83ae8337c8e"
             }
           ],
           "description": "Local"
@@ -13467,7 +13764,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "c0ec71e4-1e21-43b3-8526-3a95945dff96"
             }
           ],
           "description": "Local"
@@ -13513,7 +13811,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "acc8bfc5-7961-47fa-829e-bd48ab3bd8cb"
             }
           ],
           "description": "Local"
@@ -13559,7 +13858,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "e4ad392f-0344-47bb-90b4-2f433f25ca58"
             }
           ],
           "description": "Local"
@@ -13605,7 +13905,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "faf88fa9-564d-49ee-ace2-a72f6122cae9"
             }
           ],
           "description": "Local"
@@ -13651,7 +13952,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "a0d12e74-b9cf-48b8-bc0a-5c7746dedf93"
             }
           ],
           "description": "Local"
@@ -13697,7 +13999,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "65ff2603-80f0-425f-8882-82e54335f76c"
             }
           ],
           "description": "Local"
@@ -13743,7 +14046,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "634ee2aa-ac16-43ae-b952-c15b591d6873"
             }
           ],
           "description": "Local"
@@ -13789,7 +14093,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "d543de5a-1ef5-4219-a768-e6a1671e9b86"
             }
           ],
           "description": "Local"
@@ -13835,7 +14140,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "85bf84d6-0a87-4856-8dc9-f1bfb45f100b"
             }
           ],
           "description": "Local"
@@ -13881,7 +14187,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "8b6107ce-1691-4290-9112-cecc89eb721e"
             }
           ],
           "description": "Local"
@@ -13927,7 +14234,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "2174961a-89db-4d4c-91cb-27fccb8804f3"
             }
           ],
           "description": "Local"
@@ -13973,7 +14281,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "6f340926-5d88-474a-9e72-5fe0a94604ef"
             }
           ],
           "description": "Local"
@@ -14019,7 +14328,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "d2bae0da-837a-45bb-afa7-d1b9cfbda134"
             }
           ],
           "description": "Local"
@@ -14065,7 +14375,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "a93a9c69-81a9-4088-a93b-d16fe600081d"
             }
           ],
           "description": "Local"
@@ -14111,7 +14422,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "aeb90a1f-24ae-41cd-93df-30987dd53452"
             }
           ],
           "description": "Local"
@@ -14157,7 +14469,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "18fdbc37-1fff-49b8-85e5-4dbbd1d2b617"
             }
           ],
           "description": "Local"
@@ -14203,7 +14516,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "537e0481-f69a-4acd-97e3-055fdc716b89"
             }
           ],
           "description": "Local"
@@ -14249,7 +14563,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "eb651aa2-7d9b-40fc-9423-ecfd46ff25ea"
             }
           ],
           "description": "Local"
@@ -14295,7 +14610,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "fab12798-5ce4-4b6e-a3a2-bbb0802c156b"
             }
           ],
           "description": "Local"
@@ -14341,7 +14657,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "ae229b5e-3ffb-45a2-adc9-270f95bc71b7"
             }
           ],
           "description": "Local"
@@ -14387,7 +14704,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "14848f01-0c19-4602-b38f-d4b135a77305"
             }
           ],
           "description": "Local"
@@ -14433,7 +14751,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "ceb71391-e611-4c19-9c3c-6ead30351b5d"
             }
           ],
           "description": "Local"
@@ -14479,7 +14798,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "3f7d19da-8dbb-477e-99b9-77eb7488082e"
             }
           ],
           "description": "Local"
@@ -14525,7 +14845,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "ec7fa0ab-b2ee-413d-97d8-34640e15e718"
             }
           ],
           "description": "Local"
@@ -14571,7 +14892,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "aad44120-d5c4-4139-afbc-b55b10d6dbdf"
             }
           ],
           "description": "Local"
@@ -14617,7 +14939,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "1e6cb01f-ef61-439a-9b86-c0be8abfc2f2"
             }
           ],
           "description": "Local"
@@ -14663,7 +14986,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "747fcaa6-a92f-417c-8bf8-39c9958ffd38"
             }
           ],
           "description": "Local"
@@ -14709,7 +15033,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "b699ac6f-2a9a-4dc5-bec8-fa7cf25b970e"
             }
           ],
           "description": "Local"
@@ -14755,7 +15080,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "986a9c32-d50e-4736-9243-3db6b80b38b0"
             }
           ],
           "description": "Local"
@@ -14801,7 +15127,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "11fda044-e21a-435e-9830-3f56ae7a3354"
             }
           ],
           "description": "Local"
@@ -14847,7 +15174,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-OR"
+              "iso_3166_2": "US-OR",
+              "division_id": "519e642b-8ef6-4705-8b20-8bd1ed156c93"
             }
           ],
           "description": "Regional"
@@ -14892,7 +15220,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "9695a507-d4d5-4230-91e3-604f70c9315f"
             }
           ],
           "description": "Local"
@@ -14937,7 +15266,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "a22e7eab-5f6c-46c4-8a06-d7d1463827ac"
             }
           ],
           "description": "Local"
@@ -14982,7 +15312,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "01e2018f-53d6-43f9-9c6a-24b10839b952"
             }
           ],
           "description": "Local"
@@ -15027,7 +15358,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "c7755e3f-abb5-4da9-9bb2-9447894e8deb"
             }
           ],
           "description": "Local"
@@ -15072,7 +15404,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "9bae4e09-7060-48c1-827a-e309a283d686"
             }
           ],
           "description": "Local"
@@ -15117,7 +15450,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "5beeecde-3c48-44a1-bf4e-cda22058e61d"
             }
           ],
           "description": "Local"
@@ -15162,7 +15496,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "57bfc150-9657-4ffa-85a7-5801658d1489"
             }
           ],
           "description": "Local"
@@ -15207,7 +15542,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "a780c7ba-3f1a-4d79-a6d2-70bcfaa6e72c"
             }
           ],
           "description": "Local"
@@ -15252,7 +15588,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "84111c39-17f8-4a24-adb8-1e66dd57b22b"
             }
           ],
           "description": "Local"
@@ -15297,7 +15634,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "9abe9054-4865-4d15-a2e5-cc848e8a6724"
             }
           ],
           "description": "Local"
@@ -15342,7 +15680,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "42db91f1-5a3b-4b67-b25b-8b69f0fa81ff"
             }
           ],
           "description": "Local"
@@ -15387,7 +15726,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "0759b3aa-43b3-4fb6-bb55-a8a4f3b1ca2f"
             }
           ],
           "description": "Local"
@@ -15432,7 +15772,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "ed06eae7-7602-43d2-9b67-f083dee251c7"
             }
           ],
           "description": "Local"
@@ -15477,7 +15818,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "f04642a4-b145-4543-936e-076c0739d650"
             }
           ],
           "description": "Local"
@@ -15522,7 +15864,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "7103e4ae-3a66-4004-a9c9-934787853392"
             }
           ],
           "description": "Local"
@@ -15567,7 +15910,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "ec9d7b6a-1eee-4bf4-b1da-1eb779d79df8"
             }
           ],
           "description": "Local"
@@ -15612,7 +15956,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "2ba5b612-0b38-4c3c-b9f4-fc76f75a7c87"
             }
           ],
           "description": "Local"
@@ -15657,7 +16002,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "e17c9786-ae1f-4e53-9cc2-989d486fb248"
             }
           ],
           "description": "Local"
@@ -15702,7 +16048,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "163a0f16-9871-4852-b88d-47e5d9bf8e45"
             }
           ],
           "description": "Local"
@@ -15747,7 +16094,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "938efd70-b09b-4f88-9a1e-5b2ca737fe7c"
             }
           ],
           "description": "Local"
@@ -15792,7 +16140,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "8942aeb6-78e9-4ea1-9139-ccf046913ffb"
             }
           ],
           "description": "Local"
@@ -15837,7 +16186,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "96b4da25-3796-4773-9a5a-a91cc2dbe886"
             }
           ],
           "description": "Local"
@@ -15882,7 +16232,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "80420a3b-1002-4e67-b14d-258fb0187c43"
             }
           ],
           "description": "Local"
@@ -15927,7 +16278,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "0c2265c1-212e-4f3b-bd7e-91d5f19ded80"
             }
           ],
           "description": "Local"
@@ -15972,7 +16324,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "eb837a81-82e1-46a8-b7ad-967ded53be06"
             }
           ],
           "description": "Local"
@@ -16017,7 +16370,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "fdd1d9de-241e-4ab4-95ab-fb9597d18068"
             }
           ],
           "description": "Local"
@@ -16062,7 +16416,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "dd37a3be-6622-44fb-9ca6-fd15caea8d1c"
             }
           ],
           "description": "Local"
@@ -16107,7 +16462,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "603bd196-dd4e-49e2-baaa-7b050c366032"
             }
           ],
           "description": "Local"
@@ -16152,7 +16508,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "d0060b67-6176-4ea7-997b-86d7782a1a48"
             }
           ],
           "description": "Local"
@@ -16197,7 +16554,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "38235605-64d8-480b-9133-946a783f65a9"
             }
           ],
           "description": "Local"
@@ -16245,7 +16603,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "9e0860dd-36fd-4e10-8610-40b944baac52"
             }
           ],
           "description": "Local"
@@ -16290,7 +16649,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "7bbe7c08-cd0c-478c-9682-42cf8c3cdefa"
             }
           ],
           "description": "Local"
@@ -16335,7 +16695,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "3d94c089-2bed-49f7-acc9-ecba66f0908d"
             }
           ],
           "description": "Local"
@@ -16380,7 +16741,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "ae9c832a-d4b4-42a5-b601-fef7dc4787f1"
             }
           ],
           "description": "Local"
@@ -16425,7 +16787,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "64f3a908-7db6-42fb-9e77-c49de3f0bd2d"
             }
           ],
           "description": "Local"
@@ -16470,7 +16833,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "cb2373f5-aa04-470e-9a52-3534a0fdd25c"
             }
           ],
           "description": "Local"
@@ -16515,7 +16879,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "994e4c0f-9d80-47bd-92bf-07b9cafc8036"
             }
           ],
           "description": "Local"
@@ -16560,7 +16925,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "eb4d28b0-c623-45eb-bf25-6568d5fe05fa"
             }
           ],
           "description": "Local"
@@ -16605,7 +16971,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "0a9f5dcf-b73f-4eb9-826c-adab0a8e4b26"
             }
           ],
           "description": "Local"
@@ -16650,7 +17017,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "144eb217-2dd9-4e8d-a6ad-9d2874b5e5e4"
             }
           ],
           "description": "Local"
@@ -16695,7 +17063,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "3f84199d-886d-4e0c-8602-7cbdbb234d82"
             }
           ],
           "description": "Local"
@@ -16740,7 +17109,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "adb78a66-830f-4216-876d-1625b1375f91"
             }
           ],
           "description": "Local"
@@ -16785,7 +17155,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "2ec93988-ecc3-46b2-9230-911e56a73e30"
             }
           ],
           "description": "Local"
@@ -16830,7 +17201,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "e270e16c-de86-4fc4-a119-75f044e3e8dd"
             }
           ],
           "description": "Local"
@@ -16875,7 +17247,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "f0ebd065-3c00-4a31-b269-2e61d50cbb07"
             }
           ],
           "description": "Local"
@@ -16920,7 +17293,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "d2d5dee5-cf4c-4d89-8bfa-f4930a6224c9"
             }
           ],
           "description": "Local"
@@ -16965,7 +17339,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "c8fd5fca-293d-4bee-9065-3d5bb070873c"
             }
           ],
           "description": "Local"
@@ -17010,7 +17385,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "6e1fb49f-f43a-413c-93bb-d7780dc33930"
             }
           ],
           "description": "Local"
@@ -17055,7 +17431,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "b7dc6801-d67e-4b14-8f99-a3f90ad5e9b9"
             }
           ],
           "description": "Local"
@@ -17100,7 +17477,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "1f9250cd-ddc9-4275-95f6-fe4e3f478980"
             }
           ],
           "description": "Local"
@@ -17145,7 +17523,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "9526ff54-e0e7-4548-92d9-f1da5e0304ae"
             }
           ],
           "description": "Local"
@@ -17190,7 +17569,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "dd6b2eb1-7ec3-4f9a-bbd3-93ba1c503c9f"
             }
           ],
           "description": "Local"
@@ -17235,7 +17615,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "86bcc0cb-fa2c-4067-a61a-bad8923ad527"
             }
           ],
           "description": "Local"
@@ -17280,7 +17661,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-WI"
+              "iso_3166_2": "US-WI",
+              "division_id": "758428a1-d714-4646-9b9e-04770ca4bcf7"
             }
           ],
           "description": "Local"
@@ -17325,7 +17707,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CA"
+              "iso_3166_2": "US-CA",
+              "division_id": "7a3be0ac-7ac7-4645-96fc-21de91e49f5c"
             }
           ],
           "description": "Local"
@@ -17372,7 +17755,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-CO"
+              "iso_3166_2": "US-CO",
+              "division_id": "7098e004-89dd-4238-99e8-7a268be80ff1"
             }
           ],
           "description": "Regional"
@@ -17417,7 +17801,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MN"
+              "iso_3166_2": "US-MN",
+              "division_id": "930353c0-b77c-4e99-9954-ef6de1bbd6dd"
             }
           ],
           "description": "Regional"
@@ -17462,7 +17847,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-PA"
+              "iso_3166_2": "US-PA",
+              "division_id": "e78642c2-9cb5-4d14-aa11-6e29c221023e"
             }
           ],
           "description": "Local"
@@ -17507,7 +17893,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-GA"
+              "iso_3166_2": "US-GA",
+              "division_id": "302afaed-bcb0-4a0e-98d9-746d35fc8f80"
             }
           ],
           "description": "Local"
@@ -17552,7 +17939,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "427bbfe7-c50a-4982-b2ee-556f0de651f0"
             }
           ],
           "description": "Local"
@@ -17597,7 +17985,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-FL"
+              "iso_3166_2": "US-FL",
+              "division_id": "618b0717-b443-4090-8890-03281753e76c"
             }
           ],
           "description": "Local"
@@ -17642,7 +18031,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-NV"
+              "iso_3166_2": "US-NV",
+              "division_id": "0d2a9d9d-bbe0-4bec-af94-235d3c7141e6"
             }
           ],
           "description": "Local"
@@ -17687,7 +18077,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MI"
+              "iso_3166_2": "US-MI",
+              "division_id": "e7e9241b-1d0a-4af3-a254-0ed220b396e2"
             }
           ],
           "description": "Local"
@@ -17732,7 +18123,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MI"
+              "iso_3166_2": "US-MI",
+              "division_id": "0b33bee2-a253-4393-85b7-18783d174cdc"
             }
           ],
           "description": "Local"
@@ -17777,7 +18169,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MI"
+              "iso_3166_2": "US-MI",
+              "division_id": "2b6fdf33-0148-44c8-850b-fcbadebd4b4c"
             }
           ],
           "description": "Local"
@@ -17822,7 +18215,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-ID"
+              "iso_3166_2": "US-ID",
+              "division_id": "b7c9abc8-c3ab-487f-92b5-8734c38f1fe8"
             }
           ],
           "description": "Local"
@@ -17867,7 +18261,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "e488b04c-67e9-46e7-8cb0-93f99214583d"
             }
           ],
           "description": "Local"
@@ -17912,7 +18307,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "830c8340-feb1-4dd0-928c-a60ea86f6f98"
             }
           ],
           "description": "Local"
@@ -17957,7 +18353,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "fe578948-95a2-4c63-8607-33fbd39eefb1"
             }
           ],
           "description": "Local"
@@ -18002,7 +18399,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "29019446-a3d7-42fb-87b5-0fc858da1f0f"
             }
           ],
           "description": "Local"
@@ -18047,7 +18445,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "7c27a1ca-d024-429b-9b16-8fa66555232d"
             }
           ],
           "description": "Local"
@@ -18092,7 +18491,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "4d47de00-182e-4edb-8843-d8cbca796bbb"
             }
           ],
           "description": "Local"
@@ -18137,7 +18537,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "c1371d04-15b5-4711-81e1-3c3ff5a4112c"
             }
           ],
           "description": "Local"
@@ -18182,7 +18583,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "2a802707-3a7c-43f5-b21b-beff105be9cf"
             }
           ],
           "description": "Local"
@@ -18227,7 +18629,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "1bd20728-3c14-4e85-99c7-a36c5b730c78"
             }
           ],
           "description": "Local"
@@ -18272,7 +18675,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "4afa679b-c8e6-4885-a370-569752988cf9"
             }
           ],
           "description": "Local"
@@ -18317,7 +18721,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "ff5ce7bd-4cb2-42a7-8f80-6fe8f96e8800"
             }
           ],
           "description": "Local"
@@ -18362,7 +18767,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "c514a0af-773f-49f8-800c-608f4d4c6cea"
             }
           ],
           "description": "Local"
@@ -18407,7 +18813,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "c8273d97-d029-4c05-90a3-9d2a71dc15e3"
             }
           ],
           "description": "Local"
@@ -18452,7 +18859,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "55874d81-65b0-4e34-85a7-c8be310e987c"
             }
           ],
           "description": "Local"
@@ -18497,7 +18905,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "e9288d02-f35e-44f2-af63-2db14a7dd8ef"
             }
           ],
           "description": "Local"
@@ -18542,7 +18951,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "454a5772-9937-416d-ac36-51649ddd004d"
             }
           ],
           "description": "Local"
@@ -18587,7 +18997,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "d865ac81-840c-49c6-8165-4475bc2bbc04"
             }
           ],
           "description": "Local"
@@ -18632,7 +19043,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "f88a631e-924b-485e-a0a4-36425ed00115"
             }
           ],
           "description": "Local"
@@ -18677,7 +19089,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "3a45cfe7-f4c2-4d14-a159-f21e88467525"
             }
           ],
           "description": "Local"
@@ -18722,7 +19135,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "57996547-c98b-403e-bc6a-9be20bdcfae3"
             }
           ],
           "description": "Local"
@@ -18767,7 +19181,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "a6be6bd2-155d-49b3-9f1c-8b669134e785"
             }
           ],
           "description": "Local"
@@ -18812,7 +19227,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "2462eb22-d8b1-4302-b031-b42b9af57a1a"
             }
           ],
           "description": "Regional"
@@ -18857,7 +19273,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "2462eb22-d8b1-4302-b031-b42b9af57a1a"
             }
           ],
           "description": "Regional"
@@ -18902,7 +19319,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "b50d493a-acac-4c88-9c80-977ebb63a067"
             }
           ],
           "description": "Local"
@@ -18947,7 +19365,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "7d2db8a9-f1d1-40ec-b57f-ce424ac232c7"
             }
           ],
           "description": "Local"
@@ -18992,7 +19411,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "5cffee5e-a127-4166-bf94-db983e484aa8"
             }
           ],
           "description": "Local"
@@ -19037,7 +19457,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-MS"
+              "iso_3166_2": "US-MS",
+              "division_id": "6b73d4d1-63ad-4a53-843f-9a5defc00a2f"
             }
           ],
           "description": "Local"
@@ -19082,7 +19503,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-AC"
+              "iso_3166_2": "BR-AC",
+              "division_id": "4060591f-23f8-42b3-9817-eaf64324433e"
             }
           ],
           "description": "Regional"
@@ -19127,7 +19549,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-AL"
+              "iso_3166_2": "BR-AL",
+              "division_id": "5a8d5d0c-c3d3-45c4-958c-34f3402b0411"
             }
           ],
           "description": "Regional"
@@ -19172,7 +19595,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-AM"
+              "iso_3166_2": "BR-AM",
+              "division_id": "f2776e38-1162-46c8-9c99-78e1220a897e"
             }
           ],
           "description": "Regional"
@@ -19217,7 +19641,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-AP"
+              "iso_3166_2": "BR-AP",
+              "division_id": "18338643-b605-4848-9c5b-01272e0504ad"
             }
           ],
           "description": "Regional"
@@ -19262,7 +19687,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-BA"
+              "iso_3166_2": "BR-BA",
+              "division_id": "d0ea97f3-dfb4-499e-9af8-5335ab178001"
             }
           ],
           "description": "Regional"
@@ -19307,7 +19733,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-CE"
+              "iso_3166_2": "BR-CE",
+              "division_id": "c4348202-855e-4ca1-964d-524d7cd7c63a"
             }
           ],
           "description": "Regional"
@@ -19352,7 +19779,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-DF"
+              "iso_3166_2": "BR-DF",
+              "division_id": "54a884bd-802f-4c89-acf0-bfbda407ecf9"
             }
           ],
           "description": "Regional"
@@ -19397,7 +19825,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-ES"
+              "iso_3166_2": "BR-ES",
+              "division_id": "00cf6db1-7646-49e3-bc67-527a89219121"
             }
           ],
           "description": "Regional"
@@ -19442,7 +19871,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-GO"
+              "iso_3166_2": "BR-GO",
+              "division_id": "d767eb0e-3c98-468f-8b49-9204bf1153d4"
             }
           ],
           "description": "Regional"
@@ -19487,7 +19917,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-MA"
+              "iso_3166_2": "BR-MA",
+              "division_id": "98ce5d27-fa74-45df-909e-a3e68a0a8efb"
             }
           ],
           "description": "Regional"
@@ -19532,7 +19963,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-MG"
+              "iso_3166_2": "BR-MG",
+              "division_id": "aeea6398-8813-41e8-9497-0b9802588640"
             }
           ],
           "description": "Regional"
@@ -19577,7 +20009,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-MS"
+              "iso_3166_2": "BR-MS",
+              "division_id": "7dc9fab4-44b0-4492-b01b-70cb422d997b"
             }
           ],
           "description": "Regional"
@@ -19622,7 +20055,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-MT"
+              "iso_3166_2": "BR-MT",
+              "division_id": "25180bf2-3bf5-4cba-a85b-caefb12388b9"
             }
           ],
           "description": "Regional"
@@ -19667,7 +20101,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-PA"
+              "iso_3166_2": "BR-PA",
+              "division_id": "22ee4902-4d7d-4a17-8996-52418230ff08"
             }
           ],
           "description": "Regional"
@@ -19712,7 +20147,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-PB"
+              "iso_3166_2": "BR-PB",
+              "division_id": "053ed27b-d193-4375-afa3-f33d43209c26"
             }
           ],
           "description": "Regional"
@@ -19757,7 +20193,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-PE"
+              "iso_3166_2": "BR-PE",
+              "division_id": "06a32ed0-a4b1-430a-9dfc-f33b809563fa"
             }
           ],
           "description": "Regional"
@@ -19802,7 +20239,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-PI"
+              "iso_3166_2": "BR-PI",
+              "division_id": "39ce7112-4faa-4537-b691-bd1a027b3d54"
             }
           ],
           "description": "Regional"
@@ -19847,7 +20285,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-PR"
+              "iso_3166_2": "BR-PR",
+              "division_id": "f0dcdb7b-fe72-4a52-888e-d90986038c1f"
             }
           ],
           "description": "Regional"
@@ -19892,7 +20331,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-RJ"
+              "iso_3166_2": "BR-RJ",
+              "division_id": "95795b86-5187-4119-bfea-7ca5e0a695b0"
             }
           ],
           "description": "Regional"
@@ -19937,7 +20377,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-RN"
+              "iso_3166_2": "BR-RN",
+              "division_id": "2cf9e697-0cde-476a-91fe-e78d1b776d13"
             }
           ],
           "description": "Regional"
@@ -19982,7 +20423,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-RO"
+              "iso_3166_2": "BR-RO",
+              "division_id": "888e93a2-4581-4fd0-af9e-93fd1a1c2ce3"
             }
           ],
           "description": "Regional"
@@ -20027,7 +20469,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-RR"
+              "iso_3166_2": "BR-RR",
+              "division_id": "e6ff01f7-aab5-4007-b53b-3bbad09c2f27"
             }
           ],
           "description": "Regional"
@@ -20072,7 +20515,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-RS"
+              "iso_3166_2": "BR-RS",
+              "division_id": "688db921-e3ff-4e87-a8d2-5d0fd73a4b3c"
             }
           ],
           "description": "Regional"
@@ -20117,7 +20561,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-SC"
+              "iso_3166_2": "BR-SC",
+              "division_id": "09ac9f76-be0f-493c-a9e0-e2ec08e23246"
             }
           ],
           "description": "Regional"
@@ -20162,7 +20607,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-SE"
+              "iso_3166_2": "BR-SE",
+              "division_id": "4f28121d-c456-4f8d-b0a5-f0671c3b4f9a"
             }
           ],
           "description": "Regional"
@@ -20207,7 +20653,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-SP"
+              "iso_3166_2": "BR-SP",
+              "division_id": "ac9a5317-9295-4352-a5c1-4e56f6b4f547"
             }
           ],
           "description": "Regional"
@@ -20252,7 +20699,8 @@
           "areas": [
             {
               "iso_3166_1": "BR",
-              "iso_3166_2": "BR-TO"
+              "iso_3166_2": "BR-TO",
+              "division_id": "72942f66-072b-452d-8116-31a1f1174e94"
             }
           ],
           "description": "Regional"
@@ -20297,7 +20745,8 @@
           "areas": [
             {
               "iso_3166_1": "US",
-              "iso_3166_2": "US-LA"
+              "iso_3166_2": "US-LA",
+              "division_id": "e82cd430-72c4-4ba1-84cf-3518eda19078"
             }
           ],
           "description": "Local"
