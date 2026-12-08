@@ -9,6 +9,7 @@ Markdown.
 from __future__ import annotations
 
 import re
+from collections.abc import Mapping
 from typing import Any
 
 from overture_dataset_configs.schema import DatasetFile
@@ -71,9 +72,15 @@ def entries_from_file(
 
 
 def _display_name(entry: dict[str, Any]) -> str:
-    if entry.get("requires_attribution") and entry.get("attribution"):
-        return entry["attribution"]
-    return entry.get("resource_name", "")
+    attribution = entry.get("attribution")
+    if (
+        entry.get("requires_attribution")
+        and isinstance(attribution, str)
+        and attribution
+    ):
+        return attribution
+    name = entry.get("resource_name")
+    return name if isinstance(name, str) else ""
 
 
 def render_attribution_bullet(entry: dict[str, Any]) -> str:
@@ -129,7 +136,7 @@ def render_markdown(
     *,
     attribution: bool = True,
     notices: bool = False,
-    license_texts: dict[str, str] | None = None,
+    license_texts: Mapping[str, str] | None = None,
 ) -> str:
     """Render entries as a Markdown document grouped by provider.
 
@@ -161,7 +168,7 @@ def render_markdown(
         for heading, text in notice_items:
             lines += [f"### {heading}", "", text, ""]
         lines.pop()
-    if license_texts:
+    if license_texts is not None and len(license_texts) > 0:
         if len(lines) > 2:
             lines.append("")
         lines += ["## License Texts", ""]
@@ -177,7 +184,7 @@ def render_text(
     *,
     attribution: bool = True,
     notices: bool = False,
-    license_texts: dict[str, str] | None = None,
+    license_texts: Mapping[str, str] | None = None,
 ) -> str:
     """Render entries as plain text, one block per resource.
 
@@ -207,7 +214,7 @@ def render_text(
         blocks += ["", "Notices", "-------"]
         for heading, text in notice_items:
             blocks += ["", heading, "", _plain_links(text)]
-    if license_texts:
+    if license_texts is not None and len(license_texts) > 0:
         blocks += ["", "License Texts", "-------------"]
         for spdx_id, text in license_texts.items():
             blocks += ["", spdx_id, "", text]

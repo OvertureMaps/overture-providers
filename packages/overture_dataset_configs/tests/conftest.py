@@ -128,7 +128,7 @@ def write_json(directory: Path, name: str, doc) -> Path:
 
 
 @pytest.fixture()
-def datasets_dir(tmp_path) -> Path:
+def datasets_dir(tmp_path: Path) -> Path:
     d = tmp_path / "datasets"
     d.mkdir()
     write_json(d, "acme.json", ACME)

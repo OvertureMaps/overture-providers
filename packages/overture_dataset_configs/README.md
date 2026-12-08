@@ -18,15 +18,17 @@ load_config("linz")  # raw dict from overture_dataset_configs/datasets/linz.json
 ds = Dataset.from_name("osm", "planet")  # packaged configs by default
 ds.dataset_id, ds.license_type, ds.download_url
 ds.themes  # ["base", "buildings", "divisions", "transportation"]
-ds.delivery  # {"method": "bucket", "direction": "pull", "auth": "none", ...}
+ds.delivery  # Delivery(method="bucket", direction="pull", auth="none", ...) or None
 Dataset.for_theme("places")  # every packaged resource that feeds places
 
 load_policy().allowed("places")  # {"CDLA-Permissive-2.0", ...}
 ```
 
+`Dataset` validates a config file against the `schema` models when it loads, so an invalid or partial file raises `pydantic.ValidationError`. Its sections are the typed models: `ds.collection` is a `schema.Collection`, `ds.license` a `schema.License | None`, `ds.coverage` a `schema.Coverage`, and `ds.delivery` the resolved `schema.Delivery | None`. `ds.provider_data` and `ds.resource_data` return new dicts holding only the keys the file sets, for bundle metadata.
+
 | Module | Scope |
 | --- | --- |
-| `dataset` | `Dataset`: one provider/resource config, with its collection, ingestion and matching sections. |
+| `dataset` | `Dataset`: one provider/resource config, validated against the `schema` models on load. |
 | `schema` | Strict pydantic models for the config files; `python -m overture_dataset_configs.schema <files>` validates from the shell. |
 | `license_policy` | `LicensePolicy`: validating and querying the per-theme license allowlist. |
 | `attribution` | Flattening configs into license entries and rendering them as Markdown or plain text. |
@@ -145,7 +147,7 @@ Here `footprints` feeds `buildings` and `roads` feeds only `transportation`. `Da
 }
 ```
 
-Like `themes`, `delivery` can also be set at the top of a file as the default for every resource whose `collection` sets none. A resource's value replaces the file-level one whole; fields aren't merged. `Dataset.delivery` returns the resolved object, or `{}` if neither level sets it.
+Like `themes`, `delivery` can also be set at the top of a file as the default for every resource whose `collection` sets none. A resource's value replaces the file-level one whole; fields aren't merged. `Dataset.delivery` returns the resolved `Delivery`, or `None` if neither level sets it.
 
 These fields, with the endpoint in `data_download` (`url` and `endpoint`) or `api.url` and the provider's update cadence in `refresh_schedule.frequency`, cover the ingest catalog fields in [omf_staff#52](https://github.com/OvertureMaps/omf_staff/issues/52). The allowed cadences are listed in `FREQUENCIES` in `schema.py`; `Biweekly` means every two weeks. Regular cadences have nominal intervals in `FREQUENCY_INTERVAL_DAYS` and staleness limits via `RefreshSchedule.max_age_days` and `max_age_days_for()`.
 

@@ -1,0 +1,19 @@
+# Shared ty config; pass with `--config-file ty.toml --project packages/<pkg>`
+# and `--python packages/<pkg>/.venv` so third-party imports resolve.
+# `--config-file` replaces any [tool.ty] table in a package's pyproject.toml,
+# so every rule lives here.
+# Default rule set plus the stricter rules below: all must stay at zero.
+
+[rules]
+all = "error"
+blanket-ignore-comment = "error"
+disjoint-cast = "error"
+missing-direct-dependency = "error"
+missing-type-argument = "error"
+possibly-missing-attribute = "error"
+possibly-missing-import = "error"
+possibly-unresolved-reference = "error"
+redundant-condition-strict = "error"
+unsound-assignment = "error"
+unsound-return = "error"
+unsound-yield = "error"

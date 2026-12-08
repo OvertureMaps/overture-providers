@@ -15,6 +15,8 @@ import logging
 import re
 from typing import Any
 
+from typing_extensions import override
+
 from overture_core.artifacts import (
     MetadataArtifact,
     find_nodes_with_context,
@@ -35,7 +37,7 @@ def _accumulate_themes(node: dict[str, Any], themes: frozenset[str]) -> frozense
     """Augment *themes* with any ``theme=X`` segments in node's ``path``."""
     path = node.get("path")
     if isinstance(path, str):
-        return themes | frozenset(_THEME_IN_PATH.findall(path))
+        return themes | frozenset[str](_THEME_IN_PATH.findall(path))
     return themes
 
 
@@ -53,6 +55,7 @@ class LicenseArtifact(MetadataArtifact):
         "resource": has_keys("label", "name"),
     }
 
+    @override
     def generate(self, metadata: dict[str, Any], bundle_uri: str) -> None:
         entries = self.entries(metadata)
         if not entries:
@@ -130,6 +133,7 @@ class AttributionArtifact(MetadataArtifact):
 
     name = "attribution"
 
+    @override
     def generate(self, metadata: dict[str, Any], bundle_uri: str) -> None:
         try:
             entries = self._read_json(bundle_uri, "license.json")

@@ -19,9 +19,9 @@ Every resource entry carries its own ``collection``, ``ingestion``, and
 ``matching`` sections, and may set ``themes`` (or ``collection.delivery``) to
 replace the file-level value.
 
-``Dataset`` loads a file permissively for runtime use: missing sections
-default to ``{}``. See ``overture_dataset_configs.schema`` for a strict
-pydantic validator over that same JSON shape.
+``Dataset`` validates a file against the strict models in
+``overture_dataset_configs.schema`` on load and exposes their sections as typed
+pydantic models.
 
 Usage
 -----
@@ -31,31 +31,50 @@ Usage
 
     ds = Dataset.from_name("osm", "planet")
 
-    collection_cfg = ds.collection
-    ingestion_cfg  = ds.ingestion
-    matching_cfg   = ds.matching
+    collection = ds.collection  # schema.Collection
+    ingestion_cfg = ds.ingestion
+    matching_cfg = ds.matching
 
     print(ds.dataset_id)       # "osm_planet"
     print(ds.provider_name)    # "OpenStreetMap"
     print(ds.themes)           # ["base", "buildings", "divisions", "transportation"]
-    print(ds.delivery)         # {"method": "bucket", "direction": "pull", ...}
+    print(ds.delivery)         # Delivery(method="bucket", direction="pull", ...)
 
     places = Dataset.for_theme("places")  # every resource feeding places
 """
 
 from __future__ import annotations
 
-import copy
 import json
 import logging
 from pathlib import Path
 from typing import Any
 
-from overture_dataset_configs.schema import THEMES
+from typing_extensions import override
+
+from overture_dataset_configs.schema import (
+    THEMES,
+    Collection,
+    Coverage,
+    DatasetFile,
+    Delivery,
+    License,
+    Provider,
+    RefreshSchedule,
+    Resource,
+    Theme,
+    UrlPair,
+)
 
 log = logging.getLogger(__name__)
 
 DATASETS_DIR = Path(__file__).parent / "datasets"
+
+
+def _read_file(path: Path) -> DatasetFile:
+    """Parse and validate a dataset file; raises ``pydantic.ValidationError``."""
+    with open(path, "r", encoding="utf-8") as fh:
+        return DatasetFile.model_validate(json.load(fh))
 
 
 class Dataset:
@@ -63,32 +82,42 @@ class Dataset:
 
     Parameters
     ----------
-    provider_data : dict[str, Any]
+    provider : Provider
         The ``provider`` section of the JSON file.
-    resource_data : dict[str, Any]
+    resource : Resource
         The matched entry from the ``resources`` array.
     dataset_id : str
         Identifier derived from ``<provider_label>_<resource>``.
-    dataset_themes : list[str] | None
+    dataset_themes : list[Theme] | None
         The file-level ``themes``, used when the resource sets none.
-    dataset_delivery : dict[str, Any] | None
+    dataset_delivery : Delivery | None
         The file-level ``delivery``, used when the resource's ``collection``
         sets none.
     """
 
     def __init__(
         self,
-        provider_data: dict[str, Any],
-        resource_data: dict[str, Any],
+        provider: Provider,
+        resource: Resource,
         dataset_id: str,
-        dataset_themes: list[str] | None = None,
-        dataset_delivery: dict[str, Any] | None = None,
+        dataset_themes: list[Theme] | None = None,
+        dataset_delivery: Delivery | None = None,
     ) -> None:
-        self._provider = provider_data
-        self._resource_data = resource_data
+        self._provider = provider
+        self._resource = resource
         self._dataset_id = dataset_id
-        self._dataset_themes = list(dataset_themes or [])
-        self._dataset_delivery = dict(dataset_delivery or {})
+        self._dataset_themes: list[Theme] = list(dataset_themes or [])
+        self._dataset_delivery = dataset_delivery
+
+    @classmethod
+    def _from_file_model(cls, data: DatasetFile, resource: Resource) -> Dataset:
+        return cls(
+            data.provider,
+            resource,
+            dataset_id=f"{data.provider.label}_{resource.label}",
+            dataset_themes=data.themes,
+            dataset_delivery=data.delivery,
+        )
 
     # ------------------------------------------------------------------
     # Factory methods
@@ -164,35 +193,24 @@ class Dataset:
         if not path.exists():
             raise FileNotFoundError(f"Dataset file not found: {path}")
 
-        with open(path, "r", encoding="utf-8") as fh:
-            data = json.load(fh)
-
-        provider_data = data["provider"]
-        resources = data.get("resources", [])
-
-        resource_data = cls._resolve_resource(resources, resource, path)
-        dataset_id = f"{provider_data['label']}_{resource_data['label']}"
-        log.info("Loaded dataset '%s' from %s", dataset_id, path)
-        return cls(
-            provider_data,
-            resource_data,
-            dataset_id=dataset_id,
-            dataset_themes=data.get("themes"),
-            dataset_delivery=data.get("delivery"),
-        )
+        data = _read_file(path)
+        selected = cls._resolve_resource(data.resources, resource, path)
+        dataset = cls._from_file_model(data, selected)
+        log.info("Loaded dataset '%s' from %s", dataset.dataset_id, path)
+        return dataset
 
     @staticmethod
     def _resolve_resource(
-        resources: list[dict[str, Any]],
+        resources: list[Resource],
         resource: str | None,
         path: Path,
-    ) -> dict[str, Any]:
+    ) -> Resource:
         """Find and return the matching resource entry by label."""
         if resource is not None:
             for entry in resources:
-                if entry["label"] == resource:
+                if entry.label == resource:
                     return entry
-            available = [r["label"] for r in resources]
+            available = [r.label for r in resources]
             raise KeyError(
                 f"Resource '{resource}' not found in {path}. Available: {available}"
             )
@@ -200,7 +218,7 @@ class Dataset:
             return resources[0]
         if not resources:
             raise ValueError(f"No resources defined in {path}")
-        available = [r["label"] for r in resources]
+        available = [r.label for r in resources]
         raise ValueError(f"Multiple resources in {path}; specify one of: {available}")
 
     @classmethod
@@ -240,20 +258,8 @@ class Dataset:
         if not path.exists():
             raise FileNotFoundError(f"Dataset file not found: {path}")
 
-        with open(path, "r", encoding="utf-8") as fh:
-            data = json.load(fh)
-
-        provider_data = data["provider"]
-        return [
-            cls(
-                provider_data,
-                res,
-                dataset_id=f"{provider_data['label']}_{res['label']}",
-                dataset_themes=data.get("themes"),
-                dataset_delivery=data.get("delivery"),
-            )
-            for res in data.get("resources", [])
-        ]
+        data = _read_file(path)
+        return [cls._from_file_model(data, res) for res in data.resources]
 
     @classmethod
     def for_theme(
@@ -301,14 +307,24 @@ class Dataset:
     # ------------------------------------------------------------------
 
     @property
+    def provider(self) -> Provider:
+        """The provider section (label, name, url)."""
+        return self._provider
+
+    @property
+    def resource(self) -> Resource:
+        """The resource section, with its ``collection``, ``ingestion`` and ``matching``."""
+        return self._resource
+
+    @property
     def provider_data(self) -> dict[str, Any]:
-        """Full provider data dict (label, name, url)."""
-        return dict(self._provider)
+        """The provider section as a new dict holding only the keys the file set."""
+        return self._provider.model_dump(exclude_unset=True)
 
     @property
     def resource_data(self) -> dict[str, Any]:
-        """Full resource data dict (label, name, collection, etc.)."""
-        return dict(self._resource_data)
+        """The resource section as a new dict holding only the keys the file set."""
+        return self._resource.model_dump(exclude_unset=True)
 
     @property
     def dataset_id(self) -> str:
@@ -318,36 +334,36 @@ class Dataset:
     @property
     def provider_label(self) -> str:
         """Short provider label used in file naming (e.g. ``"osm"``)."""
-        return self._provider["label"]
+        return self._provider.label
 
     @property
     def provider_name(self) -> str:
         """Human-readable provider name (e.g. ``"OpenStreetMap"``)."""
-        return self._provider["name"]
+        return self._provider.name
 
     @property
-    def provider_url(self) -> dict[str, str]:
+    def provider_url(self) -> UrlPair:
         """Provider URLs (primary and archive)."""
-        return self._provider["url"]
+        return self._provider.url
 
     @property
     def resource_label(self) -> str:
         """Resource label (snake_case) within the provider (e.g. ``"planet"``)."""
-        return self._resource_data["label"]
+        return self._resource.label
 
     @property
     def resource_name(self) -> str:
         """Human-readable resource name (e.g. ``"Microsoft ML Buildings"``)."""
-        return self._resource_data["name"]
+        return self._resource.name
 
     @property
-    def themes(self) -> list[str]:
+    def themes(self) -> list[Theme]:
         """Overture themes this dataset feeds (e.g. ``["buildings"]``).
 
         The resource's own ``themes`` if set, otherwise the file-level
         ``themes``, otherwise ``[]``.
         """
-        themes = self._resource_data.get("themes")
+        themes = self._resource.themes
         return list(self._dataset_themes if themes is None else themes)
 
     # ------------------------------------------------------------------
@@ -355,95 +371,95 @@ class Dataset:
     # ------------------------------------------------------------------
 
     @property
-    def collection(self) -> dict[str, Any]:
+    def collection(self) -> Collection:
         """Collection pipeline configuration.
 
         Contains data location, download info, license, coverage,
         refresh schedule, and any notes relevant to fetching data
         from the provider.
         """
-        return self._resource_data.get("collection", {})
+        return self._resource.collection
 
     @property
     def ingestion(self) -> dict[str, Any]:
-        """Ingestion pipeline configuration.
-
-        Contains transformation and normalisation rules applied after
-        collection.  May be empty for datasets that have not yet
-        defined ingestion steps.
-        """
-        return self._resource_data.get("ingestion", {})
+        """Ingestion pipeline configuration (free-form)."""
+        return self._resource.ingestion
 
     @property
     def matching(self) -> dict[str, Any]:
-        """Matching pipeline configuration.
-
-        Contains entity-matching rules and parameters used when
-        reconciling this dataset against other datasets.  May be
-        empty for datasets without special matching logic.
-        """
-        return self._resource_data.get("matching", {})
+        """Matching pipeline configuration (free-form)."""
+        return self._resource.matching
 
     # ------------------------------------------------------------------
     # Convenience accessors for common collection fields
     # ------------------------------------------------------------------
 
     @property
-    def license(self) -> dict[str, Any]:
+    def license(self) -> License | None:
         """License information from the collection section."""
-        return self.collection.get("license", {})
+        return self.collection.license
 
     @property
-    def license_type(self) -> str:
-        """SPDX license identifier (e.g. ``"ODbL-1.0"``)."""
-        return self.license.get("type", "")
+    def license_type(self) -> str | None:
+        """SPDX license identifier (e.g. ``"ODbL-1.0"``).
+
+        ``""`` when there is no license or its ``type`` is omitted; ``None``
+        when the file sets ``"type": null`` explicitly.
+        """
+        license_ = self.collection.license
+        if license_ is None or "type" not in license_.model_fields_set:
+            return ""
+        return license_.type
 
     @property
-    def coverage(self) -> dict[str, Any]:
+    def coverage(self) -> Coverage:
         """Geographic coverage from the collection section."""
-        return self.collection.get("coverage", {})
+        return self.collection.coverage
 
     @property
-    def data_location(self) -> dict[str, str]:
+    def data_location(self) -> UrlPair:
         """Data location URLs from the collection section."""
-        return self.collection.get("data_location", {})
+        return self.collection.data_location
 
     @property
-    def refresh_schedule(self) -> dict[str, str]:
+    def refresh_schedule(self) -> RefreshSchedule | None:
         """Refresh schedule from the collection section."""
-        return self.collection.get("refresh_schedule", {})
+        return self.collection.refresh_schedule
 
     @property
-    def delivery(self) -> dict[str, Any]:
+    def delivery(self) -> Delivery | None:
         """How raw data reaches Overture (method, direction, auth, trigger, formats).
 
         The resource's ``collection.delivery`` if set, otherwise the
-        file-level ``delivery``, otherwise ``{}``. A resource's value replaces
+        file-level ``delivery``, otherwise ``None``. A resource's value replaces
         the file-level one whole; fields are not merged.
         """
-        delivery = self.collection.get("delivery")
-        return copy.deepcopy(self._dataset_delivery if delivery is None else delivery)
+        delivery = self.collection.delivery
+        resolved = self._dataset_delivery if delivery is None else delivery
+        return None if resolved is None else resolved.model_copy(deep=True)
 
     @property
     def download_url(self) -> str:
         """Full download URL (``url`` + ``endpoint``) from ``collection.data_download``."""
-        dd = self.collection.get("data_download")
-        if not dd:
+        dd = self.collection.data_download
+        if dd is None:
             raise ValueError(f"No data_download entry for dataset '{self._dataset_id}'")
-        return dd["url"] + dd.get("endpoint", "")
+        return dd.url + dd.endpoint
 
     @property
     def download_region(self) -> str | None:
         """AWS region of the ``s3`` download bucket, or None if unspecified."""
-        dd = self.collection.get("data_download") or {}
-        return dd.get("region")
+        dd = self.collection.data_download
+        return dd.region if dd is not None else None
 
     # ------------------------------------------------------------------
     # Dunder methods
     # ------------------------------------------------------------------
 
+    @override
     def __repr__(self) -> str:
         return f"Dataset(id={self._dataset_id!r}, provider={self.provider_name!r}, resource={self.resource_label!r})"
 
+    @override
     def __str__(self) -> str:
         return self._dataset_id

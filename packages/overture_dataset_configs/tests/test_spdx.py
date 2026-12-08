@@ -1,5 +1,6 @@
 """Tests for pinned SPDX license text lookup."""
 
+import email.message
 import io
 import urllib.error
 
@@ -34,7 +35,7 @@ def test_fetch_uses_pinned_release(monkeypatch):
 
 def test_missing_id_names_it(monkeypatch):
     def fake_urlopen(url, timeout):
-        raise urllib.error.HTTPError(url, 404, "nf", {}, None)
+        raise urllib.error.HTTPError(url, 404, "nf", email.message.Message(), None)
 
     monkeypatch.setattr(spdx.urllib.request, "urlopen", fake_urlopen)
     with pytest.raises(spdx.LicenseTextError, match="'Nope-1.0' not found"):
@@ -53,7 +54,7 @@ def test_deprecated_id_falls_back(monkeypatch):
     def fake_urlopen(url, timeout):
         urls.append(url)
         if "deprecated_" not in url:
-            raise urllib.error.HTTPError(url, 404, "nf", {}, None)
+            raise urllib.error.HTTPError(url, 404, "nf", email.message.Message(), None)
         return io.BytesIO(b"old")
 
     monkeypatch.setattr(spdx.urllib.request, "urlopen", fake_urlopen)

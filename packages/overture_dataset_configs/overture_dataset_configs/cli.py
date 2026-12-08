@@ -22,6 +22,7 @@ import argparse
 import difflib
 import enum
 import glob
+import io
 import json
 import re
 import sys
@@ -81,37 +82,44 @@ class CliError(Exception):
     """User-facing failure: message to stderr, process exits with ``code``."""
 
     def __init__(
-        self, message: str, code: ExitCode = ExitCode.INVALID, hint: str | None = None
+        self, message: str, code: ExitCode = ExitCode.INVALID, hint: str = ""
     ) -> None:
         super().__init__(message)
         self.code = code
         self.hint = hint
 
 
-def _did_you_mean(word: str, options: Sequence[str]) -> str | None:
-    """Closest match for a mistyped *word*, formatted as a hint (or ``None``)."""
+def _did_you_mean(word: str, options: Sequence[str]) -> str:
+    """Closest match for a mistyped *word*, formatted as a hint (or ``""``)."""
     close = difflib.get_close_matches(word, options, n=1)
-    return f"did you mean '{close[0]}'?" if close else None
+    return f"did you mean '{close[0]}'?" if close else ""
 
 
 # ── output ───────────────────────────────────────────────────────────────────
 # Rich handles TTY detection, NO_COLOR/FORCE_COLOR, Windows consoles and
 # color-depth downgrade; --color overrides it through _configure().
 
-_OPTS = {"highlight": True, "markup": False, "soft_wrap": True}
-_out = Console(**_OPTS)
-_err = Console(stderr=True, **_OPTS)
+
+def _console(*, stderr: bool = False, mode: str = "auto") -> Console:
+    return Console(
+        stderr=stderr,
+        highlight=True,
+        markup=False,
+        soft_wrap=True,
+        force_terminal=True if mode == "always" else None,
+        no_color=False if mode == "always" else None,
+        color_system=None if mode == "never" else "auto",
+    )
+
+
+_out = _console()
+_err = _console(stderr=True)
 
 
 def _configure(mode: str = "auto") -> None:
     global _out, _err
-    opts = dict(_OPTS)
-    if mode == "always":
-        opts.update(force_terminal=True, no_color=False)
-    elif mode == "never":
-        opts["color_system"] = None
-    _out = Console(**opts)
-    _err = Console(stderr=True, **opts)
+    _out = _console(mode=mode)
+    _err = _console(stderr=True, mode=mode)
 
 
 def _say(text: str, style: str = "", *, err: bool = False) -> None:
@@ -287,7 +295,7 @@ def _warn_missing_license_urls(path: Path) -> None:
     dataset = validate_file(path)
     for res in dataset.resources:
         lic = res.collection.license
-        if lic and lic.type and not lic.url.primary:
+        if lic and lic.type is not None and not lic.url.primary:
             _warn(
                 f"WARN {path}: resource '{res.label}' has license '{lic.type}' "
                 f"but no license URL"
@@ -349,7 +357,7 @@ def cmd_parse(args: argparse.Namespace) -> int:
             rows.append(
                 (
                     f"{dataset.provider.label}_{res.label}",
-                    (lic.type if lic and lic.type else "") or "-",
+                    lic.type if lic and lic.type is not None else "-",
                     "yes" if lic and lic.requires_attribution else "no",
                     res.collection.coverage.description
                     or ",".join(a.iso_3166_1 for a in res.collection.coverage.areas),
@@ -377,7 +385,7 @@ def cmd_license(args: argparse.Namespace) -> int:
             hint="'--only-required-attribution' excluded every resource; "
             "drop the flag or select other datasets"
             if args.only_required_attribution
-            else None,
+            else "",
         )
 
     output = Path(args.output) if args.output else None
@@ -392,7 +400,7 @@ def cmd_license(args: argparse.Namespace) -> int:
             "nothing to render: attribution, notices and license texts are all disabled",
             ExitCode.USAGE,
         )
-    texts = None
+    texts: dict[str, str] = {}
     if not args.no_license_texts:
         spdx_ids = {
             e["license_type"]
@@ -519,7 +527,7 @@ def _add_selection_args(p: argparse.ArgumentParser) -> None:
 
 
 def _command(
-    sub,
+    sub: argparse._SubParsersAction[argparse.ArgumentParser],
     screens: dict[tuple[str, ...], argparse.ArgumentParser],
     path: tuple[str, ...],
     summary: str,
@@ -761,7 +769,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     # Attribution strings carry "©" and non-ASCII names; Windows consoles
     # default to a legacy code page that would mangle them.
     for stream in (sys.stdout, sys.stderr):
-        if hasattr(stream, "reconfigure"):
+        if isinstance(stream, io.TextIOWrapper):
             stream.reconfigure(encoding="utf-8")
     parser = build_parser()
     args = parser.parse_args(_bare_command_args(parser, argv))
