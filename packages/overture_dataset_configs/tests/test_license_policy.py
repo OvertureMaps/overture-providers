@@ -105,15 +105,15 @@ class TestLicensePriority:
         )
         prio = load_priority(p)
         assert prio.themes == ["places"]
-        assert prio.ranks("places") == {"CDLA-Permissive-2.0": 0, "Apache-2.0": 1}
-        assert prio.rank("places", "Apache-2.0") == 1
+        assert prio.theme_ranks("places") == {"CDLA-Permissive-2.0": 0, "Apache-2.0": 1}
+        assert prio.license_rank("places", "Apache-2.0") == 1
 
     def test_unknown_theme_and_license(self):
         prio = LicensePriority.model_validate({"places": {"CC0-1.0": 0}})
         with pytest.raises(KeyError, match="unknown theme 'base'"):
-            prio.ranks("base")
+            prio.theme_ranks("base")
         with pytest.raises(KeyError, match="no rank"):
-            prio.rank("places", "Apache-2.0")
+            prio.license_rank("places", "Apache-2.0")
 
     def test_top_level_must_be_object(self, tmp_path):
         p = tmp_path / "p.json"
@@ -143,9 +143,9 @@ class TestLicensePriority:
         with pytest.raises(ValueError, match=match):
             load_priority(p)
 
-    def test_unallowed(self, policy_path):
+    def test_not_in_policy(self, policy_path):
         policy = load_policy(policy_path)
         prio = LicensePriority.model_validate(
             {"places": {"CDLA-Permissive-2.0": 0, "ODbL-1.0": 1}}
         )
-        assert prio.unallowed(policy) == {"places": ["ODbL-1.0"]}
+        assert prio.not_in_policy(policy) == {"places": ["ODbL-1.0"]}

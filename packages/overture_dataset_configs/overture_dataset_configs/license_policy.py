@@ -113,22 +113,22 @@ class LicensePriority(
     def themes(self) -> list[str]:
         return sorted(self.root)
 
-    def ranks(self, theme: str) -> dict[str, int]:
+    def theme_ranks(self, theme: str) -> dict[str, int]:
         """License -> rank for *theme*; raises ``KeyError`` for an unknown theme."""
         if theme not in self.root:
             raise KeyError(f"unknown theme '{theme}'; known themes: {self.themes}")
         return dict(self.root[theme])
 
-    def rank(self, theme: str, license_type: str) -> int:
+    def license_rank(self, theme: str, license_type: str) -> int:
         """Rank of *license_type* under *theme*; raises ``KeyError`` if it has none."""
-        ranks = self.ranks(theme)
+        ranks = self.theme_ranks(theme)
         if license_type not in ranks:
             raise KeyError(
                 f"license '{license_type}' has no rank under theme '{theme}'"
             )
         return ranks[license_type]
 
-    def unallowed(self, policy: LicensePolicy) -> dict[str, list[str]]:
+    def not_in_policy(self, policy: LicensePolicy) -> dict[str, list[str]]:
         """Ranked licenses that *policy* does not allow for their theme, by theme."""
         out: dict[str, list[str]] = {}
         for theme, ranks in self.root.items():

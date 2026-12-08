@@ -22,7 +22,7 @@ ds.delivery  # Delivery(method="bucket", direction="pull", auth="none", ...) or 
 Dataset.for_theme("places")  # every packaged resource that feeds places
 
 load_policy().allowed("places")  # {"CDLA-Permissive-2.0", ...}
-load_priority().rank("places", "Apache-2.0")  # 1; lower ranks win a merge
+load_priority().license_rank("places", "Apache-2.0")  # 1; lower ranks win a merge
 ```
 
 `Dataset` validates a config file against the `schema` models when it loads, so an invalid or partial file raises `pydantic.ValidationError`. Its sections are the typed models: `ds.collection` is a `schema.Collection`, `ds.license` a `schema.License | None`, `ds.coverage` a `schema.Coverage`, and `ds.delivery` the resolved `schema.Delivery | None`. `ds.provider_data` and `ds.resource_data` return new dicts holding only the keys the file sets, for bundle metadata.

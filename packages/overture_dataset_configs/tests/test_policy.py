@@ -1,3 +1,7 @@
+import re
+
+import pytest
+from license_expression import get_spdx_licensing
 from overture_dataset_configs.license_policy import (
     POLICY_FILE,
     PRIORITY_FILE,
@@ -42,7 +46,7 @@ def test_priority_is_valid_and_allowed():
     prio = load_priority(PRIORITY_FILE)
     assert prio.root == load_license_priority()
     assert load_priority() == prio
-    assert prio.unallowed(load_policy(POLICY_FILE)) == {}
+    assert prio.not_in_policy(load_policy(POLICY_FILE)) == {}
 
 
 def test_every_ranked_theme_license_has_a_rank():
@@ -50,7 +54,7 @@ def test_every_ranked_theme_license_has_a_rank():
     prio = load_priority(PRIORITY_FILE)
     missing = []
     for theme in prio.themes:
-        ranks = prio.ranks(theme)
+        ranks = prio.theme_ranks(theme)
         for name in provider_names():
             doc = load_config(name)
             for r in doc["resources"]:
@@ -60,3 +64,33 @@ def test_every_ranked_theme_license_has_a_rank():
                 if lic not in ranks:
                     missing.append((theme, name, r["label"], lic))
     assert missing == []
+
+
+SPDX = get_spdx_licensing()
+
+
+def _policy_and_priority_licenses():
+    policy = load_policy(POLICY_FILE)
+    prio = load_priority(PRIORITY_FILE)
+    ids = {("license_policy.json", lic) for lic in policy.all_licenses}
+    for theme in prio.themes:
+        ids |= {("license_priority.json", lic) for lic in prio.theme_ranks(theme)}
+    return sorted(ids)
+
+
+@pytest.mark.parametrize(
+    ("file", "license_id"),
+    _policy_and_priority_licenses(),
+    ids=lambda v: v,
+)
+def test_policy_license_is_spdx_or_licenseref(file, license_id):
+    """Every license in the allowlist and the priority file is a real id.
+
+    Config licenses are checked in ``test_semantics``, but nothing else checks
+    these files: a typo in both would pass every other test and never match.
+    """
+    if license_id.startswith("LicenseRef-"):
+        assert re.fullmatch(r"LicenseRef-[A-Za-z0-9.-]+", license_id), file
+    else:
+        info = SPDX.validate(license_id)
+        assert not info.errors and not info.invalid_symbols, (file, license_id)
