@@ -80,6 +80,53 @@ def test_linz_url_returns_redirect_location_with_api_key():
     assert conn.request.call_args.kwargs["headers"] == {"Authorization": "key test-key"}
 
 
+@pytest.mark.parametrize(
+    ("crs", "format_type", "expected_formats", "expects_crs"),
+    [
+        ("EPSG:4326", "vector", {"vector": "text/csv"}, True),
+        (None, "table", {"table": "text/csv"}, False),
+    ],
+)
+def test_linz_export_payload_matches_layer_or_table(
+    crs: str | None,
+    format_type: str,
+    expected_formats: dict[str, str],
+    expects_crs: bool,
+):
+    export_url = "https://data.linz.govt.nz/services/api/v1.x/exports/42/"
+    redirect = MagicMock(status=302)
+    redirect.getheader.return_value = "https://s3.example/signed"
+    conn = MagicMock()
+    conn.getresponse.return_value = redirect
+    responses = [
+        _json_response({"url": export_url}),
+        _json_response({"state": "complete", "download_url": "https://x/d.zip"}),
+    ]
+    source = LinzSource(
+        "https://example/layers/1/",
+        "https://example/exports/",
+        "k",
+        crs=crs,
+        format_type=format_type,
+    )
+
+    with (
+        patch.object(linz_module.time, "sleep"),
+        patch("urllib.request.urlopen", side_effect=responses) as urlopen,
+        patch.object(linz_module.http.client, "HTTPSConnection", return_value=conn),
+    ):
+        source.resolve_url()
+
+    export_request = urlopen.call_args_list[0].args[0]
+    payload = json.loads(export_request.data)
+    assert export_request.get_method() == "POST"
+    assert payload["formats"] == expected_formats
+    assert payload["items"] == [{"item": "https://example/layers/1/"}]
+    assert ("crs" in payload) is expects_crs
+    if expects_crs:
+        assert payload["crs"] == crs
+
+
 def test_linz_url_raises_when_export_errors():
     responses = [
         _json_response({"url": "https://example/exports/42/"}),
