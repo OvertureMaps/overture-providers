@@ -45,8 +45,11 @@ def test_linz_version_is_published_date_without_dashes():
     response = _json_response({"published_at": "2026-03-03T00:15:08.890986Z"})
     source = LinzSource("https://example/layers/1/", "https://example/exports/", "k")
 
-    with patch("urllib.request.urlopen", return_value=response):
+    with patch("urllib.request.urlopen", return_value=response) as urlopen:
         assert source.resolve_version() == "20260303"
+
+    request = urlopen.call_args.args[0]
+    assert request.get_header("Authorization") == "key k"
 
 
 def test_linz_url_returns_redirect_location_with_api_key():

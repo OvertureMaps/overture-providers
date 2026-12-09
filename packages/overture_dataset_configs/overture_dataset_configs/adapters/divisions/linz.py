@@ -43,7 +43,10 @@ class LinzSource(DivisionSource):
 
     @override
     def resolve_version(self) -> str:
-        with urllib.request.urlopen(self.layer, timeout=30) as resp:
+        req = urllib.request.Request(
+            self.layer, headers={"Authorization": f"key {self.api_key}"}
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
             data = json.loads(resp.read())
         return parse_iso_version(data["published_at"])
 
