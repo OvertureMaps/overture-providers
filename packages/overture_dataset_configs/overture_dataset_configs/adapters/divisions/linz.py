@@ -55,9 +55,8 @@ class LinzSource(DivisionSource):
         # Authorization header, so stop at the redirect and return its Location.
         parsed = urllib.parse.urlparse(download_url)
         conn = http.client.HTTPSConnection(parsed.netloc, timeout=30)
-        conn.request(
-            "GET", parsed.path, headers={"Authorization": f"key {self.api_key}"}
-        )
+        target = parsed.path + (f"?{parsed.query}" if parsed.query else "")
+        conn.request("GET", target, headers={"Authorization": f"key {self.api_key}"})
         resp = conn.getresponse()
         if resp.status not in _REDIRECT_STATUSES:
             raise RuntimeError(

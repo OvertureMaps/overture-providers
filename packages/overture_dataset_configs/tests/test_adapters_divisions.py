@@ -51,7 +51,7 @@ def test_linz_version_is_published_date_without_dashes():
 
 def test_linz_url_returns_redirect_location_with_api_key():
     export_url = "https://data.linz.govt.nz/services/api/v1.x/exports/42/"
-    download_url = "https://data.linz.govt.nz/downloads/42.zip"
+    download_url = "https://data.linz.govt.nz/downloads/42.zip?token=abc"
     redirect = MagicMock(status=302)
     redirect.getheader.return_value = "https://s3.example/signed?X-Amz=1"
     conn = MagicMock()
@@ -73,6 +73,7 @@ def test_linz_url_returns_redirect_location_with_api_key():
     ):
         assert source.resolve_url() == "https://s3.example/signed?X-Amz=1"
 
+    assert conn.request.call_args.args[1] == "/downloads/42.zip?token=abc"
     assert conn.request.call_args.kwargs["headers"] == {"Authorization": "key test-key"}
 
 
