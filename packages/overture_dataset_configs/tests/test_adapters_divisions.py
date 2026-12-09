@@ -102,6 +102,8 @@ def test_last_modified_source_uses_header_date_as_version():
     response.__exit__ = MagicMock(return_value=False)
     source = LastModifiedSource("https://example.com/data.tsv")
 
-    with patch("urllib.request.urlopen", return_value=response):
+    with patch("urllib.request.urlopen", return_value=response) as urlopen:
         assert source.resolve_version() == "20250301"
+    assert "context" not in urlopen.call_args.kwargs
+    assert urlopen.call_args.args[0].get_method() == "HEAD"
     assert source.resolve_url() == "https://example.com/data.tsv"
