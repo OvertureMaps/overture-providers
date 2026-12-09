@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import urllib.request
 from datetime import datetime
+from typing import Any
 
 from typing_extensions import override
 
@@ -18,7 +19,7 @@ class GeoBoundariesSource(DivisionSource):
     def __init__(self, api_url: str) -> None:
         self.api_url = api_url
 
-    def _fetch(self) -> dict:
+    def _fetch(self) -> dict[str, Any]:
         request = urllib.request.Request(
             self.api_url, headers={"User-Agent": GEOBOUNDARIES_USER_AGENT}
         )

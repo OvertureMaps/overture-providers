@@ -7,6 +7,7 @@ import json
 import time
 import urllib.parse
 import urllib.request
+from typing import Any
 
 from overture_core.versioning import parse_iso_version
 from typing_extensions import override
@@ -69,7 +70,7 @@ class LinzSource(DivisionSource):
             "Authorization": f"key {self.api_key}",
             "Content-Type": "application/json",
         }
-        payload_dict: dict = {
+        payload_dict: dict[str, Any] = {
             "formats": {self.format_type: "text/csv"},
             "items": [{"item": self.layer}],
         }

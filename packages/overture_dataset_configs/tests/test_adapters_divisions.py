@@ -1,6 +1,7 @@
 """Tests for the geoBoundaries, LINZ, and Last-Modified division sources."""
 
 import json
+from typing import Any
 from unittest.mock import MagicMock, patch
 
 import pytest
@@ -16,7 +17,7 @@ _GB_API = "https://www.geoboundaries.org/api/current/gbOpen/AGO/ADM2/"
 _GB_DOWNLOAD = "https://www.geoboundaries.org/data/geoBoundaries-AGO-ADM2.geojson"
 
 
-def _json_response(payload: dict) -> MagicMock:
+def _json_response(payload: dict[str, Any]) -> MagicMock:
     resp = MagicMock()
     resp.read.return_value = json.dumps(payload).encode()
     resp.__enter__ = lambda s: s
