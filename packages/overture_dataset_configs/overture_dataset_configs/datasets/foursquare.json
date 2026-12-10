@@ -18,13 +18,13 @@
                     "archive": "https://web.archive.org/web/2026/https://huggingface.co/datasets/foursquare/fsq-os-places"
                 },
                 "data_download": {
-                    "type": "hf",
-                    "url": "hf://datasets/foursquare/fsq-os-places/release/"
+                    "type": "s3",
+                    "url": "s3://omf-places-data-providers/foursquare/"
                 },
                 "delivery": {
-                    "method": "file_download",
-                    "direction": "pull",
-                    "auth": "api_key",
+                    "method": "bucket",
+                    "direction": "push",
+                    "auth": "iam",
                     "trigger": "scheduled",
                     "formats": ["parquet"]
                 },
