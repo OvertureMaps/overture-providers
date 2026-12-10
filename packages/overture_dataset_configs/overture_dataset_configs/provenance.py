@@ -11,7 +11,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from overture_core.bundle.metadata import Provenance, ProvenanceResolver
-from overture_dataset_configs.dataset import DATASETS_DIR, Dataset
+from overture_dataset_configs.dataset import Dataset
 
 
 def provenance_sections(dataset: Dataset) -> Provenance:
@@ -24,7 +24,7 @@ def provenance_sections(dataset: Dataset) -> Provenance:
 
 
 def provenance_resolver(
-    datasets_dir: str | Path = DATASETS_DIR,
+    datasets_dir: str | Path | None = None,
 ) -> ProvenanceResolver:
     """Return a resolver that looks up ``(provider, resource)`` in *datasets_dir*.
 

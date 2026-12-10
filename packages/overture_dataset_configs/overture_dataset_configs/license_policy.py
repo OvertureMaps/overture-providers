@@ -17,6 +17,8 @@ unless given a path.
 from __future__ import annotations
 
 import json
+from importlib.resources import files
+from importlib.resources.abc import Traversable
 from pathlib import Path
 from typing import Annotated, Any, Iterable, Mapping
 
@@ -139,35 +141,42 @@ class LicensePriority(
         return out
 
 
+# Filesystem paths of the packaged files. The loaders read the packaged files
+# through ``importlib.resources`` when no path is given, so they also work when
+# the package is imported from a zip (as Glue ships pure-Python dependencies).
 POLICY_FILE = Path(__file__).parent / "license_policy.json"
 PRIORITY_FILE = Path(__file__).parent / "license_priority.json"
 
 
+def _read_json(path: str | Path | None, default: str) -> tuple[str, Any]:
+    """Parse *path*, or the packaged file *default* when *path* is not given."""
+    source: Path | Traversable = (
+        files("overture_dataset_configs") / default if path is None else Path(path)
+    )
+    return source.name, json.loads(source.read_text(encoding="utf-8"))
+
+
 def load_policy(path: str | Path | None = None) -> LicensePolicy:
-    """Load and validate a license policy file, by default ``POLICY_FILE``.
+    """Load and validate a license policy file, by default the packaged one.
 
     Raises ``OSError`` if the file can't be read and ``ValueError`` if its content is invalid.
     """
-    path = Path(path or POLICY_FILE)
-    with open(path, "r", encoding="utf-8") as fh:
-        data: Any = json.load(fh)
+    name, data = _read_json(path, POLICY_FILE.name)
     if not isinstance(data, dict):
         raise ValueError(
-            f"{path.name}: top level must be a JSON object of theme -> licenses"
+            f"{name}: top level must be a JSON object of theme -> licenses"
         )
     return LicensePolicy.model_validate(data)
 
 
 def load_priority(path: str | Path | None = None) -> LicensePriority:
-    """Load and validate a license priority file, by default ``PRIORITY_FILE``.
+    """Load and validate a license priority file, by default the packaged one.
 
     Raises ``OSError`` if the file can't be read and ``ValueError`` if its content is invalid.
     """
-    path = Path(path or PRIORITY_FILE)
-    with open(path, "r", encoding="utf-8") as fh:
-        data: Any = json.load(fh)
+    name, data = _read_json(path, PRIORITY_FILE.name)
     if not isinstance(data, dict):
         raise ValueError(
-            f"{path.name}: top level must be a JSON object of theme -> license ranks"
+            f"{name}: top level must be a JSON object of theme -> license ranks"
         )
     return LicensePriority.model_validate(data)

@@ -47,11 +47,13 @@ from __future__ import annotations
 
 import json
 import logging
+from importlib.resources.abc import Traversable
 from pathlib import Path
 from typing import Any
 
 from typing_extensions import override
 
+from overture_dataset_configs import _DATASETS
 from overture_dataset_configs.schema import (
     THEMES,
     Collection,
@@ -68,13 +70,21 @@ from overture_dataset_configs.schema import (
 
 log = logging.getLogger(__name__)
 
+# The packaged configs as a filesystem path, for callers that pass a directory.
+# The loaders below read the packaged configs through ``importlib.resources``
+# when no directory is given, so they also work when the package is imported
+# from a zip (as Glue ships pure-Python dependencies).
 DATASETS_DIR = Path(__file__).parent / "datasets"
 
 
-def _read_file(path: Path) -> DatasetFile:
+def _datasets_dir(datasets_dir: str | Path | None) -> Path | Traversable:
+    """*datasets_dir* as a ``Path``, or the packaged configs when it is ``None``."""
+    return _DATASETS if datasets_dir is None else Path(datasets_dir)
+
+
+def _read_file(path: Path | Traversable) -> DatasetFile:
     """Parse and validate a dataset file; raises ``pydantic.ValidationError``."""
-    with open(path, "r", encoding="utf-8") as fh:
-        return DatasetFile.model_validate(json.load(fh))
+    return DatasetFile.model_validate(json.loads(path.read_text(encoding="utf-8")))
 
 
 class Dataset:
@@ -142,8 +152,8 @@ class Dataset:
         resource : str
             Resource label within the provider, e.g. ``"planet"``.
         datasets_dir : str | Path | None
-            Directory containing the provider JSON files. Defaults to
-            ``DATASETS_DIR``, the configs shipped in this package.
+            Directory containing the provider JSON files. Defaults to the
+            configs shipped in this package.
 
         Returns
         -------
@@ -156,8 +166,8 @@ class Dataset:
         KeyError
             If the resource is not found in the provider's resources.
         """
-        path = cls.path_for(provider_label, datasets_dir)
-        return cls.from_file(path, resource=resource)
+        path = _datasets_dir(datasets_dir) / f"{provider_label}.json"
+        return cls._from_config(path, resource)
 
     @classmethod
     def from_file(
@@ -189,8 +199,11 @@ class Dataset:
             If *resource* is ``None`` and the file contains multiple
             resources.
         """
-        path = Path(path)
-        if not path.exists():
+        return cls._from_config(Path(path), resource)
+
+    @classmethod
+    def _from_config(cls, path: Path | Traversable, resource: str | None) -> Dataset:
+        if not path.is_file():
             raise FileNotFoundError(f"Dataset file not found: {path}")
 
         data = _read_file(path)
@@ -203,7 +216,7 @@ class Dataset:
     def _resolve_resource(
         resources: list[Resource],
         resource: str | None,
-        path: Path,
+        path: Path | Traversable,
     ) -> Resource:
         """Find and return the matching resource entry by label."""
         if resource is not None:
@@ -275,8 +288,8 @@ class Dataset:
         theme : str
             Overture theme, e.g. ``"places"``. See ``schema.THEMES``.
         datasets_dir : str | Path | None
-            Directory containing the provider JSON files. Defaults to
-            ``DATASETS_DIR``.
+            Directory containing the provider JSON files. Defaults to the
+            configs shipped in this package.
 
         Returns
         -------
@@ -292,15 +305,19 @@ class Dataset:
         """
         if theme not in THEMES:
             raise ValueError(f"Unknown theme '{theme}'. Expected one of: {THEMES}")
-        directory = Path(datasets_dir or DATASETS_DIR)
+        directory = _datasets_dir(datasets_dir)
         if not directory.is_dir():
             raise FileNotFoundError(f"Datasets directory not found: {directory}")
-        return [
-            ds
-            for path in sorted(directory.glob("*.json"))
-            for ds in cls.all_from_file(path)
-            if theme in ds.themes
-        ]
+        paths = sorted(
+            (p for p in directory.iterdir() if p.name.endswith(".json")),
+            key=lambda p: p.name,
+        )
+        datasets = (
+            cls._from_file_model(data, res)
+            for data in map(_read_file, paths)
+            for res in data.resources
+        )
+        return [ds for ds in datasets if theme in ds.themes]
 
     # ------------------------------------------------------------------
     # Identity properties
