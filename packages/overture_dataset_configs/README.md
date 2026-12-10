@@ -34,7 +34,7 @@ load_priority().license_rank("places", "Apache-2.0")  # 1; lower ranks win a mer
 | `license_policy` | `LicensePolicy` and `LicensePriority`: validating and querying the per-theme license allowlist and merge ranks. |
 | `attribution` | Flattening configs into license entries and rendering them as Markdown or plain text. |
 | `spdx` | Fetching canonical SPDX license texts from a pinned `license-list-data` release. |
-| `adapters.addresses` | Address source adapters: one class per fetch strategy, and loaders that pick one for each address dataset. |
+| `adapters` | Source adapters: one class per fetch strategy, and loaders that pick one for each dataset/theme combination. |
 | `cli` | The `overture-datasets` command. |
 | `artifacts` | The `license.json` and `attribution.mdx` bundle artifacts, built on overture-core's `MetadataArtifact`. |
 | `provenance` | Builds the `provider` and `resource` metadata sections overture-core records for a bundle's inputs. |
