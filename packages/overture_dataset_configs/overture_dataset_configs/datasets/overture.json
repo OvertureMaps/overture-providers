@@ -48,6 +48,86 @@
             },
             "ingestion": {},
             "matching": {}
+        },
+        {
+            "label": "confidence_calculation",
+            "name": "Places Confidence Calculation",
+            "collection": {
+                "data_location": {
+                    "primary": "",
+                    "archive": ""
+                },
+                "delivery": {
+                    "trigger": "manual"
+                },
+                "license": {
+                    "url": {
+                        "primary": "https://cdla.dev/permissive-2-0/",
+                        "archive": "https://web.archive.org/web/20250124093850/https://cdla.dev/permissive-2-0/"
+                    },
+                    "type": "CDLA-Permissive-2.0",
+                    "requires_attribution": true,
+                    "text": "The Contributor acknowledges that by submitting the Contributed Data: 1. The data will be made available under CDLA 2.0, allowing public use, modification, and redistribution. 2. OMF and its members may integrate, process, and distribute the Contributed Data as part of the Overture Maps dataset. 3. OMF may make modifications to the Contributed Data, including but not limited to data formatting, enrichment, and conflation with other datasets.",
+                    "attribution": "Overture"
+                },
+                "coverage": {
+                    "areas": [
+                        {
+                            "iso_3166_1": "GLOBAL"
+                        }
+                    ],
+                    "description": "Global"
+                },
+                "refresh_schedule": {
+                    "frequency": "Infrequent",
+                    "source": "selected_attributes_merger.py",
+                    "type": "manual"
+                },
+                "known_issues": "",
+                "notes": "First-party confidence value calculations. Overture combines the confidence scores of matched records into one score for the merged place."
+            },
+            "ingestion": {},
+            "matching": {}
+        },
+        {
+            "label": "operating_status_signal",
+            "name": "Places Operating Status Signal",
+            "collection": {
+                "data_location": {
+                    "primary": "",
+                    "archive": ""
+                },
+                "delivery": {
+                    "trigger": "manual"
+                },
+                "license": {
+                    "url": {
+                        "primary": "https://cdla.dev/permissive-2-0/",
+                        "archive": "https://web.archive.org/web/20250124093850/https://cdla.dev/permissive-2-0/"
+                    },
+                    "type": "CDLA-Permissive-2.0",
+                    "requires_attribution": true,
+                    "text": "The Contributor acknowledges that by submitting the Contributed Data: 1. The data will be made available under CDLA 2.0, allowing public use, modification, and redistribution. 2. OMF and its members may integrate, process, and distribute the Contributed Data as part of the Overture Maps dataset. 3. OMF may make modifications to the Contributed Data, including but not limited to data formatting, enrichment, and conflation with other datasets.",
+                    "attribution": "Overture"
+                },
+                "coverage": {
+                    "areas": [
+                        {
+                            "iso_3166_1": "GLOBAL"
+                        }
+                    ],
+                    "description": "Global"
+                },
+                "refresh_schedule": {
+                    "frequency": "Infrequent",
+                    "source": "patch/nodes.py, create_patches",
+                    "type": "manual"
+                },
+                "known_issues": "",
+                "notes": "First-party operating_status value calculations. The Places Signals pipeline turns closure-model predictions into updates that mark existing places `open` or `permanently_closed`."
+            },
+            "ingestion": {},
+            "matching": {}
         }
     ]
 }
