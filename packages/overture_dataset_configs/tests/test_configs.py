@@ -85,6 +85,24 @@ def test_natural_earth_disputed_areas():
     assert load_policy().is_allowed("divisions", ds.license_type)
 
 
+def test_foursquare_ingestion_config():
+    ds = Dataset.from_name("foursquare", "foursquare")
+    assert ds.ingestion["max_source_age_years"] == 2.0
+    assert ds.ingestion["quality_scorecard"] == {
+        "threshold": 3,
+        "rules": [
+            {"name": "no_locality", "points": 1},
+            {"name": "no_freeform_address", "points": 2},
+            {"name": "no_postcode", "points": 1},
+            {"name": "no_phone", "points": 2},
+        ],
+    }
+    excluded = ds.ingestion["excluded_categories"]
+    assert len(excluded) == 120
+    assert len(set(excluded)) == 120
+    assert all(isinstance(cat, str) and cat and cat == cat.strip() for cat in excluded)
+
+
 # The delivery.method values consistent with each data_download.type.
 METHODS_BY_DOWNLOAD_TYPE = {
     "s3": {"bucket"},
