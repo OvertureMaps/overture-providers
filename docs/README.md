@@ -5,7 +5,6 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-4051CC?labelColor=001A39)](../.python-version)
 [![uv](https://img.shields.io/badge/managed%20with-uv-0EC1BD?labelColor=001A39)](https://docs.astral.sh/uv/)
 [![Ruff](https://img.shields.io/badge/lint-ruff-0EC1BD?labelColor=001A39)](https://docs.astral.sh/ruff/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-05A5AF?labelColor=001A39)](../LICENSE)
 
 Metadata about the data providers behind Overture releases: which datasets feed each theme, and the license and attribution details for each provider. Each package under [packages/](../packages) is versioned and published to PyPI on its own.
 
