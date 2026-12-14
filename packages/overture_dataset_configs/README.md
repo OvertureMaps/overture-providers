@@ -101,11 +101,11 @@ Loaders choose a class by provider label, or by provider and resource label for 
 
 ## Concepts
 
-- **Provider**: an organization Overture takes data from, such as Land Information New Zealand.
-- **Dataset** (a `resources` entry): one licensed collection of data from a provider, such as a single layer or file set. A provider can have many datasets, and each has its own license, coverage and refresh cadence.
-- **License policy**: per theme, the license identifiers Overture accepts. Every dataset's license type should appear in it.
-- **License priority**: for themes that merge one feature from several sources (`places`), a rank per license; when sources conflict, the lower rank wins. Every resource feeding such a theme needs a ranked license, and every ranked license must be in the theme's allowlist.
-- **Themes**: the Overture themes a dataset feeds: `addresses`, `base`, `buildings`, `divisions`, `places` or `transportation`.
+- Provider: an organization Overture takes data from, such as Land Information New Zealand.
+- Dataset (a `resources` entry): one licensed collection of data from a provider, such as a single layer or file set. A provider can have many datasets, and each has its own license, coverage and refresh cadence.
+- License policy: per theme, the license identifiers Overture accepts. Every dataset's license type should appear in it.
+- License priority: for themes that merge one feature from several sources (`places`), a rank per license; when sources conflict, the lower rank wins. Every resource feeding such a theme needs a ranked license, and every ranked license must be in the theme's allowlist.
+- Themes: the Overture themes a dataset feeds: `addresses`, `base`, `buildings`, `divisions`, `places` or `transportation`.
 
 For how themes, attribution, and licensing work across Overture data, see the [Overture documentation](https://docs.overturemaps.org/): the [schema](https://docs.overturemaps.org/schema/) for themes, and the [attribution page](https://docs.overturemaps.org/attribution/) for the terms published with each release.
 
