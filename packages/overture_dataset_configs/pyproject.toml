@@ -51,7 +51,7 @@ source = ["overture_dataset_configs"]
 root = "../.."
 tag_regex = "^overture_dataset_configs-v(?P<version>.*)$"
 git_describe_command = "git describe --dirty --tags --long --match 'overture_dataset_configs-v*'"
-# PyPI rejects local version identifiers (the "+g<hash>" suffix), so drop it.
+# PyPI rejects local version identifiers (the "+g<hash>" suffix).
 local_scheme = "no-local-version"
 
 [tool.semantic_release]
