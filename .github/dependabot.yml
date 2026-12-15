@@ -1,6 +1,24 @@
 ---
 version: 2
 updates:
+  # Maintain Python dependencies
+  - package-ecosystem: "pip"
+    directory: "/packages/overture_dataset_configs"
+    schedule:
+      interval: "daily"
+    allow:
+      - dependency-name: "overture-*"
+    ignore:
+      - dependency-name: "overture-*"
+        update-types:
+          - "version-update:semver-major"
+    open-pull-requests-limit: 3
+    labels:
+      - "bot"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+
   # Maintain GitHub Actions dependencies
   - package-ecosystem: "github-actions"
     directory: "/"
