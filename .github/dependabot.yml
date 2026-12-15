@@ -1,6 +1,37 @@
 ---
 version: 2
 updates:
+  - package-ecosystem: "pip"
+    directory: "/packages/overture_dataset_configs"
+    schedule:
+      interval: "daily"
+    ignore:
+      - dependency-name: "overture-*"
+        update-types:
+          - "version-update:semver-major"
+    cooldown:
+      default-days: 7
+      exclude:
+        - "overture-*"
+    groups:
+      overture-dependencies:
+        patterns:
+          - "overture-*"
+        update-types:
+          - "minor"
+          - "patch"
+      other-python-dependencies:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "overture-*"
+    open-pull-requests-limit: 3
+    labels:
+      - "bot"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+
   # Maintain GitHub Actions dependencies
   - package-ecosystem: "github-actions"
     directory: "/"
