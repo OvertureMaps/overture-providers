@@ -19,6 +19,23 @@ updates:
       prefix: "chore"
       include: "scope"
 
+  - package-ecosystem: "pip"
+    directory: "/packages/overture_dataset_configs"
+    schedule:
+      interval: "weekly"
+    ignore:
+      - dependency-name: "overture-*"
+    groups:
+      python-dependencies:
+        patterns:
+          - "*"
+    open-pull-requests-limit: 3
+    labels:
+      - "bot"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+
   # Maintain GitHub Actions dependencies
   - package-ecosystem: "github-actions"
     directory: "/"
