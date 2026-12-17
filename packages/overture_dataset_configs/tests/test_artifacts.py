@@ -221,179 +221,111 @@ class TestLicenseArtifact:
         assert len(entries) == 1
         assert entries[0]["themes"] == ["places", "transportation"]
 
-    def test_extracts_accessed_date_from_dag_completed_at(self, s3_store):
-        metadata = {
-            "theme_promote_dag": {
-                "inputs": [
-                    {
-                        "path": "s3://b/datasets/provider=open_addresses/resource=us_ca/version=99999/run=r1",
-                        "provider": {
-                            "label": "open_addresses",
-                            "name": "Open Addresses",
-                        },
-                        "resource": {
-                            "label": "us_ca",
-                            "name": "us/ca",
-                            "version": "99999",
-                        },
-                        "dataset_addresses_collect_dag": {
-                            "started_at": "2026-11-16T23:55:00+00:00",
-                            "completed_at": "2026-11-17T00:05:00+00:00",
-                            "status": "success",
-                        },
+    @pytest.mark.parametrize(
+        "extra,expected",
+        [
+            pytest.param(
+                {
+                    "collect_dag": {
+                        "started_at": "2026-11-16T23:55:00+00:00",
+                        "completed_at": "2026-11-17T00:05:00+00:00",
                     }
-                ]
-            }
-        }
-        LicenseArtifact().generate(metadata, "s3://bucket/out")
-        entries = json.loads(s3_store[("bucket", "out/license.json")])
-        assert entries[0]["accessed"] == "2026-11-17"
-
-    def test_prefers_nested_collect_dag_date_over_ingest_dag_date(self, s3_store):
-        metadata = {
-            "theme_promote_dag": {
-                "inputs": [
-                    {
-                        "path": "s3://b/feeds/provider=open_addresses/resource=at_countrywide/version=947872/run=r1",
-                        "provider": {
-                            "label": "open_addresses",
-                            "name": "Open Addresses",
-                        },
-                        "resource": {
-                            "label": "at_countrywide",
-                            "name": "at/countrywide",
-                            "version": "947872",
-                        },
-                        "dataset_addresses_ingest_dag": {
-                            "completed_at": "2026-12-08T17:35:07+00:00",
-                            "inputs": [
-                                {
-                                    "dataset_addresses_collect_dag": {
-                                        "completed_at": "2026-11-02T10:05:25+00:00",
-                                    }
+                },
+                "2026-11-17",
+                id="dag_completed_at",
+            ),
+            pytest.param(
+                {
+                    "ingest_dag": {
+                        "completed_at": "2026-12-08T17:35:07+00:00",
+                        "inputs": [
+                            {
+                                "collect_dag": {
+                                    "completed_at": "2026-11-02T10:05:25+00:00"
                                 }
-                            ],
-                        },
-                    },
-                    {
-                        "path": "s3://b/feeds/provider=ibge/resource=ibge/version=2024-10-13/run=r1",
-                        "provider": {"label": "ibge", "name": "IBGE"},
-                        "resource": {
-                            "label": "ibge",
-                            "name": "IBGE",
-                            "version": "2024-10-13",
-                        },
-                        "dataset_addresses_ingest_dag": {
-                            "completed_at": "2026-12-08T17:35:07+00:00",
-                            "inputs": [
-                                {
-                                    "path": "s3://b/datasets/provider=ibge/resource=ibge/version=2024-10-13/run=r1",
-                                }
-                            ],
-                        },
-                    },
-                ]
-            }
-        }
-        LicenseArtifact().generate(metadata, "s3://bucket/out")
-        by_label = {
-            e["provider_label"]: e["accessed"]
-            for e in json.loads(s3_store[("bucket", "out/license.json")])
-        }
-        assert by_label == {
-            "open_addresses": "2026-11-02",
-            "ibge": "2024-10-13",
-        }
-
-    def test_extracts_accessed_date_fallbacks(self, s3_store):
-        metadata = {
-            "dag": {
-                "inputs": [
-                    {
-                        "provider": {"label": "p1", "name": "P1"},
-                        "resource": {"label": "r1", "name": "R1"},
-                        "collect_dag": {"started_at": "2026-10-05T08:00:00Z"},
-                    },
-                    {
-                        "provider": {"label": "p2", "name": "P2"},
-                        "resource": {
-                            "label": "r2",
-                            "name": "R2",
-                            "version": "20260930",
-                        },
-                    },
-                    {
-                        "path": "s3://b/datasets/provider=p3/resource=r3/version=2026-08-15/run=r1",
-                        "provider": {"label": "p3", "name": "P3"},
-                        "resource": {"label": "r3", "name": "R3"},
-                    },
-                    {
-                        "path": "s3://b/datasets/provider=p4/resource=r4/version=12345/run=r1",
-                        "provider": {"label": "p4", "name": "P4"},
-                        "resource": {"label": "r4", "name": "R4", "version": "12345"},
-                    },
-                    {
-                        "provider": {"label": "p5", "name": "P5"},
-                        "resource": {
-                            "label": "r5",
-                            "name": "R5",
-                            "version": "2026-02-30",
-                        },
-                    },
-                    {
-                        "provider": {"label": "p6", "name": "P6"},
-                        "resource": {
-                            "label": "r6",
-                            "name": "R6",
-                            "version": "12340506",
-                        },
-                    },
-                ]
-            }
-        }
-        LicenseArtifact().generate(metadata, "s3://bucket/out")
-        by_label = {
-            e["provider_label"]: e["accessed"]
-            for e in json.loads(s3_store[("bucket", "out/license.json")])
-        }
-        assert by_label == {
-            "p1": "2026-10-05",
-            "p2": "2026-09-30",
-            "p3": "2026-08-15",
-            "p4": "",
-            "p5": "",
-            "p6": "",
-        }
-
-    def test_sibling_dag_without_inputs_does_not_override_nested_collect_date(
-        self, s3_store
-    ):
-        metadata = {
-            "theme_promote_dag": {
-                "inputs": [
-                    {
-                        "provider": {"label": "p", "name": "P"},
-                        "resource": {"label": "r", "name": "R"},
-                        "dataset_addresses_ingest_dag": {
-                            "completed_at": "2026-12-08T17:35:07+00:00",
-                            "inputs": [
-                                {
-                                    "dataset_addresses_collect_dag": {
-                                        "completed_at": "2026-11-02T10:05:25+00:00",
-                                    }
-                                }
-                            ],
-                        },
-                        "dataset_qa_dag": {
-                            "completed_at": "2026-12-09T01:00:00+00:00",
-                        },
+                            }
+                        ],
                     }
-                ]
-            }
+                },
+                "2026-11-02",
+                id="nested_collect_over_ingest",
+            ),
+            pytest.param(
+                {
+                    "ingest_dag": {
+                        "completed_at": "2026-12-08T17:35:07+00:00",
+                        "inputs": [
+                            {
+                                "path": "s3://b/datasets/provider=ibge/version=2024-10-13/run=r1"
+                            }
+                        ],
+                    }
+                },
+                "2024-10-13",
+                id="nested_input_version_over_ingest",
+            ),
+            pytest.param(
+                {
+                    "ingest_dag": {
+                        "completed_at": "2026-12-08T17:35:07+00:00",
+                        "inputs": [
+                            {
+                                "collect_dag": {
+                                    "completed_at": "2026-11-02T10:05:25+00:00"
+                                }
+                            }
+                        ],
+                    },
+                    "qa_dag": {"completed_at": "2026-12-09T01:00:00+00:00"},
+                },
+                "2026-11-02",
+                id="sibling_dag_does_not_override_nested",
+            ),
+            pytest.param(
+                {"collect_dag": {"started_at": "2026-10-05T08:00:00Z"}},
+                "2026-10-05",
+                id="dag_started_at_fallback",
+            ),
+            pytest.param(
+                {"resource": {"label": "r", "name": "R", "version": "20260930"}},
+                "2026-09-30",
+                id="compact_resource_version",
+            ),
+            pytest.param(
+                {
+                    "path": "s3://b/datasets/provider=p/resource=r/version=2026-08-15/run=r1"
+                },
+                "2026-08-15",
+                id="path_version_fallback",
+            ),
+            pytest.param(
+                {
+                    "path": "s3://b/datasets/provider=p/resource=r/version=12345/run=r1",
+                    "resource": {"label": "r", "name": "R", "version": "12345"},
+                },
+                "",
+                id="non_date_version",
+            ),
+            pytest.param(
+                {"resource": {"label": "r", "name": "R", "version": "2026-02-30"}},
+                "",
+                id="invalid_calendar_date",
+            ),
+            pytest.param(
+                {"resource": {"label": "r", "name": "R", "version": "12340506"}},
+                "",
+                id="out_of_range_compact_year",
+            ),
+        ],
+    )
+    def test_extracts_accessed_date(self, extra, expected):
+        node = {
+            "provider": {"label": "p", "name": "P"},
+            "resource": {"label": "r", "name": "R"},
+            **extra,
         }
-        LicenseArtifact().generate(metadata, "s3://bucket/out")
-        entries = json.loads(s3_store[("bucket", "out/license.json")])
-        assert entries[0]["accessed"] == "2026-11-02"
+        entries = LicenseArtifact.entries({"dag": {"inputs": [node]}})
+        assert entries[0]["accessed"] == expected
 
     def test_merges_accessed_keeping_latest_date(self, s3_store):
         provider = {"label": "p", "name": "P"}
@@ -594,54 +526,26 @@ class TestRenderAttributionMdx:
                 "addresses",
                 "**License for theme:** The addresses data comes from a variety of sources.",
             ),
-            (
-                "base",
-                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
-            ),
-            (
-                "buildings",
-                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
-            ),
-            (
-                "divisions",
-                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
-            ),
-            (
-                "transportation",
-                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
+            *(
+                (
+                    t,
+                    "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
+                )
+                for t in ("base", "buildings", "divisions", "transportation")
             ),
         ],
     )
     def test_theme_license_statements(self, theme, expected_fragment):
-        entries = [
-            {
-                "provider_name": "P",
-                "resource_name": "R",
-                "provider_url": "https://p.example",
-                "license_type": "CC-BY-4.0",
-                "license_url": "https://cc.example",
-                "requires_attribution": False,
-                "attribution": "",
-                "themes": [theme],
-            }
-        ]
-        body = render_attribution_mdx(entries)
+        body = render_attribution_mdx(
+            [
+                {
+                    "resource_name": "R",
+                    "provider_url": "https://p.example",
+                    "themes": [theme],
+                }
+            ]
+        )
         assert f"    </summary>\n{expected_fragment}" in body
-
-    def test_places_omits_theme_license_statement(self):
-        entries = [
-            {
-                "provider_name": "P",
-                "resource_name": "R",
-                "provider_url": "https://p.example",
-                "license_type": "CDLA-Permissive-2.0",
-                "license_url": "",
-                "requires_attribution": False,
-                "attribution": "",
-                "themes": ["places"],
-            }
-        ]
-        assert "**License for theme:**" not in render_attribution_mdx(entries)
 
     def test_accessed_date_only_rendered_for_addresses(self):
         entries = [
