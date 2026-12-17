@@ -226,7 +226,9 @@ def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
         )
         bullets = "\n".join(unique)
         theme_license = THEME_LICENSES.get(theme)
-        body_content = f"{theme_license}\n{bullets}" if theme_license else bullets
+        body_content = (
+            f"{theme_license}\n{bullets}" if theme_license is not None else bullets
+        )
         sections.append(
             "<details>\n"
             "    <summary>\n"

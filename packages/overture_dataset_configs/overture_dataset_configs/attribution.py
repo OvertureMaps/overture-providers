@@ -28,7 +28,11 @@ def _resolve_url(url: Any) -> str:
     """Return a URL pair's ``primary`` URL, falling back to ``archive``."""
     if not isinstance(url, Mapping):
         return ""
-    return url.get("primary") or url.get("archive") or ""
+    for key in ("primary", "archive"):
+        value = url.get(key)
+        if isinstance(value, str) and value:
+            return value
+    return ""
 
 
 def license_entry(provider: dict[str, Any], resource: dict[str, Any]) -> dict[str, Any]:
