@@ -172,6 +172,28 @@ class TestRenderBullet:
             == "- [R](https://p.example/). Available under CC0-1.0."
         )
 
+    @pytest.mark.parametrize(
+        "provider_label,expected_distributor",
+        [
+            ("open_addresses", "OpenAddresses"),
+            ("ibge", "AddressForAll"),
+        ],
+    )
+    def test_renders_distributor_before_accessed(
+        self, provider_label, expected_distributor
+    ):
+        entry = {
+            "provider_label": provider_label,
+            "data_location": "https://data.example/",
+            "resource_name": "R",
+            "license_type": "CC0-1.0",
+            "accessed": "2026-11-17",
+        }
+        assert render_attribution_bullet(entry, include_accessed=True) == (
+            "- [R](https://data.example/). Available under CC0-1.0."
+            f" Distributed by {expected_distributor}. Accessed: 2026-11-17."
+        )
+
 
 class TestRenderMarkdown:
     def test_empty(self):

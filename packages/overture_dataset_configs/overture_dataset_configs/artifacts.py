@@ -72,25 +72,8 @@ def _parse_date(value: Any) -> str:
         return ""
 
 
-def _extract_accessed_date(node: dict[str, Any]) -> str:
-    """Extract a ``YYYY-MM-DD`` collection date from a matched metadata node.
-
-    Prefers ``completed_at`` / ``started_at`` on nested DAG sections (e.g.
-    collection DAG metadata), then falls back to a date-shaped ``version`` on
-    ``resource`` or ``path``.
-    """
-    dag_dates: list[str] = []
-    for key, value in node.items():
-        if key in {"provider", "resource"} or not isinstance(value, Mapping):
-            continue
-        date = _parse_date(value.get("completed_at")) or _parse_date(
-            value.get("started_at")
-        )
-        if date:
-            dag_dates.append(date)
-    if dag_dates:
-        return max(dag_dates)
-
+def _version_date(node: Mapping[str, Any]) -> str:
+    """Extract a ``YYYY-MM-DD`` date from *node*'s ``resource.version`` or ``path``."""
     resource = node.get("resource")
     if isinstance(resource, Mapping):
         date = _parse_date(resource.get("version"))
@@ -103,6 +86,54 @@ def _extract_accessed_date(node: dict[str, Any]) -> str:
         if match:
             return _parse_date(match.group(1))
     return ""
+
+
+def _leaf_dag_dates(node: Mapping[str, Any]) -> list[str]:
+    """Return ``YYYY-MM-DD`` dates from the deepest DAG sections under *node*.
+
+    When *node* is an ingest bundle whose ``inputs`` contain a collect bundle,
+    descending into ``inputs`` yields the collection date rather than the later
+    ingest date.
+    """
+    dates: list[str] = []
+    for key, value in node.items():
+        if key in {"provider", "resource"} or not isinstance(value, Mapping):
+            continue
+        child_dates: list[str] = []
+        inputs = value.get("inputs")
+        if isinstance(inputs, list):
+            for item in inputs:
+                if not isinstance(item, Mapping):
+                    continue
+                item_dates = _leaf_dag_dates(item)
+                if item_dates:
+                    child_dates.extend(item_dates)
+                else:
+                    ver_date = _version_date(item)
+                    if ver_date:
+                        child_dates.append(ver_date)
+        if child_dates:
+            dates.extend(child_dates)
+        else:
+            date = _parse_date(value.get("completed_at")) or _parse_date(
+                value.get("started_at")
+            )
+            if date:
+                dates.append(date)
+    return dates
+
+
+def _extract_accessed_date(node: dict[str, Any]) -> str:
+    """Extract a ``YYYY-MM-DD`` collection date from a matched metadata node.
+
+    Descends into nested DAG ``inputs`` to prefer the leaf collection DAG's
+    ``completed_at`` / ``started_at`` over an outer ingest DAG's timestamp,
+    falling back to a date-shaped ``version`` on ``resource`` or ``path``.
+    """
+    dag_dates = _leaf_dag_dates(node)
+    if dag_dates:
+        return max(dag_dates)
+    return _version_date(node)
 
 
 def _accumulate_themes(node: dict[str, Any], themes: frozenset[str]) -> frozenset[str]:

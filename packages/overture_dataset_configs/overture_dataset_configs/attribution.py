@@ -10,9 +10,18 @@ from __future__ import annotations
 
 import re
 from collections.abc import Mapping
+from types import MappingProxyType
 from typing import Any
 
 from overture_dataset_configs.schema import DatasetFile
+
+# Address providers that need "Distributed by <provider>"
+_DISTRIBUTORS: Mapping[str, str] = MappingProxyType(
+    {
+        "open_addresses": "OpenAddresses",
+        "ibge": "AddressForAll",
+    }
+)
 
 
 def _resolve_url(url: Any) -> str:
@@ -112,8 +121,10 @@ def render_attribution_bullet(
     else:
         license_part = ""
     notice_part = f" {license_notice}" if license_notice else ""
+    distributor = _DISTRIBUTORS.get(entry.get("provider_label") or "", "")
+    distributor_part = f" Distributed by {distributor}." if distributor else ""
     accessed_part = f" Accessed: {accessed}." if include_accessed and accessed else ""
-    return f"- {name_part}.{license_part}{notice_part}{accessed_part}"
+    return f"- {name_part}.{license_part}{notice_part}{distributor_part}{accessed_part}"
 
 
 def _sorted(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:

@@ -249,6 +249,62 @@ class TestLicenseArtifact:
         entries = json.loads(s3_store[("bucket", "out/license.json")])
         assert entries[0]["accessed"] == "2026-11-17"
 
+    def test_prefers_nested_collect_dag_date_over_ingest_dag_date(self, s3_store):
+        metadata = {
+            "theme_promote_dag": {
+                "inputs": [
+                    {
+                        "path": "s3://b/feeds/provider=open_addresses/resource=at_countrywide/version=947872/run=r1",
+                        "provider": {
+                            "label": "open_addresses",
+                            "name": "Open Addresses",
+                        },
+                        "resource": {
+                            "label": "at_countrywide",
+                            "name": "at/countrywide",
+                            "version": "947872",
+                        },
+                        "dataset_addresses_ingest_dag": {
+                            "completed_at": "2026-12-08T17:35:07+00:00",
+                            "inputs": [
+                                {
+                                    "dataset_addresses_collect_dag": {
+                                        "completed_at": "2026-11-02T10:05:25+00:00",
+                                    }
+                                }
+                            ],
+                        },
+                    },
+                    {
+                        "path": "s3://b/feeds/provider=ibge/resource=ibge/version=2024-10-13/run=r1",
+                        "provider": {"label": "ibge", "name": "IBGE"},
+                        "resource": {
+                            "label": "ibge",
+                            "name": "IBGE",
+                            "version": "2024-10-13",
+                        },
+                        "dataset_addresses_ingest_dag": {
+                            "completed_at": "2026-12-08T17:35:07+00:00",
+                            "inputs": [
+                                {
+                                    "path": "s3://b/datasets/provider=ibge/resource=ibge/version=2024-10-13/run=r1",
+                                }
+                            ],
+                        },
+                    },
+                ]
+            }
+        }
+        LicenseArtifact().generate(metadata, "s3://bucket/out")
+        by_label = {
+            e["provider_label"]: e["accessed"]
+            for e in json.loads(s3_store[("bucket", "out/license.json")])
+        }
+        assert by_label == {
+            "open_addresses": "2026-11-02",
+            "ibge": "2024-10-13",
+        }
+
     def test_extracts_accessed_date_fallbacks(self, s3_store):
         metadata = {
             "dag": {
