@@ -106,11 +106,7 @@ def entries_from_file(
 
 def _display_name(entry: dict[str, Any]) -> str:
     attribution = entry.get("attribution")
-    if (
-        entry.get("requires_attribution")
-        and isinstance(attribution, str)
-        and attribution
-    ):
+    if isinstance(attribution, str) and attribution:
         return attribution
     name = entry.get("resource_name")
     return name if isinstance(name, str) else ""
