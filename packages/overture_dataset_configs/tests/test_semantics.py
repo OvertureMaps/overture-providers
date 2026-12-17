@@ -20,6 +20,7 @@ ATTRIBUTION_REQUIRED = {
     "Apache-2.0": True,
     "etalab-2.0": True,
     "DL-DE-BY-2.0": True,
+    "OGDL-Taiwan-1.0": True,
     "CC0-1.0": False,
     "PDDL-1.0": False,
     "DL-DE-ZERO-2.0": False,
