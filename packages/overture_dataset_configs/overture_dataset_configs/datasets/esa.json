@@ -31,7 +31,7 @@
                     "type": "CC-BY-4.0",
                     "requires_attribution": true,
                     "text": "The ESA WorldCover product is provided free of charge, without restriction of use. For the full license information see the Creative Commons Attribution 4.0 International License.",
-                    "attribution": "© ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium. Available under [CC BY 4.0 DEED](https://creativecommons.org/licenses/by/4.0/)"
+                    "attribution": "© ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium"
                 },
                 "coverage": {
                     "areas": [

@@ -34,9 +34,10 @@
             "archive": "https://web.archive.org/web/20261105174831/https://gatt.lmi.is/geonetwork/srv/ice/catalog.search#/metadata/%7BA879D973-CA98-49D7-AA50-7BC35047E461%7D"
           },
           "type": "LicenseRef-Proprietary",
+          "name": "Guidelines regarding the reuse of public information",
           "requires_attribution": true,
           "text": "User must: state the origin of the information and it is recommended that it be done in the manner requested by the right holder of the information.",
-          "attribution": "Húsnæðis-, mannvirkja- og skipulagsstofnun"
+          "attribution": "Byggir á upplýsingum frá Húsnæðis-, mannvirkja- og skipulagsstofnun"
         },
         "coverage": {
           "areas": [

@@ -34,6 +34,7 @@
             "archive": "https://web.archive.org/web/2025/https://www.census.gov/data/developers/about/terms-of-service.html"
           },
           "type": "LicenseRef-Public-Domain-US",
+          "name": "U.S. public domain",
           "requires_attribution": false,
           "text": "TIGER/Line Shapefiles are extracts of selected geographic and cartographic information from the Census Bureau's Master Address File / Topologically Integrated Geographic Encoding and Referencing (MAF/TIGER) system.",
           "attribution": "N/A"

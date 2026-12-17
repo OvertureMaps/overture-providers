@@ -30,12 +30,13 @@
                 },
                 "license": {
                     "url": {
-                        "primary": "https://opensource.foursquare.com/places-notice-txt/",
-                        "archive": "https://web.archive.org/web/20251118012312/https://opensource.foursquare.com/places-notice-txt/"
+                        "primary": "https://www.apache.org/licenses/LICENSE-2.0",
+                        "archive": "https://web.archive.org/web/20261216181530/https://www.apache.org/licenses/LICENSE-2.0"
                     },
                     "type": "Apache-2.0",
                     "requires_attribution": true,
-                    "text": "Copyright 2024 Foursquare Labs, Inc. All rights reserved. Available under Apache 2.0. Foursquare data was transformed to the Overture schema. Changed: 2026-03-18. [NOTICE.txt](https://opensource.foursquare.com/places-notice-txt/).",
+                    "text": "Copyright 2026 Foursquare Labs, Inc. All rights reserved. Available under Apache 2.0. Foursquare data was transformed to the Overture schema. Changed: 2026-03-18. [NOTICE.txt](https://opensource.foursquare.com/places-notice-txt/).",
+                    "notice": "Copyright 2026 Foursquare Labs, Inc. All rights reserved. Foursquare data was transformed to the Overture schema. Changed: 2026-03-18. [NOTICE.txt](https://opensource.foursquare.com/places-notice-txt/).",
                     "attribution": "Foursquare OS Places"
                 },
                 "coverage": {
