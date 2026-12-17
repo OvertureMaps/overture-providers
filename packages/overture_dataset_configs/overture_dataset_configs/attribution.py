@@ -66,6 +66,11 @@ def license_entry(provider: dict[str, Any], resource: dict[str, Any]) -> dict[st
         "attribution": license_data.get("attribution", ""),
         "coverage_description": coverage.get("description", ""),
         "coverage_areas": [a.get("iso_3166_1", "") for a in coverage.get("areas", [])],
+        "coverage_subdivisions": [
+            a["iso_3166_2"]
+            for a in coverage.get("areas", [])
+            if isinstance(a.get("iso_3166_2"), str) and a["iso_3166_2"]
+        ],
     }
 
 
@@ -112,7 +117,7 @@ def _display_name(entry: dict[str, Any]) -> str:
 
 
 def render_attribution_bullet(
-    entry: dict[str, Any], *, include_accessed: bool = False
+    entry: dict[str, Any], *, include_accessed: bool = False, prefix: str = ""
 ) -> str:
     """One Markdown bullet: ``- [name](url). Available under [license](license_url).``"""
     name = _display_name(entry)
@@ -138,7 +143,10 @@ def render_attribution_bullet(
     distributor = _DISTRIBUTORS.get(entry.get("provider_label") or "", "")
     distributor_part = f" Distributed by {distributor}." if distributor else ""
     accessed_part = f" Accessed: {accessed}." if include_accessed and accessed else ""
-    return f"- {name_part}.{license_part}{notice_part}{distributor_part}{accessed_part}"
+    return (
+        f"- {prefix}{name_part}.{license_part}"
+        f"{notice_part}{distributor_part}{accessed_part}"
+    )
 
 
 def _sorted(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
