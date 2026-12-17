@@ -41,6 +41,10 @@ def license_entry(provider: dict[str, Any], resource: dict[str, Any]) -> dict[st
     Both arguments follow the dataset file shape (see ``schema.DatasetFile``);
     missing optional sections degrade to empty strings / lists rather than raising.
     A license ``type`` of ``None`` is kept as ``None``, as the pipeline artifact has always emitted it.
+
+    ``license_notice`` holds optional inline notice text (``license.notice``)
+    appended to each rendered bullet, distinct from ``notice`` added by
+    ``entries_from_file`` from ``license.text`` for the ``## Notices`` section.
     """
     collection = resource.get("collection") or {}
     license_data = collection.get("license") or {}

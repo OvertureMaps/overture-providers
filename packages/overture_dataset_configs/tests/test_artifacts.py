@@ -340,6 +340,14 @@ class TestLicenseArtifact:
                             "version": "2026-02-30",
                         },
                     },
+                    {
+                        "provider": {"label": "p6", "name": "P6"},
+                        "resource": {
+                            "label": "r6",
+                            "name": "R6",
+                            "version": "12340506",
+                        },
+                    },
                 ]
             }
         }
@@ -354,7 +362,38 @@ class TestLicenseArtifact:
             "p3": "2026-08-15",
             "p4": "",
             "p5": "",
+            "p6": "",
         }
+
+    def test_sibling_dag_without_inputs_does_not_override_nested_collect_date(
+        self, s3_store
+    ):
+        metadata = {
+            "theme_promote_dag": {
+                "inputs": [
+                    {
+                        "provider": {"label": "p", "name": "P"},
+                        "resource": {"label": "r", "name": "R"},
+                        "dataset_addresses_ingest_dag": {
+                            "completed_at": "2026-12-08T17:35:07+00:00",
+                            "inputs": [
+                                {
+                                    "dataset_addresses_collect_dag": {
+                                        "completed_at": "2026-11-02T10:05:25+00:00",
+                                    }
+                                }
+                            ],
+                        },
+                        "dataset_qa_dag": {
+                            "completed_at": "2026-12-09T01:00:00+00:00",
+                        },
+                    }
+                ]
+            }
+        }
+        LicenseArtifact().generate(metadata, "s3://bucket/out")
+        entries = json.loads(s3_store[("bucket", "out/license.json")])
+        assert entries[0]["accessed"] == "2026-11-02"
 
     def test_merges_accessed_keeping_latest_date(self, s3_store):
         provider = {"label": "p", "name": "P"}
@@ -690,8 +729,9 @@ class TestAttributionArtifact:
         assert ("bucket", "out/attribution.mdx") not in s3_store
 
 
-# Recorded from overture-core 1.15.3 for SAMPLE_METADATA with a ``theme=buildings``
-# path on ``theme_assemble_dag`` (OvertureMaps/overture-core#168).
+# Expected outputs for SAMPLE_METADATA with a ``theme=buildings`` path on
+# ``theme_assemble_dag`` (originally ported from overture-core 1.15.3 /
+# OvertureMaps/overture-core#168 and updated as the artifact format evolves).
 EXPECTED_LICENSE = [
     {
         "provider_name": "Esri",

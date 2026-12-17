@@ -66,6 +66,8 @@ def _parse_date(value: Any) -> str:
     if not match:
         return ""
     year, month, day = (int(part) for part in match.groups())
+    if not (1970 <= year <= 2100):
+        return ""
     try:
         return datetime.date(year, month, day).isoformat()
     except ValueError:
@@ -93,9 +95,10 @@ def _leaf_dag_dates(node: Mapping[str, Any]) -> list[str]:
 
     When *node* is an ingest bundle whose ``inputs`` contain a collect bundle,
     descending into ``inputs`` yields the collection date rather than the later
-    ingest date.
+    ingest date (or a later sibling DAG sharing the same bundle directory).
     """
-    dates: list[str] = []
+    nested_dates: list[str] = []
+    self_dates: list[str] = []
     for key, value in node.items():
         if key in {"provider", "resource"} or not isinstance(value, Mapping):
             continue
@@ -113,14 +116,14 @@ def _leaf_dag_dates(node: Mapping[str, Any]) -> list[str]:
                     if ver_date:
                         child_dates.append(ver_date)
         if child_dates:
-            dates.extend(child_dates)
+            nested_dates.extend(child_dates)
         else:
             date = _parse_date(value.get("completed_at")) or _parse_date(
                 value.get("started_at")
             )
             if date:
-                dates.append(date)
-    return dates
+                self_dates.append(date)
+    return nested_dates or self_dates
 
 
 def _extract_accessed_date(node: dict[str, Any]) -> str:

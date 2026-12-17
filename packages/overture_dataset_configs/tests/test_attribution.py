@@ -236,6 +236,28 @@ class TestRenderText:
         assert "Coverage:" in out
         assert "  Provider: No License Co\n" in out
 
+    def test_prefers_license_name_over_license_type(self):
+        entries = [
+            {
+                "provider_name": "City of Vancouver",
+                "provider_label": "vancouver",
+                "provider_url": "https://opendata.vancouver.ca/",
+                "resource_name": "Vancouver Addresses",
+                "resource_label": "vancouver",
+                "license_type": "LicenseRef-Proprietary",
+                "license_name": "Open Government Licence – Vancouver",
+                "license_url": "https://opendata.vancouver.ca/license",
+                "requires_attribution": False,
+                "attribution": "",
+            }
+        ]
+        out = render_text(entries)
+        assert (
+            "  License:  Open Government Licence – Vancouver <https://opendata.vancouver.ca/license>\n"
+            in out
+        )
+        assert "LicenseRef-Proprietary" not in out
+
 
 class TestNoticesAndLicenseTexts:
     @pytest.fixture()
