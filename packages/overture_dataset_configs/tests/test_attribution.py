@@ -253,6 +253,19 @@ class TestRenderBullet:
             " Available under [LicenseRef-Proprietary](https://example.com/license)."
         )
 
+    def test_uses_attribution_even_when_not_required(self):
+        entry = {
+            "data_location": "https://data.acgov.org/",
+            "resource_name": "us/ca/alameda",
+            "requires_attribution": False,
+            "attribution": "Alameda County, CA",
+            "license_type": "CC0-1.0",
+        }
+        assert (
+            render_attribution_bullet(entry)
+            == "- [Alameda County, CA](https://data.acgov.org/). Available under CC0-1.0."
+        )
+
     def test_renders_prefix_before_name(self):
         entry = {
             "data_location": "https://data.example/",
