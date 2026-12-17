@@ -18,6 +18,7 @@ from collections.abc import Mapping
 from types import MappingProxyType
 from typing import Any
 
+import pycountry
 from typing_extensions import override
 
 from overture_core.artifacts import (
@@ -204,6 +205,134 @@ class LicenseArtifact(MetadataArtifact):
         return entry
 
 
+def _country_name(code: str) -> str:
+    """Resolve an ISO 3166-1 alpha-2 code to its display name, falling back to *code*."""
+    country = pycountry.countries.get(alpha_2=code)
+    if country is None:
+        return code
+    return str(getattr(country, "common_name", None) or country.name)
+
+
+def _subdivision_name(code: str) -> str:
+    """Resolve an ISO 3166-2 code to its display name, falling back to *code*."""
+    subdivision = pycountry.subdivisions.get(code=code)
+    if subdivision is None:
+        return code
+    return str(subdivision.name)
+
+
+def _unique_bullets(
+    entries: list[dict[str, Any]], *, include_accessed: bool = False
+) -> list[str]:
+    return list(
+        dict.fromkeys(
+            render_attribution_bullet(e, include_accessed=include_accessed)
+            for e in sorted(entries, key=lambda e: e["resource_name"])
+        )
+    )
+
+
+def _render_us_section(entries: list[dict[str, Any]]) -> str:
+    """Render ``#### United States`` with national bullets and ``##### State`` subsections."""
+    national: list[dict[str, Any]] = []
+    by_state: dict[str, list[dict[str, Any]]] = {}
+    for entry in entries:
+        states = list(
+            dict.fromkeys(
+                s
+                for s in (entry.get("coverage_subdivisions") or [])
+                if isinstance(s, str) and s.startswith("US-")
+            )
+        )
+        if not states:
+            national.append(entry)
+        else:
+            for state in states:
+                by_state.setdefault(state, []).append(entry)
+
+    blocks: list[str] = []
+    header_lines = [f"#### {_country_name('US')}"]
+    if national:
+        header_lines.extend(_unique_bullets(national, include_accessed=True))
+    blocks.append("\n".join(header_lines))
+
+    for state in sorted(by_state, key=lambda s: _subdivision_name(s).lower()):
+        bullets = _unique_bullets(by_state[state], include_accessed=True)
+        blocks.append("\n".join([f"##### {_subdivision_name(state)}", *bullets]))
+
+    return "\n\n".join(blocks)
+
+
+def _render_country_section(code: str, entries: list[dict[str, Any]]) -> str:
+    """Render a non-US ``#### <Country>`` block.
+
+    When a country has multiple distinct sources, entries tied to a single
+    ISO 3166-2 subdivision whose base bullet (ignoring ``Accessed:``) is unique
+    within the country are prefixed with ``<Subdivision> data from ``. Shared
+    national sources split across regional files (e.g. France, Japan, Brazil)
+    stay unprefixed so they collapse cleanly.
+    """
+    base_by_idx = [render_attribution_bullet(e) for e in entries]
+    base_counts: dict[str, int] = {}
+    for base in base_by_idx:
+        base_counts[base] = base_counts.get(base, 0) + 1
+
+    if len(base_counts) <= 1:
+        bullets = _unique_bullets(entries, include_accessed=True)
+        return "\n".join([f"#### {_country_name(code)}", *bullets])
+
+    prefix_prefix = f"{code}-"
+    decorated: list[tuple[bool, str, str, str]] = []
+    for entry, base in zip(entries, base_by_idx, strict=True):
+        subs = list(
+            dict.fromkeys(
+                s
+                for s in (entry.get("coverage_subdivisions") or [])
+                if isinstance(s, str) and s.startswith(prefix_prefix)
+            )
+        )
+        sub_name = (
+            _subdivision_name(subs[0])
+            if len(subs) == 1 and base_counts[base] == 1
+            else ""
+        )
+        prefix = f"{sub_name} data from " if sub_name else ""
+        bullet = render_attribution_bullet(entry, include_accessed=True, prefix=prefix)
+        decorated.append(
+            (bool(sub_name), sub_name.lower(), entry["resource_name"].lower(), bullet)
+        )
+    decorated.sort(key=lambda item: item[:3])
+    bullets = list(dict.fromkeys(item[3] for item in decorated))
+    return "\n".join([f"#### {_country_name(code)}", *bullets])
+
+
+def _render_addresses_body(entries: list[dict[str, Any]]) -> str:
+    """Render the Addresses section grouped by ``#### Country`` and US ``##### State``."""
+    unscoped: list[dict[str, Any]] = []
+    by_country: dict[str, list[dict[str, Any]]] = {}
+    for entry in entries:
+        countries = [
+            c
+            for c in dict.fromkeys(entry.get("coverage_areas") or [])
+            if isinstance(c, str) and c and c != "GLOBAL"
+        ]
+        if not countries:
+            unscoped.append(entry)
+        else:
+            for code in countries:
+                by_country.setdefault(code, []).append(entry)
+
+    blocks: list[str] = []
+    if unscoped:
+        blocks.append("\n".join(_unique_bullets(unscoped, include_accessed=True)))
+    for code in sorted(by_country, key=lambda c: _country_name(c).lower()):
+        if code == "US":
+            blocks.append(_render_us_section(by_country[code]))
+        else:
+            blocks.append(_render_country_section(code, by_country[code]))
+    return "\n\n".join(blocks)
+
+
 def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
     """Render license entries as the body of an attribution.mdx file.
 
@@ -221,17 +350,20 @@ def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
     sections: list[str] = []
     for theme in sorted(by_theme):
         title = theme.replace("_", " ").title()
-        include_accessed = theme == "addresses"
-        # Distinct resources can render identical bullets; keep one of each.
-        unique = dict.fromkeys(
-            render_attribution_bullet(e, include_accessed=include_accessed)
-            for e in sorted(by_theme[theme], key=lambda e: e["resource_name"])
-        )
-        bullets = "\n".join(unique)
-        theme_license = THEME_LICENSES.get(theme)
-        body_content = (
-            f"{theme_license}\n{bullets}" if theme_license is not None else bullets
-        )
+        if theme == "addresses":
+            content = _render_addresses_body(by_theme[theme])
+            theme_license = THEME_LICENSES.get(theme)
+            body_content = (
+                f"{theme_license}\n\n{content}"
+                if theme_license is not None
+                else content
+            )
+        else:
+            bullets = "\n".join(_unique_bullets(by_theme[theme]))
+            theme_license = THEME_LICENSES.get(theme)
+            body_content = (
+                f"{theme_license}\n{bullets}" if theme_license is not None else bullets
+            )
         sections.append(
             "<details>\n"
             "    <summary>\n"

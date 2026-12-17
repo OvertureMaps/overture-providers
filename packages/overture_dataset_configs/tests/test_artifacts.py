@@ -563,11 +563,138 @@ class TestRenderAttributionMdx:
             }
         ]
         body = render_attribution_mdx(entries)
-        addr_section, bldg_section = body.split("\n\n")
+        addr_section, bldg_section = body.split("</details>\n\n<details>")
         assert "### Addresses" in addr_section
         assert "Accessed: 2026-11-17." in addr_section
         assert "### Buildings" in bldg_section
         assert "Accessed:" not in bldg_section
+
+    def test_addresses_grouped_by_country_and_us_states(self):
+        entries = [
+            {
+                "resource_name": "Global Fallback",
+                "provider_url": "https://g.example",
+                "coverage_areas": ["GLOBAL"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "US NAD",
+                "provider_url": "https://nad.example",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": [],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "CA County",
+                "provider_url": "https://ca.example",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-CA"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Unknown State",
+                "provider_url": "https://zz.example",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-ZZ"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "TW County",
+                "provider_url": "https://tw.example",
+                "coverage_areas": ["TW"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Unknown Country",
+                "provider_url": "https://xx.example",
+                "coverage_areas": ["XX"],
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert "- [Global Fallback](https://g.example)." in body
+        assert "#### Taiwan\n- [TW County](https://tw.example)." in body
+        assert "#### United States\n- [US NAD](https://nad.example)." in body
+        assert "##### California\n- [CA County](https://ca.example)." in body
+        assert "##### US-ZZ\n- [Unknown State](https://zz.example)." in body
+        assert "#### XX\n- [Unknown Country](https://xx.example)." in body
+        # Alphabetical order: Taiwan < United States < XX, and unscoped before countries
+        assert (
+            body.index("[Global Fallback]")
+            < body.index("#### Taiwan")
+            < body.index("#### United States")
+            < body.index("##### California")
+            < body.index("##### US-ZZ")
+            < body.index("#### XX")
+        )
+
+    def test_addresses_non_us_subdivisions_prefixed_only_when_distinct(self):
+        entries = [
+            {
+                "resource_name": "LGL",
+                "provider_url": "https://bw.example",
+                "coverage_areas": ["DE"],
+                "coverage_subdivisions": ["DE-BW"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Geoportal Berlin",
+                "provider_url": "https://be.example",
+                "coverage_areas": ["DE"],
+                "coverage_subdivisions": ["DE-BE"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "StatsCan",
+                "provider_url": "https://ca.example",
+                "coverage_areas": ["CA"],
+                "coverage_subdivisions": [],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Geomatics Yukon",
+                "provider_url": "https://yt.example",
+                "coverage_areas": ["CA"],
+                "coverage_subdivisions": ["CA-YT"],
+                "themes": ["addresses"],
+            },
+            # Shared national source split across FR departments with different dates:
+            # must NOT get department prefixes.
+            {
+                "resource_name": "fr/01",
+                "provider_url": "https://ban.example",
+                "requires_attribution": True,
+                "attribution": "Base Adresse Nationale",
+                "coverage_areas": ["FR"],
+                "coverage_subdivisions": ["FR-01"],
+                "accessed": "2026-11-02",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "fr/02",
+                "provider_url": "https://ban.example",
+                "requires_attribution": True,
+                "attribution": "Base Adresse Nationale",
+                "coverage_areas": ["FR"],
+                "coverage_subdivisions": ["FR-02"],
+                "accessed": "2026-10-26",
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert (
+            "#### Canada\n"
+            "- [StatsCan](https://ca.example).\n"
+            "- Yukon data from [Geomatics Yukon](https://yt.example)."
+        ) in body
+        assert (
+            "#### Germany\n"
+            "- Baden-Württemberg data from [LGL](https://bw.example).\n"
+            "- Berlin data from [Geoportal Berlin](https://be.example)."
+        ) in body
+        assert "Ain data from" not in body
+        assert "Aisne data from" not in body
+        assert "#### France\n- [Base Adresse Nationale](https://ban.example)." in body
 
 
 class TestAttributionArtifact:
@@ -652,6 +779,7 @@ EXPECTED_LICENSE = [
         "attribution": "Esri Community Maps contributors",
         "coverage_description": "Global",
         "coverage_areas": ["GLOBAL"],
+        "coverage_subdivisions": [],
         "accessed": "2026-01-01",
         "themes": ["buildings"],
     },
@@ -670,6 +798,7 @@ EXPECTED_LICENSE = [
         "attribution": "OpenStreetMap contributors",
         "coverage_description": "Global",
         "coverage_areas": ["GLOBAL"],
+        "coverage_subdivisions": [],
         "accessed": "2026-01-01",
         "themes": ["buildings"],
     },

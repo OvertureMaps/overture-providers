@@ -37,6 +37,7 @@ class TestLicenseEntry:
             "attribution": "© Acme Maps contributors",
             "coverage_description": "Global",
             "coverage_areas": ["GLOBAL"],
+            "coverage_subdivisions": [],
             "notice": "",
         }
 
@@ -99,6 +100,26 @@ class TestLicenseEntry:
             entry["license_notice"]
             == "Copyright Example. [NOTICE.txt](https://example.com/n)."
         )
+
+    def test_extracts_coverage_subdivisions(self):
+        entry = license_entry(
+            {"label": "p", "name": "P"},
+            {
+                "label": "r",
+                "name": "R",
+                "collection": {
+                    "coverage": {
+                        "areas": [
+                            {"iso_3166_1": "US", "iso_3166_2": "US-CA"},
+                            {"iso_3166_1": "US"},
+                            {"iso_3166_1": "US", "iso_3166_2": "US-NY"},
+                        ]
+                    }
+                },
+            },
+        )
+        assert entry["coverage_areas"] == ["US", "US", "US"]
+        assert entry["coverage_subdivisions"] == ["US-CA", "US-NY"]
 
 
 class TestEntriesFromFile:
@@ -230,6 +251,17 @@ class TestRenderBullet:
         assert render_attribution_bullet(with_url) == (
             "- [R](https://example.com/)."
             " Available under [LicenseRef-Proprietary](https://example.com/license)."
+        )
+
+    def test_renders_prefix_before_name(self):
+        entry = {
+            "data_location": "https://data.example/",
+            "resource_name": "Geomatics Yukon",
+            "license_type": "CC-BY-4.0",
+        }
+        assert (
+            render_attribution_bullet(entry, prefix="Yukon data from ")
+            == "- Yukon data from [Geomatics Yukon](https://data.example/). Available under CC-BY-4.0."
         )
 
 
