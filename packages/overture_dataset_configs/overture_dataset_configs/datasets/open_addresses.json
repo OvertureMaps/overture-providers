@@ -269,13 +269,13 @@
         },
         "license": {
           "url": {
-            "primary": "https://geoportaal.maaamet.ee/opendata-licence",
-            "archive": "https://web.archive.org/web/2025/https://geoportaal.maaamet.ee/opendata-licence"
+            "primary": "https://andmed.eesti.ee/datasets/eesti-aadressiandmete-susteemi-infosusteem",
+            "archive": "https://web.archive.org/web/2026/https://andmed.eesti.ee/datasets/eesti-aadressiandmete-susteemi-infosusteem"
           },
-          "type": "LicenseRef-Proprietary",
-          "requires_attribution": true,
-          "text": "The licensee receives the rights to use the data free of charge for an unspecified term, for to good purpose in accordance with laws and best practice. The licensee may produce derivatives of data, adapt and combine data with its own (or other) data, products or services, use the data for commercial or non-commercial purposes and redistribute data.",
-          "attribution": "Estonian Land Board 2019-09-10"
+          "type": "CC0-1.0",
+          "requires_attribution": false,
+          "text": "Listed as CC0 1.0 on the Estonian open data portal. ADS data is open data, so there is no license agreement. If you use our data and have a list of data providers, please refer to the Estonian Land and Spatial Development Board as the provider of Estonian address data.",
+          "attribution": "Estonian Land and Spatial Development Board"
         },
         "coverage": {
           "areas": [
