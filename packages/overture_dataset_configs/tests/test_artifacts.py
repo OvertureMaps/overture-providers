@@ -221,6 +221,121 @@ class TestLicenseArtifact:
         assert len(entries) == 1
         assert entries[0]["themes"] == ["places", "transportation"]
 
+    def test_extracts_accessed_date_from_dag_completed_at(self, s3_store):
+        metadata = {
+            "theme_promote_dag": {
+                "inputs": [
+                    {
+                        "path": "s3://b/datasets/provider=open_addresses/resource=us_ca/version=99999/run=r1",
+                        "provider": {
+                            "label": "open_addresses",
+                            "name": "Open Addresses",
+                        },
+                        "resource": {
+                            "label": "us_ca",
+                            "name": "us/ca",
+                            "version": "99999",
+                        },
+                        "dataset_addresses_collect_dag": {
+                            "started_at": "2026-11-16T23:55:00+00:00",
+                            "completed_at": "2026-11-17T00:05:00+00:00",
+                            "status": "success",
+                        },
+                    }
+                ]
+            }
+        }
+        LicenseArtifact().generate(metadata, "s3://bucket/out")
+        entries = json.loads(s3_store[("bucket", "out/license.json")])
+        assert entries[0]["accessed"] == "2026-11-17"
+
+    def test_extracts_accessed_date_fallbacks(self, s3_store):
+        metadata = {
+            "dag": {
+                "inputs": [
+                    {
+                        "provider": {"label": "p1", "name": "P1"},
+                        "resource": {"label": "r1", "name": "R1"},
+                        "collect_dag": {"started_at": "2026-10-05T08:00:00Z"},
+                    },
+                    {
+                        "provider": {"label": "p2", "name": "P2"},
+                        "resource": {
+                            "label": "r2",
+                            "name": "R2",
+                            "version": "20260930",
+                        },
+                    },
+                    {
+                        "path": "s3://b/datasets/provider=p3/resource=r3/version=2026-08-15/run=r1",
+                        "provider": {"label": "p3", "name": "P3"},
+                        "resource": {"label": "r3", "name": "R3"},
+                    },
+                    {
+                        "path": "s3://b/datasets/provider=p4/resource=r4/version=12345/run=r1",
+                        "provider": {"label": "p4", "name": "P4"},
+                        "resource": {"label": "r4", "name": "R4", "version": "12345"},
+                    },
+                    {
+                        "provider": {"label": "p5", "name": "P5"},
+                        "resource": {
+                            "label": "r5",
+                            "name": "R5",
+                            "version": "2026-02-30",
+                        },
+                    },
+                ]
+            }
+        }
+        LicenseArtifact().generate(metadata, "s3://bucket/out")
+        by_label = {
+            e["provider_label"]: e["accessed"]
+            for e in json.loads(s3_store[("bucket", "out/license.json")])
+        }
+        assert by_label == {
+            "p1": "2026-10-05",
+            "p2": "2026-09-30",
+            "p3": "2026-08-15",
+            "p4": "",
+            "p5": "",
+        }
+
+    def test_merges_accessed_keeping_latest_date(self, s3_store):
+        provider = {"label": "p", "name": "P"}
+        resource = {"label": "r", "name": "R"}
+        metadata = {
+            "rc_dag": {
+                "inputs": [
+                    {
+                        "path": "s3://b/theme_promote/theme=addresses/run=r1",
+                        "inner": {
+                            "inputs": [
+                                {
+                                    "provider": provider,
+                                    "resource": {**resource, "version": "20260101"},
+                                }
+                            ]
+                        },
+                    },
+                    {
+                        "path": "s3://b/theme_promote/theme=buildings/run=r1",
+                        "inner": {
+                            "inputs": [
+                                {
+                                    "provider": provider,
+                                    "resource": {**resource, "version": "20260515"},
+                                }
+                            ]
+                        },
+                    },
+                ]
+            }
+        }
+        LicenseArtifact().generate(metadata, "s3://bucket/out")
+        entries = json.loads(s3_store[("bucket", "out/license.json")])
+        assert len(entries) == 1
+        assert entries[0]["accessed"] == "2026-05-15"
+
 
 class TestRenderAttributionMdx:
     def test_groups_entries_by_theme(self):
@@ -312,8 +427,8 @@ class TestRenderAttributionMdx:
         body = render_attribution_mdx(
             [entry("coastlines"), entry("planet"), entry("other", "CC0")]
         )
-        assert body.count("[ODbL]") == 1
-        assert body.count("[CC0]") == 1
+        assert body.count("[ODbL](https://ODbL.example)") == 1
+        assert body.count("[CC0](https://CC0.example)") == 1
 
     def test_falls_back_to_resource_name(self):
         entries = [
@@ -376,6 +491,84 @@ class TestRenderAttributionMdx:
             }
         ]
         assert "### Release Candidate" in render_attribution_mdx(entries)
+
+    @pytest.mark.parametrize(
+        "theme,expected_fragment",
+        [
+            (
+                "addresses",
+                "**License for theme:** The addresses data comes from a variety of sources.",
+            ),
+            (
+                "base",
+                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
+            ),
+            (
+                "buildings",
+                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
+            ),
+            (
+                "divisions",
+                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
+            ),
+            (
+                "transportation",
+                "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)",
+            ),
+        ],
+    )
+    def test_theme_license_statements(self, theme, expected_fragment):
+        entries = [
+            {
+                "provider_name": "P",
+                "resource_name": "R",
+                "provider_url": "https://p.example",
+                "license_type": "CC-BY-4.0",
+                "license_url": "https://cc.example",
+                "requires_attribution": False,
+                "attribution": "",
+                "themes": [theme],
+            }
+        ]
+        body = render_attribution_mdx(entries)
+        assert f"    </summary>\n{expected_fragment}" in body
+
+    def test_places_omits_theme_license_statement(self):
+        entries = [
+            {
+                "provider_name": "P",
+                "resource_name": "R",
+                "provider_url": "https://p.example",
+                "license_type": "CDLA-Permissive-2.0",
+                "license_url": "",
+                "requires_attribution": False,
+                "attribution": "",
+                "themes": ["places"],
+            }
+        ]
+        assert "**License for theme:**" not in render_attribution_mdx(entries)
+
+    def test_accessed_date_only_rendered_for_addresses(self):
+        entries = [
+            {
+                "provider_name": "P",
+                "resource_name": "R",
+                "provider_url": "https://p.example",
+                "data_location": "https://data.example",
+                "license_type": "CC-BY-4.0",
+                "license_url": "https://cc.example",
+                "requires_attribution": False,
+                "attribution": "",
+                "accessed": "2026-11-17",
+                "themes": ["addresses", "buildings"],
+            }
+        ]
+        body = render_attribution_mdx(entries)
+        addr_section, bldg_section = body.split("\n\n")
+        assert "### Addresses" in addr_section
+        assert "Accessed: 2026-11-17." in addr_section
+        assert "### Buildings" in bldg_section
+        assert "Accessed:" not in bldg_section
 
 
 class TestAttributionArtifact:
@@ -448,28 +641,36 @@ EXPECTED_LICENSE = [
         "provider_name": "Esri",
         "provider_label": "esri",
         "provider_url": "https://esri.com",
+        "data_location": "",
         "resource_name": "Esri Community Maps",
         "resource_label": "community_maps_buildings",
         "license_type": "CC-BY-4.0",
+        "license_name": "",
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "license_notice": "",
         "requires_attribution": True,
         "attribution": "Esri Community Maps contributors",
         "coverage_description": "Global",
         "coverage_areas": ["GLOBAL"],
+        "accessed": "2026-01-01",
         "themes": ["buildings"],
     },
     {
         "provider_name": "OpenStreetMap",
         "provider_label": "osm",
         "provider_url": "https://openstreetmap.org",
+        "data_location": "",
         "resource_name": "OSM Buildings",
         "resource_label": "buildings",
         "license_type": "ODbL-1.0",
+        "license_name": "",
         "license_url": "https://opendatacommons.org/licenses/odbl/",
+        "license_notice": "",
         "requires_attribution": True,
         "attribution": "OpenStreetMap contributors",
         "coverage_description": "Global",
         "coverage_areas": ["GLOBAL"],
+        "accessed": "2026-01-01",
         "themes": ["buildings"],
     },
 ]
@@ -479,6 +680,7 @@ EXPECTED_ATTRIBUTION = (
     "    <summary>\n"
     "### Buildings\n"
     "    </summary>\n"
+    "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)\n"
     "- [Esri Community Maps contributors](https://esri.com)."
     " Available under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).\n"
     "- [OpenStreetMap contributors](https://openstreetmap.org)."

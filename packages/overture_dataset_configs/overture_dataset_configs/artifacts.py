@@ -11,8 +11,11 @@ running ``ARTIFACT_REGISTRY``; it is safe to call repeatedly.
 
 from __future__ import annotations
 
+import datetime
 import logging
 import re
+from collections.abc import Mapping
+from types import MappingProxyType
 from typing import Any
 
 from typing_extensions import override
@@ -31,6 +34,75 @@ from overture_dataset_configs.attribution import (
 log = logging.getLogger(__name__)
 
 _THEME_IN_PATH = re.compile(r"(?:^|/)theme=([^/]+)")
+_VERSION_IN_PATH = re.compile(r"(?:^|/)version=([^/]+)")
+_ISO_DATE_PREFIX = re.compile(r"^(\d{4})-(\d{2})-(\d{2})(?:$|[T\s._-])")
+_COMPACT_DATE = re.compile(r"^(\d{4})(\d{2})(\d{2})$")
+
+_ODBL_STATEMENT = (
+    "**License for theme:** [ODbL](https://opendatacommons.org/licenses/odbl/)"
+)
+
+# Theme-level licenses for attribution.mdx
+THEME_LICENSES: Mapping[str, str] = MappingProxyType(
+    {
+        "addresses": (
+            "**License for theme:** The addresses data comes from a variety of"
+            " sources. All carry permissive open licenses. Some have special"
+            " terms or require attribution. These terms are outlined below."
+        ),
+        "base": _ODBL_STATEMENT,
+        "buildings": _ODBL_STATEMENT,
+        "divisions": _ODBL_STATEMENT,
+        "transportation": _ODBL_STATEMENT,
+    }
+)
+
+
+def _parse_date(value: Any) -> str:
+    """Normalize a ``YYYY-MM-DD...`` or ``YYYYMMDD`` string to ``YYYY-MM-DD``."""
+    if not isinstance(value, str) or not value:
+        return ""
+    match = _ISO_DATE_PREFIX.match(value) or _COMPACT_DATE.match(value)
+    if not match:
+        return ""
+    year, month, day = (int(part) for part in match.groups())
+    try:
+        return datetime.date(year, month, day).isoformat()
+    except ValueError:
+        return ""
+
+
+def _extract_accessed_date(node: dict[str, Any]) -> str:
+    """Extract a ``YYYY-MM-DD`` collection date from a matched metadata node.
+
+    Prefers ``completed_at`` / ``started_at`` on nested DAG sections (e.g.
+    collection DAG metadata), then falls back to a date-shaped ``version`` on
+    ``resource`` or ``path``.
+    """
+    dag_dates: list[str] = []
+    for key, value in node.items():
+        if key in {"provider", "resource"} or not isinstance(value, Mapping):
+            continue
+        date = _parse_date(value.get("completed_at")) or _parse_date(
+            value.get("started_at")
+        )
+        if date:
+            dag_dates.append(date)
+    if dag_dates:
+        return max(dag_dates)
+
+    resource = node.get("resource")
+    if isinstance(resource, Mapping):
+        date = _parse_date(resource.get("version"))
+        if date:
+            return date
+
+    path = node.get("path")
+    if isinstance(path, str):
+        match = _VERSION_IN_PATH.search(path)
+        if match:
+            return _parse_date(match.group(1))
+    return ""
 
 
 def _accumulate_themes(node: dict[str, Any], themes: frozenset[str]) -> frozenset[str]:
@@ -87,11 +159,15 @@ class LicenseArtifact(MetadataArtifact):
                 by_key[key] = entry
             else:
                 existing["themes"] = sorted(set(existing["themes"]) | themes)
+                if entry.get("accessed", "") > existing.get("accessed", ""):
+                    existing["accessed"] = entry["accessed"]
         return list(by_key.values())
 
     @staticmethod
     def _extract(node: dict[str, Any]) -> dict[str, Any]:
-        return license_entry(node["provider"], node["resource"])
+        entry = license_entry(node["provider"], node["resource"])
+        entry["accessed"] = _extract_accessed_date(node)
+        return entry
 
 
 def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
@@ -111,18 +187,21 @@ def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
     sections: list[str] = []
     for theme in sorted(by_theme):
         title = theme.replace("_", " ").title()
+        include_accessed = theme == "addresses"
         # Distinct resources can render identical bullets; keep one of each.
         unique = dict.fromkeys(
-            render_attribution_bullet(e)
+            render_attribution_bullet(e, include_accessed=include_accessed)
             for e in sorted(by_theme[theme], key=lambda e: e["resource_name"])
         )
         bullets = "\n".join(unique)
+        theme_license = THEME_LICENSES.get(theme)
+        body_content = f"{theme_license}\n{bullets}" if theme_license else bullets
         sections.append(
             "<details>\n"
             "    <summary>\n"
             f"### {title}\n"
             "    </summary>\n"
-            f"{bullets}\n"
+            f"{body_content}\n"
             "</details>"
         )
     return "\n\n".join(sections) + "\n" if sections else ""

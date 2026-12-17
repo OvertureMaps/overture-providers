@@ -15,6 +15,13 @@ from typing import Any
 from overture_dataset_configs.schema import DatasetFile
 
 
+def _resolve_url(url: Any) -> str:
+    """Return a URL pair's ``primary`` URL, falling back to ``archive``."""
+    if not isinstance(url, Mapping):
+        return ""
+    return url.get("primary") or url.get("archive") or ""
+
+
 def license_entry(provider: dict[str, Any], resource: dict[str, Any]) -> dict[str, Any]:
     """Flatten a provider dict plus one of its resource dicts into a license entry.
 
@@ -29,11 +36,14 @@ def license_entry(provider: dict[str, Any], resource: dict[str, Any]) -> dict[st
     return {
         "provider_name": provider["name"],
         "provider_label": provider["label"],
-        "provider_url": (provider.get("url") or {}).get("primary", ""),
+        "provider_url": _resolve_url(provider.get("url")),
+        "data_location": _resolve_url(collection.get("data_location")),
         "resource_name": resource["name"],
         "resource_label": resource["label"],
         "license_type": license_data.get("type", ""),
-        "license_url": (license_data.get("url") or {}).get("primary", ""),
+        "license_name": license_data.get("name") or "",
+        "license_url": _resolve_url(license_data.get("url")),
+        "license_notice": license_data.get("notice") or "",
         "requires_attribution": license_data.get("requires_attribution", False),
         "attribution": license_data.get("attribution", ""),
         "coverage_description": coverage.get("description", ""),
@@ -83,21 +93,27 @@ def _display_name(entry: dict[str, Any]) -> str:
     return name if isinstance(name, str) else ""
 
 
-def render_attribution_bullet(entry: dict[str, Any]) -> str:
-    """One Markdown bullet: ``- [name](url). Available under [SPDX](license_url).``"""
+def render_attribution_bullet(
+    entry: dict[str, Any], *, include_accessed: bool = False
+) -> str:
+    """One Markdown bullet: ``- [name](url). Available under [license](license_url).``"""
     name = _display_name(entry)
-    url = entry.get("provider_url") or ""
-    license_type = entry.get("license_type") or ""
+    url = entry.get("data_location") or entry.get("provider_url") or ""
+    license_display = entry.get("license_name") or entry.get("license_type") or ""
     license_url = entry.get("license_url") or ""
+    license_notice = (entry.get("license_notice") or "").strip()
+    accessed = entry.get("accessed") or ""
 
     name_part = f"[{name}]({url})" if url else name
-    if license_type and license_url:
-        license_part = f" Available under [{license_type}]({license_url})."
-    elif license_type:
-        license_part = f" Available under {license_type}."
+    if license_display and license_url:
+        license_part = f" Available under [{license_display}]({license_url})."
+    elif license_display:
+        license_part = f" Available under {license_display}."
     else:
         license_part = ""
-    return f"- {name_part}.{license_part}"
+    notice_part = f" {license_notice}" if license_notice else ""
+    accessed_part = f" Accessed: {accessed}." if include_accessed and accessed else ""
+    return f"- {name_part}.{license_part}{notice_part}{accessed_part}"
 
 
 def _sorted(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -201,9 +217,10 @@ def render_text(
             + (f" <{entry['provider_url']}>" if entry.get("provider_url") else ""),
             f"  Resource: {entry['resource_name']}",
         ]
-        if entry.get("license_type"):
+        license_display = entry.get("license_name") or entry.get("license_type")
+        if license_display:
             block.append(
-                f"  License:  {entry['license_type']}"
+                f"  License:  {license_display}"
                 + (f" <{entry['license_url']}>" if entry.get("license_url") else "")
             )
         if entry.get("coverage_description"):
