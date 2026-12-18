@@ -28,6 +28,7 @@ from overture_core.artifacts import (
     register_artifact,
 )
 from overture_dataset_configs.attribution import (
+    _display_name,
     license_entry,
     render_attribution_bullet,
 )
@@ -205,6 +206,16 @@ class LicenseArtifact(MetadataArtifact):
         return entry
 
 
+# ISO 3166-2 entries whose pycountry names are inverted or non-English
+_SUBDIVISION_NAME_OVERRIDES: Mapping[str, str] = MappingProxyType(
+    {
+        "BE-BRU": "Brussels",
+        "BE-VLG": "Flanders",
+        "BE-WAL": "Wallonia",
+    }
+)
+
+
 def _country_name(code: str) -> str:
     """Resolve an ISO 3166-1 alpha-2 code to its display name, falling back to *code*."""
     country = pycountry.countries.get(alpha_2=code)
@@ -215,6 +226,8 @@ def _country_name(code: str) -> str:
 
 def _subdivision_name(code: str) -> str:
     """Resolve an ISO 3166-2 code to its display name, falling back to *code*."""
+    if code in _SUBDIVISION_NAME_OVERRIDES:
+        return _SUBDIVISION_NAME_OVERRIDES[code]
     subdivision = pycountry.subdivisions.get(code=code)
     if subdivision is None:
         return code
@@ -224,12 +237,26 @@ def _subdivision_name(code: str) -> str:
 def _unique_bullets(
     entries: list[dict[str, Any]], *, include_accessed: bool = False
 ) -> list[str]:
-    return list(
-        dict.fromkeys(
-            render_attribution_bullet(e, include_accessed=include_accessed)
-            for e in sorted(entries, key=lambda e: e["resource_name"])
-        )
+    ordered = sorted(
+        entries,
+        key=lambda e: (
+            _display_name(e).lower(),
+            (e.get("resource_name") or "").lower(),
+        ),
     )
+    if not include_accessed:
+        return list(dict.fromkeys(render_attribution_bullet(e) for e in ordered))
+
+    by_base: dict[str, tuple[dict[str, Any], str]] = {}
+    for entry in ordered:
+        base = render_attribution_bullet(entry)
+        accessed = entry.get("accessed") or ""
+        if base not in by_base or accessed > by_base[base][1]:
+            by_base[base] = (entry, accessed)
+    return [
+        render_attribution_bullet(entry, include_accessed=True)
+        for entry, _ in by_base.values()
+    ]
 
 
 def _render_us_section(entries: list[dict[str, Any]]) -> str:
@@ -282,7 +309,7 @@ def _render_country_section(code: str, entries: list[dict[str, Any]]) -> str:
         return "\n".join([f"#### {_country_name(code)}", *bullets])
 
     prefix_prefix = f"{code}-"
-    decorated: list[tuple[bool, str, str, str]] = []
+    by_key: dict[str, tuple[tuple[bool, str, str, str], dict[str, Any], str, str]] = {}
     for entry, base in zip(entries, base_by_idx, strict=True):
         subs = list(
             dict.fromkeys(
@@ -296,13 +323,31 @@ def _render_country_section(code: str, entries: list[dict[str, Any]]) -> str:
             if len(subs) == 1 and base_counts[base] == 1
             else ""
         )
+        if sub_name and _display_name(entry).lower().startswith(sub_name.lower()):
+            sub_name = ""
         prefix = f"{sub_name} data from " if sub_name else ""
-        bullet = render_attribution_bullet(entry, include_accessed=True, prefix=prefix)
-        decorated.append(
-            (bool(sub_name), sub_name.lower(), entry["resource_name"].lower(), bullet)
+        base_key = f"{prefix}{base}"
+        accessed = entry.get("accessed") or ""
+        sort_key = (
+            bool(sub_name),
+            sub_name.lower(),
+            _display_name(entry).lower(),
+            (entry.get("resource_name") or "").lower(),
         )
-    decorated.sort(key=lambda item: item[:3])
-    bullets = list(dict.fromkeys(item[3] for item in decorated))
+        existing = by_key.get(base_key)
+        if existing is None:
+            by_key[base_key] = (sort_key, entry, prefix, accessed)
+        else:
+            best_sort = min(existing[0], sort_key)
+            if accessed > existing[3]:
+                by_key[base_key] = (best_sort, entry, prefix, accessed)
+            else:
+                by_key[base_key] = (best_sort, existing[1], existing[2], existing[3])
+
+    bullets = [
+        render_attribution_bullet(entry, include_accessed=True, prefix=prefix)
+        for _, entry, prefix, _ in sorted(by_key.values(), key=lambda item: item[0])
+    ]
     return "\n".join([f"#### {_country_name(code)}", *bullets])
 
 
@@ -350,20 +395,16 @@ def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
     sections: list[str] = []
     for theme in sorted(by_theme):
         title = theme.replace("_", " ").title()
+        theme_license = THEME_LICENSES.get(theme)
         if theme == "addresses":
             content = _render_addresses_body(by_theme[theme])
-            theme_license = THEME_LICENSES.get(theme)
-            body_content = (
-                f"{theme_license}\n\n{content}"
-                if theme_license is not None
-                else content
-            )
+            sep = "\n\n"
         else:
-            bullets = "\n".join(_unique_bullets(by_theme[theme]))
-            theme_license = THEME_LICENSES.get(theme)
-            body_content = (
-                f"{theme_license}\n{bullets}" if theme_license is not None else bullets
-            )
+            content = "\n".join(_unique_bullets(by_theme[theme]))
+            sep = "\n"
+        body_content = (
+            f"{theme_license}{sep}{content}" if theme_license is not None else content
+        )
         sections.append(
             "<details>\n"
             "    <summary>\n"
