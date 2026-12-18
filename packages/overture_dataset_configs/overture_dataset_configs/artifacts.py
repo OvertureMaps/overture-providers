@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime
 import logging
 import re
+from collections import Counter
 from collections.abc import Mapping
 from types import MappingProxyType
 from typing import Any
@@ -234,28 +235,53 @@ def _subdivision_name(code: str) -> str:
     return str(subdivision.name)
 
 
+def _subdivisions_for(entry: dict[str, Any], code: str) -> list[str]:
+    prefix = f"{code}-"
+    return list(
+        dict.fromkeys(
+            s
+            for s in (entry.get("coverage_subdivisions") or [])
+            if isinstance(s, str) and s.startswith(prefix)
+        )
+    )
+
+
 def _unique_bullets(
-    entries: list[dict[str, Any]], *, include_accessed: bool = False
+    entries: list[dict[str, Any]],
+    *,
+    include_accessed: bool = False,
+    prefixes: list[str] | None = None,
 ) -> list[str]:
+    pairs = list(
+        zip(
+            entries,
+            prefixes if prefixes is not None else [""] * len(entries),
+            strict=True,
+        )
+    )
     ordered = sorted(
-        entries,
-        key=lambda e: (
-            _display_name(e).lower(),
-            (e.get("resource_name") or "").lower(),
+        pairs,
+        key=lambda item: (
+            bool(item[1]),
+            item[1].lower(),
+            _display_name(item[0]).lower(),
+            (item[0].get("resource_name") or "").lower(),
         ),
     )
     if not include_accessed:
-        return list(dict.fromkeys(render_attribution_bullet(e) for e in ordered))
+        return list(
+            dict.fromkeys(render_attribution_bullet(e, prefix=p) for e, p in ordered)
+        )
 
-    by_base: dict[str, tuple[dict[str, Any], str]] = {}
-    for entry in ordered:
-        base = render_attribution_bullet(entry)
+    by_base: dict[str, tuple[dict[str, Any], str, str]] = {}
+    for entry, prefix in ordered:
+        base = render_attribution_bullet(entry, prefix=prefix)
         accessed = entry.get("accessed") or ""
-        if base not in by_base or accessed > by_base[base][1]:
-            by_base[base] = (entry, accessed)
+        if base not in by_base or accessed > by_base[base][2]:
+            by_base[base] = (entry, prefix, accessed)
     return [
-        render_attribution_bullet(entry, include_accessed=True)
-        for entry, _ in by_base.values()
+        render_attribution_bullet(entry, include_accessed=True, prefix=prefix)
+        for entry, prefix, _ in by_base.values()
     ]
 
 
@@ -264,13 +290,7 @@ def _render_us_section(entries: list[dict[str, Any]]) -> str:
     national: list[dict[str, Any]] = []
     by_state: dict[str, list[dict[str, Any]]] = {}
     for entry in entries:
-        states = list(
-            dict.fromkeys(
-                s
-                for s in (entry.get("coverage_subdivisions") or [])
-                if isinstance(s, str) and s.startswith("US-")
-            )
-        )
+        states = _subdivisions_for(entry, "US")
         if not states:
             national.append(entry)
         else:
@@ -299,55 +319,17 @@ def _render_country_section(code: str, entries: list[dict[str, Any]]) -> str:
     national sources split across regional files (e.g. France, Japan, Brazil)
     stay unprefixed so they collapse cleanly.
     """
-    base_by_idx = [render_attribution_bullet(e) for e in entries]
-    base_counts: dict[str, int] = {}
-    for base in base_by_idx:
-        base_counts[base] = base_counts.get(base, 0) + 1
-
-    if len(base_counts) <= 1:
-        bullets = _unique_bullets(entries, include_accessed=True)
-        return "\n".join([f"#### {_country_name(code)}", *bullets])
-
-    prefix_prefix = f"{code}-"
-    by_key: dict[str, tuple[tuple[bool, str, str, str], dict[str, Any], str, str]] = {}
-    for entry, base in zip(entries, base_by_idx, strict=True):
-        subs = list(
-            dict.fromkeys(
-                s
-                for s in (entry.get("coverage_subdivisions") or [])
-                if isinstance(s, str) and s.startswith(prefix_prefix)
-            )
-        )
-        sub_name = (
-            _subdivision_name(subs[0])
-            if len(subs) == 1 and base_counts[base] == 1
-            else ""
-        )
-        if sub_name and _display_name(entry).lower().startswith(sub_name.lower()):
-            sub_name = ""
-        prefix = f"{sub_name} data from " if sub_name else ""
-        base_key = f"{prefix}{base}"
-        accessed = entry.get("accessed") or ""
-        sort_key = (
-            bool(sub_name),
-            sub_name.lower(),
-            _display_name(entry).lower(),
-            (entry.get("resource_name") or "").lower(),
-        )
-        existing = by_key.get(base_key)
-        if existing is None:
-            by_key[base_key] = (sort_key, entry, prefix, accessed)
-        else:
-            best_sort = min(existing[0], sort_key)
-            if accessed > existing[3]:
-                by_key[base_key] = (best_sort, entry, prefix, accessed)
-            else:
-                by_key[base_key] = (best_sort, existing[1], existing[2], existing[3])
-
-    bullets = [
-        render_attribution_bullet(entry, include_accessed=True, prefix=prefix)
-        for _, entry, prefix, _ in sorted(by_key.values(), key=lambda item: item[0])
-    ]
+    bases = [render_attribution_bullet(e) for e in entries]
+    base_counts = Counter(bases)
+    prefixes = [""] * len(entries)
+    if len(base_counts) > 1:
+        for i, (entry, base) in enumerate(zip(entries, bases, strict=True)):
+            subs = _subdivisions_for(entry, code)
+            if len(subs) == 1 and base_counts[base] == 1:
+                sub_name = _subdivision_name(subs[0])
+                if not _display_name(entry).lower().startswith(sub_name.lower()):
+                    prefixes[i] = f"{sub_name} data from "
+    bullets = _unique_bullets(entries, include_accessed=True, prefixes=prefixes)
     return "\n".join([f"#### {_country_name(code)}", *bullets])
 
 
