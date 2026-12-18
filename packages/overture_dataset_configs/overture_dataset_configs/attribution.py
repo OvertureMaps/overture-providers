@@ -14,6 +14,7 @@ from types import MappingProxyType
 from typing import Any
 
 from overture_dataset_configs.schema import DatasetFile
+from overture_dataset_configs.spdx import is_license_ref
 
 # Address providers that need "Distributed by <provider>"
 _DISTRIBUTORS: Mapping[str, str] = MappingProxyType(
@@ -116,8 +117,13 @@ def render_attribution_bullet(
     """One Markdown bullet: ``- [name](url). Available under [license](license_url).``"""
     name = _display_name(entry)
     url = entry.get("data_location") or entry.get("provider_url") or ""
-    license_display = entry.get("license_name") or entry.get("license_type") or ""
+    license_name = entry.get("license_name") or ""
+    license_type = entry.get("license_type") or ""
     license_url = entry.get("license_url") or ""
+    if not license_name and not license_url and is_license_ref(license_type):
+        license_display = ""
+    else:
+        license_display = license_name or license_type
     license_notice = (entry.get("license_notice") or "").strip()
     accessed = entry.get("accessed") or ""
 

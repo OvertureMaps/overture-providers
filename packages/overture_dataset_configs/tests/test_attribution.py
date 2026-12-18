@@ -194,6 +194,44 @@ class TestRenderBullet:
             f" Distributed by {expected_distributor}. Accessed: 2026-11-17."
         )
 
+    def test_omits_license_clause_for_unnamed_unlinked_license_ref(self):
+        entry = {
+            "provider_url": "https://www.tomtom.com/",
+            "resource_name": "TomTom Orbis",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "",
+            "license_url": "",
+        }
+        assert (
+            render_attribution_bullet(entry)
+            == "- [TomTom Orbis](https://www.tomtom.com/)."
+        )
+
+    def test_keeps_license_clause_for_license_ref_with_name_or_url(self):
+        with_name = {
+            "provider_url": "https://example.com/",
+            "resource_name": "R",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "Custom License",
+            "license_url": "",
+        }
+        assert (
+            render_attribution_bullet(with_name)
+            == "- [R](https://example.com/). Available under Custom License."
+        )
+
+        with_url = {
+            "provider_url": "https://example.com/",
+            "resource_name": "R",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "",
+            "license_url": "https://example.com/license",
+        }
+        assert render_attribution_bullet(with_url) == (
+            "- [R](https://example.com/)."
+            " Available under [LicenseRef-Proprietary](https://example.com/license)."
+        )
+
 
 class TestRenderMarkdown:
     def test_empty(self):
