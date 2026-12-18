@@ -11,7 +11,7 @@
     "resources": [
         {
             "label": "orbis",
-            "name": "Orbis",
+            "name": "TomTom Orbis",
             "collection": {
                 "data_location": {
                     "primary": "",
@@ -30,9 +30,9 @@
                         "archive": ""
                     },
                     "type": "LicenseRef-Proprietary",
-                    "requires_attribution": false,
+                    "requires_attribution": true,
                     "text": "",
-                    "attribution": ""
+                    "attribution": "Data from TomTom"
                 },
                 "coverage": {
                     "areas": [

@@ -128,6 +128,23 @@ Each file in [`overture_dataset_configs/datasets`](https://github.com/OvertureMa
 
 Here `footprints` feeds `buildings` and `roads` feeds only `transportation`. `Dataset.themes` returns this resolved list, or `[]` if neither level sets it, and `Dataset.for_theme()` loads every resource that feeds a theme.
 
+### License names
+
+`collection.license.type` is an SPDX id, or a `LicenseRef-*` id for a license that isn't on the [SPDX License List](https://spdx.org/licenses/). The pipeline writes it to each feature's `sources` and checks it against the license policy. For a `LicenseRef-*` license, also set `name` to what the publisher calls it. Attribution output shows `name` when it's set and `type` otherwise.
+
+```json
+"license": {
+    "type": "LicenseRef-Proprietary",
+    "name": "Open Government Licence – Yukon"
+}
+```
+
+Leave `name` out for SPDX licenses. If a source's terms have no name, add it to `UNNAMED_LICENSES` in `tests/test_semantics.py`.
+
+### License notices
+
+Set `collection.license.notice` only when a license requires a copyright, change or NOTICE statement next to the attribution, as Apache-2.0 does for Foursquare. Markdown links are allowed. Don't repeat the license itself, because attribution output already shows it. `text` is separate: it holds the license terms or summary for the `## Notices` section.
+
 ### Delivery
 
 `collection.delivery` records how a dataset's raw data reaches Overture. It is descriptive only; the pipeline still collects from `data_download` and `api`. Every field is optional, so leave a value out rather than guess, but the object can't be empty.

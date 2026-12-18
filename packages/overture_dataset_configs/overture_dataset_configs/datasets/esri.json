@@ -3,8 +3,8 @@
         "label": "esri",
         "name": "Esri",
         "url": {
-            "primary": "http://communitymaps.arcgis.com/home/",
-            "archive": "https://web.archive.org/web/2025/http://communitymaps.arcgis.com/home/"
+            "primary": "https://communitymaps.arcgis.com/home/",
+            "archive": "https://web.archive.org/web/2025/https://communitymaps.arcgis.com/home/"
         }
     },
     "resources": [

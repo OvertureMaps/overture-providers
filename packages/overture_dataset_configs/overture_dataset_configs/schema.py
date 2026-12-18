@@ -144,6 +144,10 @@ class Provider(_StrictModel):
 class License(_StrictModel):
     url: UrlPair
     type: NonEmptyStr | None = None
+    # Display name for a license that isn't on the SPDX License List.
+    name: NonEmptyStr | None = None
+    # Copyright or NOTICE text the license requires next to the attribution.
+    notice: NonEmptyStr | None = None
     requires_attribution: bool
     text: str
     attribution: str

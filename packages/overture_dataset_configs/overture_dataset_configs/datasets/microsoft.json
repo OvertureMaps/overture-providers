@@ -14,8 +14,8 @@
             "themes": ["buildings"],
             "collection": {
                 "data_location": {
-                    "primary": "https://minedbuildings.z5.web.core.windows.net/global-buildings/dataset-links.csv",
-                    "archive": "https://web.archive.org/web/20241116105703/https://minedbuildings.z5.web.core.windows.net/global-buildings/dataset-links.csv"
+                    "primary": "https://github.com/microsoft/GlobalMLBuildingFootprints",
+                    "archive": "https://web.archive.org/web/20261113030559/https://github.com/microsoft/GlobalMLBuildingFootprints"
                 },
                 "data_download": {
                     "type": "http",

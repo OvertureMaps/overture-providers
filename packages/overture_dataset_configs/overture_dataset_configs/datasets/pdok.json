@@ -14,8 +14,8 @@
       "name": "BAG Light",
       "collection": {
         "data_location": {
-          "primary": "https://service.pdok.nl/lv/bag/atom/index.xml",
-          "archive": "https://web.archive.org/web/2025/https://service.pdok.nl/lv/bag/atom/index.xml"
+          "primary": "https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1",
+          "archive": "https://web.archive.org/web/20261129141506/https://www.pdok.nl/introductie/-/article/basisregistratie-adressen-en-gebouwen-ba-1"
         },
         "data_download": {
           "type": "http",
@@ -36,7 +36,7 @@
           "type": "CC0-1.0",
           "requires_attribution": false,
           "text": "You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.",
-          "attribution": ""
+          "attribution": "BAG (Basisregistratie Adressen en Gebouwen) from PDOK (Publieke Dienstverlening Op de Kaart), sourced from Kadaster"
         },
         "coverage": {
           "areas": [

@@ -20,6 +20,7 @@ ATTRIBUTION_REQUIRED = {
     "Apache-2.0": True,
     "etalab-2.0": True,
     "DL-DE-BY-2.0": True,
+    "OGDL-Taiwan-1.0": True,
     "CC0-1.0": False,
     "PDDL-1.0": False,
     "DL-DE-ZERO-2.0": False,
@@ -28,6 +29,12 @@ ATTRIBUTION_REQUIRED = {
 # Attribution text that says nothing; it would be rendered as the source name.
 ATTRIBUTION_PLACEHOLDERS = {"", "n/a", "na", "none", "null", "tbd", "-"}
 MIN_ATTRIBUTION_LENGTH = 3
+
+# Sources whose terms have no name we could confirm. Their attribution shows the
+# license `type` instead.
+UNNAMED_LICENSES = {
+    "tomtom_orbis",
+}
 
 SPDX = get_spdx_licensing()
 
@@ -84,6 +91,19 @@ def test_license_type_is_spdx_or_licenseref(provider, resource):
     else:
         info = SPDX.validate(kind)
         assert not info.errors and not info.invalid_symbols, kind
+
+
+@pytest.mark.parametrize(("provider", "resource"), RESOURCES, ids=IDS)
+def test_license_name_only_for_non_spdx(provider, resource):
+    license_ = resource["collection"]["license"]
+    if license_ is None:
+        pytest.skip("no license")
+    if not license_["type"].startswith("LicenseRef-"):
+        assert "name" not in license_, "SPDX ids already have a name"
+    elif f"{provider}_{resource['label']}" in UNNAMED_LICENSES:
+        assert "name" not in license_, "remove it from the unnamed exceptions"
+    else:
+        assert license_.get("name"), "LicenseRef-* licenses need a name"
 
 
 @pytest.mark.parametrize(("provider", "resource"), RESOURCES, ids=IDS)

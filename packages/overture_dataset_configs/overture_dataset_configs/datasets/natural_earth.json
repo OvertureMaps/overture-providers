@@ -34,6 +34,7 @@
             "archive": "https://web.archive.org/web/2025/https://www.naturalearthdata.com/about/terms-of-use/"
           },
           "type": "LicenseRef-Public-Domain-Natural-Earth",
+          "name": "Public domain",
           "requires_attribution": false,
           "text": "All versions of Natural Earth raster + vector map data found on this website are in the public domain. You may use the maps in any manner, including modifying the content and design, electronic dissemination, and offset printing. No permission is needed to use Natural Earth. Crediting the authors is unnecessary.",
           "attribution": "N/A"

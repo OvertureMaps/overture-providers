@@ -34,6 +34,7 @@
             "archive": "https://web.archive.org/web/2025/https://www.nyc.gov/home/terms-of-use.page"
           },
           "type": "LicenseRef-Proprietary",
+          "name": "NYC.gov Terms of Use",
           "requires_attribution": true,
           "text": "This dataset is provided by the New York City Department of City Planning. Use is subject to NYC's Terms of Use.",
           "attribution": "New York City Department of City Planning"

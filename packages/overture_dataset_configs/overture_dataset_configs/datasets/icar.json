@@ -3,8 +3,8 @@
         "label": "icar",
         "name": "ICAR",
         "url": {
-            "primary": "https://be.brussels/fr",
-            "archive": "https://web.archive.org/web/20240518122651/https://be.brussels/fr"
+            "primary": "https://geoportail.wallonie.be/home.html",
+            "archive": "https://web.archive.org/web/20261118093210/https://geoportail.wallonie.be/home.html"
         }
     },
     "themes": ["addresses"],
@@ -15,7 +15,7 @@
             "collection": {
                 "data_location": {
                     "primary": "https://geoportail.wallonie.be/home.html",
-                    "archive": "https://web.archive.org/web/20240518134246/https://be.brussels/fr/propos-de-la-region/structure-et-organisation/apercu-des-administrations-et-institutions-de-la-region/paradigm/nos-services/exploitation-des-donnees-cartographiques-regionales"
+                    "archive": "https://web.archive.org/web/20261118093210/https://geoportail.wallonie.be/home.html"
                 },
                 "data_download": {
                     "type": "http",

@@ -14,8 +14,8 @@
       "name": "ČÚZK",
       "collection": {
         "data_location": {
-          "primary": "",
-          "archive": ""
+          "primary": "https://nahlizenidokn.cuzk.gov.cz/StahniAdresniMistaRUIAN.aspx",
+          "archive": "https://web.archive.org/web/20260310145256/https://nahlizenidokn.cuzk.gov.cz/StahniAdresniMistaRUIAN.aspx"
         },
         "data_download": {
           "type": "http",
@@ -36,7 +36,7 @@
           "type": "CC-BY-4.0",
           "requires_attribution": true,
           "text": "Licence: Creative Commons 4.0 Attribution",
-          "attribution": "Český úřad zeměměřický a katastrální (ČÚZK)"
+          "attribution": "Český úřad zeměměřický a katastrální (ČÚZK), 2026"
         },
         "coverage": {
           "areas": [

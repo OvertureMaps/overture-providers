@@ -29,9 +29,10 @@
                         "archive": "https://web.archive.org/web/2025/https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
                     },
                     "type": "LicenseRef-Public-Domain-US",
+                    "name": "U.S. public domain",
                     "requires_attribution": false,
                     "text": "USGS-authored or produced data and information are considered to be in the U.S. Public Domain.",
-                    "attribution": ""
+                    "attribution": "U.S. Geological Survey 3D Elevation Program"
                 },
                 "coverage": {
                     "areas": [
