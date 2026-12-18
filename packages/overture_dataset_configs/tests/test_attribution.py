@@ -26,10 +26,13 @@ class TestLicenseEntry:
             "provider_name": "Acme Maps",
             "provider_label": "acme",
             "provider_url": "https://acme.example/",
+            "data_location": "",
             "resource_name": "Acme Maps",
             "resource_label": "planet",
             "license_type": "ODbL-1.0",
+            "license_name": "",
             "license_url": "https://acme.example/license",
+            "license_notice": "",
             "requires_attribution": True,
             "attribution": "© Acme Maps contributors",
             "coverage_description": "Global",
@@ -58,6 +61,44 @@ class TestLicenseEntry:
             {"label": "r", "name": "R", "collection": {"license": {"type": None}}},
         )
         assert entry["license_type"] is None
+
+    def test_extracts_data_location_name_notice_and_archive_fallbacks(self):
+        entry = license_entry(
+            {
+                "label": "p",
+                "name": "P",
+                "url": {"primary": "", "archive": "https://web.archive.org/p"},
+            },
+            {
+                "label": "r",
+                "name": "R",
+                "collection": {
+                    "data_location": {
+                        "primary": "",
+                        "archive": "https://web.archive.org/data",
+                    },
+                    "license": {
+                        "url": {
+                            "primary": "",
+                            "archive": "https://web.archive.org/lic",
+                        },
+                        "type": "LicenseRef-Proprietary",
+                        "name": "Open Government Licence – Vancouver",
+                        "notice": "Copyright Example. [NOTICE.txt](https://example.com/n).",
+                        "requires_attribution": True,
+                        "attribution": "City of Vancouver",
+                    },
+                },
+            },
+        )
+        assert entry["provider_url"] == "https://web.archive.org/p"
+        assert entry["data_location"] == "https://web.archive.org/data"
+        assert entry["license_url"] == "https://web.archive.org/lic"
+        assert entry["license_name"] == "Open Government Licence – Vancouver"
+        assert (
+            entry["license_notice"]
+            == "Copyright Example. [NOTICE.txt](https://example.com/n)."
+        )
 
 
 class TestEntriesFromFile:
@@ -93,6 +134,103 @@ class TestRenderBullet:
     def test_no_urls_no_license(self, datasets_dir):
         (entry,) = entries_from_file(validate_file(datasets_dir / "nolic.json"))
         assert render_attribution_bullet(entry) == "- Stuff."
+
+    def test_prefers_data_location_and_license_name_and_notice(self):
+        entry = {
+            "provider_url": "https://openaddresses.io/",
+            "data_location": "https://data.example.org/addresses",
+            "resource_name": "Example Addresses",
+            "requires_attribution": True,
+            "attribution": "Example Agency",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "Open Government Licence",
+            "license_url": "https://data.example.org/license",
+            "license_notice": "Copyright 2026 Example. [NOTICE.txt](https://data.example.org/notice).",
+            "accessed": "2026-11-17",
+        }
+        assert render_attribution_bullet(entry) == (
+            "- [Example Agency](https://data.example.org/addresses)."
+            " Available under [Open Government Licence](https://data.example.org/license)."
+            " Copyright 2026 Example. [NOTICE.txt](https://data.example.org/notice)."
+        )
+        assert render_attribution_bullet(entry, include_accessed=True) == (
+            "- [Example Agency](https://data.example.org/addresses)."
+            " Available under [Open Government Licence](https://data.example.org/license)."
+            " Copyright 2026 Example. [NOTICE.txt](https://data.example.org/notice)."
+            " Accessed: 2026-11-17."
+        )
+
+    def test_include_accessed_omitted_when_empty(self):
+        entry = {
+            "provider_url": "https://p.example/",
+            "resource_name": "R",
+            "license_type": "CC0-1.0",
+            "accessed": "",
+        }
+        assert (
+            render_attribution_bullet(entry, include_accessed=True)
+            == "- [R](https://p.example/). Available under CC0-1.0."
+        )
+
+    @pytest.mark.parametrize(
+        "provider_label,expected_distributor",
+        [
+            ("open_addresses", "OpenAddresses"),
+            ("ibge", "AddressForAll"),
+        ],
+    )
+    def test_renders_distributor_before_accessed(
+        self, provider_label, expected_distributor
+    ):
+        entry = {
+            "provider_label": provider_label,
+            "data_location": "https://data.example/",
+            "resource_name": "R",
+            "license_type": "CC0-1.0",
+            "accessed": "2026-11-17",
+        }
+        assert render_attribution_bullet(entry, include_accessed=True) == (
+            "- [R](https://data.example/). Available under CC0-1.0."
+            f" Distributed by {expected_distributor}. Accessed: 2026-11-17."
+        )
+
+    def test_omits_license_clause_for_unnamed_unlinked_license_ref(self):
+        entry = {
+            "provider_url": "https://www.tomtom.com/",
+            "resource_name": "TomTom Orbis",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "",
+            "license_url": "",
+        }
+        assert (
+            render_attribution_bullet(entry)
+            == "- [TomTom Orbis](https://www.tomtom.com/)."
+        )
+
+    def test_keeps_license_clause_for_license_ref_with_name_or_url(self):
+        with_name = {
+            "provider_url": "https://example.com/",
+            "resource_name": "R",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "Custom License",
+            "license_url": "",
+        }
+        assert (
+            render_attribution_bullet(with_name)
+            == "- [R](https://example.com/). Available under Custom License."
+        )
+
+        with_url = {
+            "provider_url": "https://example.com/",
+            "resource_name": "R",
+            "license_type": "LicenseRef-Proprietary",
+            "license_name": "",
+            "license_url": "https://example.com/license",
+        }
+        assert render_attribution_bullet(with_url) == (
+            "- [R](https://example.com/)."
+            " Available under [LicenseRef-Proprietary](https://example.com/license)."
+        )
 
 
 class TestRenderMarkdown:
@@ -135,6 +273,28 @@ class TestRenderText:
         assert "License:" not in out
         assert "Coverage:" in out
         assert "  Provider: No License Co\n" in out
+
+    def test_prefers_license_name_over_license_type(self):
+        entries = [
+            {
+                "provider_name": "City of Vancouver",
+                "provider_label": "vancouver",
+                "provider_url": "https://opendata.vancouver.ca/",
+                "resource_name": "Vancouver Addresses",
+                "resource_label": "vancouver",
+                "license_type": "LicenseRef-Proprietary",
+                "license_name": "Open Government Licence – Vancouver",
+                "license_url": "https://opendata.vancouver.ca/license",
+                "requires_attribution": False,
+                "attribution": "",
+            }
+        ]
+        out = render_text(entries)
+        assert (
+            "  License:  Open Government Licence – Vancouver <https://opendata.vancouver.ca/license>\n"
+            in out
+        )
+        assert "LicenseRef-Proprietary" not in out
 
 
 class TestNoticesAndLicenseTexts:
