@@ -139,8 +139,9 @@ def render_attribution_bullet(
     distributor = _DISTRIBUTORS.get(entry.get("provider_label") or "", "")
     distributor_part = f" Distributed by {distributor}." if distributor else ""
     accessed_part = f" Accessed: {accessed}." if include_accessed and accessed else ""
+    period = "" if name.endswith(".") else "."
     return (
-        f"- {prefix}{name_part}.{license_part}"
+        f"- {prefix}{name_part}{period}{license_part}"
         f"{notice_part}{distributor_part}{accessed_part}"
     )
 

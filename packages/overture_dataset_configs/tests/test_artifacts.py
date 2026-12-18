@@ -694,7 +694,172 @@ class TestRenderAttributionMdx:
         ) in body
         assert "Ain data from" not in body
         assert "Aisne data from" not in body
-        assert "#### France\n- [Base Adresse Nationale](https://ban.example)." in body
+        assert (
+            "#### France\n- [Base Adresse Nationale](https://ban.example)."
+            " Accessed: 2026-11-02."
+        ) in body
+        assert body.count("Base Adresse Nationale") == 1
+        assert "2026-10-26" not in body
+
+    def test_collapses_duplicate_bullets_with_different_accessed_dates(self):
+        entries = [
+            # Multi-source country: shared national source with two dates + regional source
+            {
+                "resource_name": "br/sp",
+                "provider_url": "https://ibge.example",
+                "attribution": "IBGE",
+                "coverage_areas": ["BR"],
+                "coverage_subdivisions": ["BR-SP"],
+                "accessed": "2026-10-01",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "br/rj",
+                "provider_url": "https://ibge.example",
+                "attribution": "IBGE",
+                "coverage_areas": ["BR"],
+                "coverage_subdivisions": ["BR-RJ"],
+                "accessed": "2026-11-15",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "br/ac",
+                "provider_url": "https://acre.example",
+                "attribution": "Local Agency",
+                "coverage_areas": ["BR"],
+                "coverage_subdivisions": ["BR-AC"],
+                "accessed": "2026-10-10",
+                "themes": ["addresses"],
+            },
+            # US state: shared state agency across two counties with different dates
+            {
+                "resource_name": "us/fl/bradford",
+                "provider_url": "https://fldor.example",
+                "attribution": "Florida Department of Revenue",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "accessed": "2026-10-01",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "us/fl/calhoun",
+                "provider_url": "https://fldor.example",
+                "attribution": "Florida Department of Revenue",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "accessed": "2026-12-08",
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert body.count("[IBGE](https://ibge.example)") == 1
+        assert "[IBGE](https://ibge.example). Accessed: 2026-11-15." in body
+        assert "2026-10-01" not in body
+        assert "Acre data from [Local Agency](https://acre.example)." in body
+        assert body.count("Florida Department of Revenue") == 1
+        assert (
+            "[Florida Department of Revenue](https://fldor.example). Accessed: 2026-12-08."
+            in body
+        )
+
+    def test_sorts_bullets_case_insensitively_by_display_name(self):
+        entries = [
+            {
+                "resource_name": "Uberall",
+                "provider_url": "https://u.example",
+                "themes": ["places"],
+            },
+            {
+                "resource_name": "meta",
+                "provider_url": "https://m.example",
+                "attribution": "Meta",
+                "themes": ["places"],
+            },
+            {
+                "resource_name": "Krick",
+                "provider_url": "https://k.example",
+                "themes": ["places"],
+            },
+            {
+                "resource_name": "us/fl/bradford",
+                "provider_url": "https://fldor.example",
+                "attribution": "Florida Department of Revenue",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "us/fl/brevard",
+                "provider_url": "https://brevard.example",
+                "attribution": "Brevard County, FL",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert body.index("[Krick]") < body.index("[Meta]") < body.index("[Uberall]")
+        assert body.index("[Brevard County, FL]") < body.index(
+            "[Florida Department of Revenue]"
+        )
+
+    def test_subdivision_name_overrides_and_redundant_prefix_skip(self):
+        entries = [
+            {
+                "resource_name": "be/brussels",
+                "provider_url": "https://bru.example",
+                "attribution": "Paradigm.Brussels",
+                "coverage_areas": ["BE"],
+                "coverage_subdivisions": ["BE-BRU"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "be/flanders",
+                "provider_url": "https://vlg.example",
+                "attribution": "Digitaal Vlaanderen",
+                "coverage_areas": ["BE"],
+                "coverage_subdivisions": ["BE-VLG"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "be/wallonia",
+                "provider_url": "https://wal.example",
+                "attribution": "Service public de Wallonie",
+                "coverage_areas": ["BE"],
+                "coverage_subdivisions": ["BE-WAL"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "tw/changhua",
+                "provider_url": "https://cha.example",
+                "attribution": "Changhua County Government Civil Affairs Office",
+                "coverage_areas": ["TW"],
+                "coverage_subdivisions": ["TW-CHA"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "tw/hsinchu_city",
+                "provider_url": "https://hsz.example",
+                "attribution": "Hsinchu City Civil Affairs Office",
+                "coverage_areas": ["TW"],
+                "coverage_subdivisions": ["TW-HSZ"],
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert (
+            "#### Belgium\n"
+            "- Brussels data from [Paradigm.Brussels](https://bru.example).\n"
+            "- Flanders data from [Digitaal Vlaanderen](https://vlg.example).\n"
+            "- Wallonia data from [Service public de Wallonie](https://wal.example)."
+        ) in body
+        assert (
+            "#### Taiwan\n"
+            "- [Changhua County Government Civil Affairs Office](https://cha.example).\n"
+            "- [Hsinchu City Civil Affairs Office](https://hsz.example)."
+        ) in body
+        assert "Changhua data from" not in body
+        assert "Hsinchu data from" not in body
 
 
 class TestAttributionArtifact:

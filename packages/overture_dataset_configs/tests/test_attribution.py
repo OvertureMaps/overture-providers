@@ -277,6 +277,28 @@ class TestRenderBullet:
             == "- Yukon data from [Geomatics Yukon](https://data.example/). Available under CC-BY-4.0."
         )
 
+    def test_does_not_double_trailing_period(self):
+        linked = {
+            "data_location": "https://data.example/",
+            "resource_name": "r",
+            "attribution": "Instituto Nacional de Estatística, I.P.",
+            "license_type": "CC-BY-4.0",
+        }
+        assert (
+            render_attribution_bullet(linked)
+            == "- [Instituto Nacional de Estatística, I.P.](https://data.example/) Available under CC-BY-4.0."
+        )
+
+        unlinked = {
+            "resource_name": "r",
+            "attribution": "Adapted from Statistics Canada.",
+            "license_type": "CC-BY-4.0",
+        }
+        assert (
+            render_attribution_bullet(unlinked)
+            == "- Adapted from Statistics Canada. Available under CC-BY-4.0."
+        )
+
 
 class TestRenderMarkdown:
     def test_empty(self):
