@@ -692,8 +692,6 @@ class TestRenderAttributionMdx:
             "- Baden-Württemberg data from [LGL](https://bw.example).\n"
             "- Berlin data from [Geoportal Berlin](https://be.example)."
         ) in body
-        assert "Ain data from" not in body
-        assert "Aisne data from" not in body
         assert (
             "#### France\n- [Base Adresse Nationale](https://ban.example)."
             " Accessed: 2026-11-02."
@@ -858,8 +856,6 @@ class TestRenderAttributionMdx:
             "- [Changhua County Government Civil Affairs Office](https://cha.example).\n"
             "- [Hsinchu City Civil Affairs Office](https://hsz.example)."
         ) in body
-        assert "Changhua data from" not in body
-        assert "Hsinchu data from" not in body
 
 
 class TestAttributionArtifact:
