@@ -182,7 +182,7 @@
           "type": "CC-BY-4.0",
           "requires_attribution": true,
           "text": "El DANE ofrece la descarga y uso de información georreferenciada producida por la entidad bajo una licencia Creative Commons, reservando el derecho de autor sobre la obra. Este tipo de licencias ofrecen algunos derechos a terceras personas bajo ciertas condiciones que se describen en (Creative Commons Internacional, 2019). El DANE entiende que en lo referente a la atribución (Sección 3(a)(1) de CCBY4.0), o reconocimiento a la entidad, sea suficiente incluirla o citarla en una lista de contribuidores o bibliográfica de la siguiente manera: “Departamento Administrativo Nacional de Estadística - DANE: www.dane.gov.co”.",
-          "attribution": "Departamento Administrativo Nacional de Estadística - DANE: www.dane.gov.co"
+          "attribution": "Departamento Administrativo Nacional de Estadística (DANE)"
         },
         "coverage": {
           "areas": [
@@ -5430,7 +5430,7 @@
           "type": "CC-BY-4.0",
           "requires_attribution": true,
           "text": "There is no clear license for the data, but the Transparency Law, which can be accessed in this link (https://www.bcn.cl/leychile/navegar?idNorma=276363&buscar=20285), states: Article 5.- By virtue of the principle of transparency in public service, the acts and resolutions of the State Administration bodies, their foundations, the documents that serve as their direct and essential support or complement, and the procedures used for their issuance are public, except for the exceptions established by this law and those provided for in other qualified quorum laws. Likewise, information prepared with public budget and all other information held by the Administration's bodies, regardless of its format, medium, creation date, origin, classification, or processing, is public, unless it is subject to the indicated exceptions.",
-          "attribution": "Instituto Nacional de Estadísticas - https://www.ine.gob.cl/"
+          "attribution": "Instituto Nacional de Estadísticas"
         },
         "coverage": {
           "areas": [
@@ -9236,8 +9236,8 @@
         },
         "license": {
           "url": {
-            "primary": "http://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf",
-            "archive": "https://web.archive.org/web/2025/http://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf"
+            "primary": "https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf",
+            "archive": "https://web.archive.org/web/2025/https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf"
           },
           "type": "CC-BY-4.0",
           "requires_attribution": true,
@@ -9327,7 +9327,7 @@
       "collection": {
         "data_location": {
           "primary": "https://data.gov.tw/dataset/157689",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/157689"
         },
         "license": {
           "url": {
@@ -9376,7 +9376,7 @@
       "collection": {
         "data_location": {
           "primary": "https://data.gov.tw/dataset/166201",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/166201"
         },
         "license": {
           "url": {
@@ -9424,7 +9424,7 @@
       "collection": {
         "data_location": {
           "primary": "https://data.gov.tw/dataset/172400",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/172400"
         },
         "license": {
           "url": {
@@ -9473,7 +9473,7 @@
       "collection": {
         "data_location": {
           "primary": "https://data.gov.tw/dataset/172808",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/172808"
         },
         "license": {
           "url": {
@@ -9522,7 +9522,7 @@
       "collection": {
         "data_location": {
           "primary": "https://www.klcg.gov.tw/tw/civil/2209-292163.html",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://www.klcg.gov.tw/tw/civil/2209-292163.html"
         },
         "license": {
           "url": {
@@ -9571,7 +9571,7 @@
       "collection": {
         "data_location": {
           "primary": "https://data.gov.tw/dataset/170727",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/170727"
         },
         "license": {
           "url": {
@@ -9668,7 +9668,7 @@
       "collection": {
         "data_location": {
           "primary": "https://data.gov.tw/dataset/120044",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/license"
+          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/120044"
         },
         "license": {
           "url": {
@@ -14980,8 +14980,8 @@
       "name": "us/fl/santa_rosa",
       "collection": {
         "data_location": {
-          "primary": "http://data1-santarosagis.opendata.arcgis.com/datasets/structures",
-          "archive": "https://web.archive.org/web/2025/http://data1-santarosagis.opendata.arcgis.com/datasets/structures"
+          "primary": "https://data1-santarosagis.opendata.arcgis.com/datasets/structures",
+          "archive": "https://web.archive.org/web/2025/https://data1-santarosagis.opendata.arcgis.com/datasets/structures"
         },
         "license": {
           "url": {
@@ -15076,8 +15076,8 @@
       "name": "us/fl/seminole",
       "collection": {
         "data_location": {
-          "primary": "http://www.seminolecountyfl.gov/departments-services/information-services/gis-geographic-information-systems/gis-data.stml",
-          "archive": "https://web.archive.org/web/2025/http://www.seminolecountyfl.gov/departments-services/information-services/gis-geographic-information-systems/gis-data.stml"
+          "primary": "https://www.seminolecountyfl.gov/departments-services/information-technology/gis-geographic-information-systems/gis-data",
+          "archive": "https://web.archive.org/web/20260729074525/https://www.seminolecountyfl.gov/departments-services/information-technology/gis-geographic-information-systems/gis-data"
         },
         "license": {
           "url": {
@@ -15644,8 +15644,8 @@
       "name": "us/ca/del_norte",
       "collection": {
         "data_location": {
-          "primary": "http://www.co.del-norte.ca.us/departments/information-technology/geographic-information-services-gis",
-          "archive": "https://web.archive.org/web/2025/http://www.co.del-norte.ca.us/departments/information-technology/geographic-information-services-gis"
+          "primary": "https://www.co.del-norte.ca.us/departments/information-technology/geographic-information-services-gis",
+          "archive": "https://web.archive.org/web/2025/https://www.co.del-norte.ca.us/departments/information-technology/geographic-information-services-gis"
         },
         "license": {
           "url": {
@@ -15691,7 +15691,7 @@
       "name": "us/ca/el_dorado",
       "collection": {
         "data_location": {
-          "primary": "http://www.edcgov.us/Government/Surveyor/FAQs/G_I_S__FAQs.aspx",
+          "primary": "https://www.eldoradocounty.ca.gov/Government/Surveyor/FAQs/G_I_S__FAQs.aspx",
           "archive": "https://web.archive.org/web/2025/http://www.edcgov.us/Government/Surveyor/FAQs/G_I_S__FAQs.aspx"
         },
         "license": {

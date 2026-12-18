@@ -3,8 +3,8 @@
         "label": "birdeye",
         "name": "Birdeye",
         "url": {
-            "primary": "",
-            "archive": ""
+            "primary": "https://birdeye.com/",
+            "archive": "https://web.archive.org/web/20261217022232/https://birdeye.com/"
         }
     },
     "themes": ["places"],

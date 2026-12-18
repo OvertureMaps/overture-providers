@@ -14,8 +14,8 @@
             "themes": ["transportation"],
             "collection": {
                 "data_location": {
-                    "primary": "https://geo.dot.gov/server/rest/services/Hosted",
-                    "archive": "https://web.archive.org/web/2025/https://geo.dot.gov/server/rest/services/Hosted"
+                    "primary": "https://www.fhwa.dot.gov/policyinformation/hpms.cfm",
+                    "archive": "https://web.archive.org/web/2025/https://www.fhwa.dot.gov/policyinformation/hpms.cfm"
                 },
                 "delivery": {
                     "method": "api",
@@ -33,7 +33,7 @@
                     "name": "U.S. public domain",
                     "requires_attribution": false,
                     "text": "HPMS data is produced by the Federal Highway Administration and is not subject to copyright protection in the United States as a work of the U.S. Government.",
-                    "attribution": ""
+                    "attribution": "Federal Highway Administration, Highway Performance Monitoring System"
                 },
                 "coverage": {
                     "areas": [
