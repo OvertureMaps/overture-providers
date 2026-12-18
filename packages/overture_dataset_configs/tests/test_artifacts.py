@@ -563,11 +563,299 @@ class TestRenderAttributionMdx:
             }
         ]
         body = render_attribution_mdx(entries)
-        addr_section, bldg_section = body.split("\n\n")
+        addr_section, bldg_section = body.split("</details>\n\n<details>")
         assert "### Addresses" in addr_section
         assert "Accessed: 2026-11-17." in addr_section
         assert "### Buildings" in bldg_section
         assert "Accessed:" not in bldg_section
+
+    def test_addresses_grouped_by_country_and_us_states(self):
+        entries = [
+            {
+                "resource_name": "Global Fallback",
+                "provider_url": "https://g.example",
+                "coverage_areas": ["GLOBAL"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "US NAD",
+                "provider_url": "https://nad.example",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": [],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "CA County",
+                "provider_url": "https://ca.example",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-CA"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Unknown State",
+                "provider_url": "https://zz.example",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-ZZ"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "TW County",
+                "provider_url": "https://tw.example",
+                "coverage_areas": ["TW"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Unknown Country",
+                "provider_url": "https://xx.example",
+                "coverage_areas": ["XX"],
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert "- [Global Fallback](https://g.example)." in body
+        assert "#### Taiwan\n- [TW County](https://tw.example)." in body
+        assert "#### United States\n- [US NAD](https://nad.example)." in body
+        assert "##### California\n- [CA County](https://ca.example)." in body
+        assert "##### US-ZZ\n- [Unknown State](https://zz.example)." in body
+        assert "#### XX\n- [Unknown Country](https://xx.example)." in body
+        # Alphabetical order: Taiwan < United States < XX, and unscoped before countries
+        assert (
+            body.index("[Global Fallback]")
+            < body.index("#### Taiwan")
+            < body.index("#### United States")
+            < body.index("##### California")
+            < body.index("##### US-ZZ")
+            < body.index("#### XX")
+        )
+
+    def test_addresses_non_us_subdivisions_prefixed_only_when_distinct(self):
+        entries = [
+            {
+                "resource_name": "LGL",
+                "provider_url": "https://bw.example",
+                "coverage_areas": ["DE"],
+                "coverage_subdivisions": ["DE-BW"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Geoportal Berlin",
+                "provider_url": "https://be.example",
+                "coverage_areas": ["DE"],
+                "coverage_subdivisions": ["DE-BE"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "StatsCan",
+                "provider_url": "https://ca.example",
+                "coverage_areas": ["CA"],
+                "coverage_subdivisions": [],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "Geomatics Yukon",
+                "provider_url": "https://yt.example",
+                "coverage_areas": ["CA"],
+                "coverage_subdivisions": ["CA-YT"],
+                "themes": ["addresses"],
+            },
+            # Shared national source split across FR departments with different dates:
+            # must NOT get department prefixes.
+            {
+                "resource_name": "fr/01",
+                "provider_url": "https://ban.example",
+                "requires_attribution": True,
+                "attribution": "Base Adresse Nationale",
+                "coverage_areas": ["FR"],
+                "coverage_subdivisions": ["FR-01"],
+                "accessed": "2026-11-02",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "fr/02",
+                "provider_url": "https://ban.example",
+                "requires_attribution": True,
+                "attribution": "Base Adresse Nationale",
+                "coverage_areas": ["FR"],
+                "coverage_subdivisions": ["FR-02"],
+                "accessed": "2026-10-26",
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert (
+            "#### Canada\n"
+            "- [StatsCan](https://ca.example).\n"
+            "- Yukon data from [Geomatics Yukon](https://yt.example)."
+        ) in body
+        assert (
+            "#### Germany\n"
+            "- Baden-Württemberg data from [LGL](https://bw.example).\n"
+            "- Berlin data from [Geoportal Berlin](https://be.example)."
+        ) in body
+        assert (
+            "#### France\n- [Base Adresse Nationale](https://ban.example)."
+            " Accessed: 2026-11-02."
+        ) in body
+        assert body.count("Base Adresse Nationale") == 1
+        assert "2026-10-26" not in body
+
+    def test_collapses_duplicate_bullets_with_different_accessed_dates(self):
+        entries = [
+            # Multi-source country: shared national source with two dates + regional source
+            {
+                "resource_name": "br/sp",
+                "provider_url": "https://ibge.example",
+                "attribution": "IBGE",
+                "coverage_areas": ["BR"],
+                "coverage_subdivisions": ["BR-SP"],
+                "accessed": "2026-10-01",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "br/rj",
+                "provider_url": "https://ibge.example",
+                "attribution": "IBGE",
+                "coverage_areas": ["BR"],
+                "coverage_subdivisions": ["BR-RJ"],
+                "accessed": "2026-11-15",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "br/ac",
+                "provider_url": "https://acre.example",
+                "attribution": "Local Agency",
+                "coverage_areas": ["BR"],
+                "coverage_subdivisions": ["BR-AC"],
+                "accessed": "2026-10-10",
+                "themes": ["addresses"],
+            },
+            # US state: shared state agency across two counties with different dates
+            {
+                "resource_name": "us/fl/bradford",
+                "provider_url": "https://fldor.example",
+                "attribution": "Florida Department of Revenue",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "accessed": "2026-10-01",
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "us/fl/calhoun",
+                "provider_url": "https://fldor.example",
+                "attribution": "Florida Department of Revenue",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "accessed": "2026-12-08",
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert body.count("[IBGE](https://ibge.example)") == 1
+        assert "[IBGE](https://ibge.example). Accessed: 2026-11-15." in body
+        assert "2026-10-01" not in body
+        assert "Acre data from [Local Agency](https://acre.example)." in body
+        assert body.count("Florida Department of Revenue") == 1
+        assert (
+            "[Florida Department of Revenue](https://fldor.example). Accessed: 2026-12-08."
+            in body
+        )
+
+    def test_sorts_bullets_case_insensitively_by_display_name(self):
+        entries = [
+            {
+                "resource_name": "Uberall",
+                "provider_url": "https://u.example",
+                "themes": ["places"],
+            },
+            {
+                "resource_name": "meta",
+                "provider_url": "https://m.example",
+                "attribution": "Meta",
+                "themes": ["places"],
+            },
+            {
+                "resource_name": "Krick",
+                "provider_url": "https://k.example",
+                "themes": ["places"],
+            },
+            {
+                "resource_name": "us/fl/bradford",
+                "provider_url": "https://fldor.example",
+                "attribution": "Florida Department of Revenue",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "us/fl/brevard",
+                "provider_url": "https://brevard.example",
+                "attribution": "Brevard County, FL",
+                "coverage_areas": ["US"],
+                "coverage_subdivisions": ["US-FL"],
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert body.index("[Krick]") < body.index("[Meta]") < body.index("[Uberall]")
+        assert body.index("[Brevard County, FL]") < body.index(
+            "[Florida Department of Revenue]"
+        )
+
+    def test_subdivision_name_overrides_and_redundant_prefix_skip(self):
+        entries = [
+            {
+                "resource_name": "be/brussels",
+                "provider_url": "https://bru.example",
+                "attribution": "Paradigm.Brussels",
+                "coverage_areas": ["BE"],
+                "coverage_subdivisions": ["BE-BRU"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "be/flanders",
+                "provider_url": "https://vlg.example",
+                "attribution": "Digitaal Vlaanderen",
+                "coverage_areas": ["BE"],
+                "coverage_subdivisions": ["BE-VLG"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "be/wallonia",
+                "provider_url": "https://wal.example",
+                "attribution": "Service public de Wallonie",
+                "coverage_areas": ["BE"],
+                "coverage_subdivisions": ["BE-WAL"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "tw/changhua",
+                "provider_url": "https://cha.example",
+                "attribution": "Changhua County Government Civil Affairs Office",
+                "coverage_areas": ["TW"],
+                "coverage_subdivisions": ["TW-CHA"],
+                "themes": ["addresses"],
+            },
+            {
+                "resource_name": "tw/hsinchu_city",
+                "provider_url": "https://hsz.example",
+                "attribution": "Hsinchu City Civil Affairs Office",
+                "coverage_areas": ["TW"],
+                "coverage_subdivisions": ["TW-HSZ"],
+                "themes": ["addresses"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert (
+            "#### Belgium\n"
+            "- Brussels data from [Paradigm.Brussels](https://bru.example).\n"
+            "- Flanders data from [Digitaal Vlaanderen](https://vlg.example).\n"
+            "- Wallonia data from [Service public de Wallonie](https://wal.example)."
+        ) in body
+        assert (
+            "#### Taiwan\n"
+            "- [Changhua County Government Civil Affairs Office](https://cha.example).\n"
+            "- [Hsinchu City Civil Affairs Office](https://hsz.example)."
+        ) in body
 
 
 class TestAttributionArtifact:
@@ -652,6 +940,7 @@ EXPECTED_LICENSE = [
         "attribution": "Esri Community Maps contributors",
         "coverage_description": "Global",
         "coverage_areas": ["GLOBAL"],
+        "coverage_subdivisions": [],
         "accessed": "2026-01-01",
         "themes": ["buildings"],
     },
@@ -670,6 +959,7 @@ EXPECTED_LICENSE = [
         "attribution": "OpenStreetMap contributors",
         "coverage_description": "Global",
         "coverage_areas": ["GLOBAL"],
+        "coverage_subdivisions": [],
         "accessed": "2026-01-01",
         "themes": ["buildings"],
     },
