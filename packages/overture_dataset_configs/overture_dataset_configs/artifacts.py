@@ -46,9 +46,9 @@ _ODBL_STATEMENT = (
 THEME_LICENSES: Mapping[str, str] = MappingProxyType(
     {
         "addresses": (
-            "**License for theme:** The addresses data comes from a variety of"
-            " sources. All carry permissive open licenses. Some have special"
-            " terms or require attribution. These terms are outlined below."
+            "**License for theme:** The addresses data comes from a variety"
+            " of sources. Some require attribution or have special terms."
+            " These terms are outlined below."
         ),
         "base": _ODBL_STATEMENT,
         "buildings": _ODBL_STATEMENT,
