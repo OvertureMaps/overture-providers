@@ -32,7 +32,7 @@
           "type": "CC-BY-4.0",
           "requires_attribution": true,
           "text": "You are free to: Share — copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt — remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as you follow the license terms. Under the following terms: Attribution — You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.",
-          "attribution": "© Österreichisches Adressregister, data of the record date 01.4.2025"
+          "attribution": "© Österreichisches Adressregister"
         },
         "coverage": {
           "areas": [
@@ -133,7 +133,7 @@
           "name": "Statistics Canada Open Licence",
           "requires_attribution": true,
           "text": "Subject to this licence, Statistics Canada grants you a worldwide, royalty-free, non-exclusive licence to: use, reproduce, publish, freely distribute, or sell the Information; use, reproduce, publish, freely distribute, or sell Value-added Products; and, sublicence any or all such rights, under terms consistent with this licence.",
-          "attribution": "Adapted from Statistics Canada, National Address Register, June 2026. This does not constitute an endorsement by Statistics Canada of this product."
+          "attribution": "Adapted from Statistics Canada, National Address Register. This does not constitute an endorsement by Statistics Canada of this product."
         },
         "coverage": {
           "areas": [
@@ -9483,7 +9483,7 @@
           "type": "OGDL-Taiwan-1.0",
           "requires_attribution": true,
           "text": "Taiwan Open Government Data License, version 1.0. Clause 4.2: \"The License is compatible with the Creative Commons Attribution License 4.0 International. This means that when the Open Data is provided under the License, User automatically satisfies the conditions of this License when he/she makes use of the Open Data in compliance with the Creative Commons Attribution License 4.0 International thereafter.\" The data may therefore be used under the terms of CC BY 4.0.",
-          "attribution": "Taichung City Government Civil Affairs Bureau, 2024"
+          "attribution": "Taichung City Government Civil Affairs Bureau"
         },
         "coverage": {
           "areas": [
@@ -15362,8 +15362,8 @@
       "name": "us/ca/alpine",
       "collection": {
         "data_location": {
-          "primary": "https://data.acgov.org/datasets/4610acbf49364583986d45ee4106cc3f_0/about",
-          "archive": "https://web.archive.org/web/2025/https://data.acgov.org/datasets/4610acbf49364583986d45ee4106cc3f_0/about"
+          "primary": "https://gis-alpinecounty.opendata.arcgis.com/datasets/1b472e83d9db49998ac930f9d979c9a4/about",
+          "archive": "https://web.archive.org/web/2025/https://gis-alpinecounty.opendata.arcgis.com/datasets/1b472e83d9db49998ac930f9d979c9a4/about"
         },
         "license": {
           "url": {
@@ -18242,7 +18242,8 @@
           "type": "LicenseRef-Proprietary",
           "name": "Allegan County Geospatial Data License Agreement",
           "requires_attribution": true,
-          "text": "Reproduced with permission granted by the County of Allegan, Michigan. Some information has been provided subject to a non-exclusive, limited, and revocable license granted by the County of Allegan, Michigan",
+          "notice": "Reproduced with permission granted by the County of Allegan, Michigan. Some information has been provided subject to a non-exclusive, limited, and revocable license granted by the County of Allegan, Michigan.",
+          "text": "The County hereby grants Licensee a non-exclusive, limited, and revocable license to use, reproduce, and distribute these Data subject to the terms and conditions stated in this License Agreement. The license granted in this License Agreement shall be effective from the date of delivery of these Data. During the term of this License Agreement, the County shall retain all right, title and interest in these Data, including, but not limited to, any patent, copyright or other intellectual property rights.",
           "attribution": "County of Allegan, Michigan"
         },
         "coverage": {
@@ -18289,7 +18290,8 @@
           "type": "LicenseRef-Proprietary",
           "name": "Muskegon County Data Download / Use Agreement",
           "requires_attribution": true,
-          "text": "Reproduced with permission granted Muskegon County, Michigan. Some information has been provided subject to a non-exclusive, limited, and revocable license granted by Muskegon County, Michigan.",
+          "notice": "Reproduced with permission granted Muskegon County, Michigan. Some information has been provided subject to a non-exclusive, limited, and revocable license granted by Muskegon County, Michigan.",
+          "text": "The County hereby grants Licensee a non-exclusive, limited, and revocable license to use, reproduce, and distribute the Data subject to the terms and conditions stated in this License Agreement. The license granted in this License Agreement shall be effective from the date of delivery of the Data. During the term of this License Agreement, the County shall retain all right, title and interest in the Data, including, but not limited to, any patent, copyright or other intellectual property rights.",
           "attribution": "Muskegon County, Michigan"
         },
         "coverage": {
@@ -18336,7 +18338,8 @@
           "type": "LicenseRef-Proprietary",
           "name": "Kent County Geospatial Data License Agreement",
           "requires_attribution": true,
-          "text": "Reproduced with permission granted by the County of Kent, Michigan. Some information has been provided subject to a non-exclusive, limited, and revocable license granted by the County of Kent, Michigan.",
+          "notice": "Reproduced with permission granted by the County of Kent, Michigan. Some information has been provided subject to a non-exclusive, limited, and revocable license granted by the County of Kent, Michigan.",
+          "text": "The County hereby grants Licensee a non-exclusive, limited, and revocable license to use, reproduce, and distribute the Data subject to the terms and conditions stated in this License Agreement. The license granted in this License Agreement shall be effective from the date of delivery of the Data. During the term of this License Agreement, the County shall retain all right, title and interest in the Data, including, but not limited to, any patent, copyright or other intellectual property rights.",
           "attribution": "County of Kent, Michigan"
         },
         "coverage": {
@@ -19645,14 +19648,14 @@
         },
         "license": {
           "url": {
-            "primary": "",
-            "archive": ""
+            "primary": "https://desotocounty-dcms-gis.hub.arcgis.com/",
+            "archive": "https://web.archive.org/web/2025/https://desotocounty-dcms-gis.hub.arcgis.com/"
           },
           "type": "LicenseRef-Proprietary",
-          "name": "No usage restrictions",
+          "name": "DeSoto County terms (no commercial usage restrictions or attribution requirements)",
           "requires_attribution": false,
           "text": "We consider our address data to be a public good, so there are no commercial usage restrictions or attribution requirements",
-          "attribution": "Desoto County, MS"
+          "attribution": "DeSoto County, MS"
         },
         "coverage": {
           "areas": [
