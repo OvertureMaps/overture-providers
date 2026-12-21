@@ -50,7 +50,7 @@
         {
             "label": "community_maps_divisions",
             "name": "Esri Community Maps",
-            "themes": ["divisions"],
+            "themes": ["divisions", "base"],
             "collection": {
                 "data_location": {
                     "primary": "",
