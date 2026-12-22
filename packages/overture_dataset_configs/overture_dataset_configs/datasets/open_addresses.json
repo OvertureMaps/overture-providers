@@ -32,7 +32,7 @@
           "type": "CC-BY-4.0",
           "requires_attribution": true,
           "text": "You are free to: Share — copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt — remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as you follow the license terms. Under the following terms: Attribution — You must give appropriate credit , provide a link to the license, and indicate if changes were made . You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.",
-          "attribution": "© Österreichisches Adressregister"
+          "attribution": "© Österreichisches Adressregister, Stichtagsdaten vom 01.10.2026"
         },
         "coverage": {
           "areas": [
@@ -133,7 +133,8 @@
           "name": "Statistics Canada Open Licence",
           "requires_attribution": true,
           "text": "Subject to this licence, Statistics Canada grants you a worldwide, royalty-free, non-exclusive licence to: use, reproduce, publish, freely distribute, or sell the Information; use, reproduce, publish, freely distribute, or sell Value-added Products; and, sublicence any or all such rights, under terms consistent with this licence.",
-          "attribution": "Adapted from Statistics Canada, National Address Register. This does not constitute an endorsement by Statistics Canada of this product."
+          "notice": "This does not constitute an endorsement by Statistics Canada of this product.",
+          "attribution": "Adapted from Statistics Canada, National Address Register, June 2026"
         },
         "coverage": {
           "areas": [
@@ -9472,8 +9473,8 @@
       "name": "tw/txg/regionwide",
       "collection": {
         "data_location": {
-          "primary": "https://data.gov.tw/dataset/172808",
-          "archive": "https://web.archive.org/web/2025/https://data.gov.tw/dataset/172808"
+          "primary": "https://data.gov.tw/dataset/177460",
+          "archive": "https://web.archive.org/web/2026/https://data.gov.tw/dataset/177460"
         },
         "license": {
           "url": {
@@ -9483,7 +9484,8 @@
           "type": "OGDL-Taiwan-1.0",
           "requires_attribution": true,
           "text": "Taiwan Open Government Data License, version 1.0. Clause 4.2: \"The License is compatible with the Creative Commons Attribution License 4.0 International. This means that when the Open Data is provided under the License, User automatically satisfies the conditions of this License when he/she makes use of the Open Data in compliance with the Creative Commons Attribution License 4.0 International thereafter.\" The data may therefore be used under the terms of CC BY 4.0.",
-          "attribution": "Taichung City Government Civil Affairs Bureau"
+          "notice": "The Open Data is made available to the public under the Open Government Data License, User can make use of it when complying to the condition and obligation of its terms.",
+          "attribution": "Taichung City Government Civil Affairs Bureau (臺中市政府民政局) 2026, 臺中市115年1月至各月份GIS門牌資料"
         },
         "coverage": {
           "areas": [
