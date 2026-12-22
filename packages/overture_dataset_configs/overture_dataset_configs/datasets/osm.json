@@ -80,7 +80,7 @@
                     "type": "ODbL-1.0",
                     "requires_attribution": true,
                     "text": "OpenStreetMap® is open data, licensed under the Open Data Commons Open Database License (ODbL) by the OpenStreetMap Foundation (OSMF).",
-                    "attribution": "© OpenStreetMap contributors"
+                    "attribution": "© OpenStreetMap contributors (full history)"
                 },
                 "coverage": {
                     "areas": [
@@ -127,7 +127,7 @@
                     "type": "ODbL-1.0",
                     "requires_attribution": true,
                     "text": "OpenStreetMap® is open data, licensed under the Open Data Commons Open Database License (ODbL) by the OpenStreetMap Foundation (OSMF).",
-                    "attribution": "© OpenStreetMap contributors"
+                    "attribution": "© OpenStreetMap contributors (coastlines processed by osmdata.openstreetmap.de)"
                 },
                 "coverage": {
                     "areas": [
