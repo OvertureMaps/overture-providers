@@ -23,24 +23,24 @@ replace the file-level value.
 ``overture_dataset_configs.schema`` on load and exposes their sections as typed
 pydantic models.
 
-Usage
------
-::
+Usage:
 
-    from overture_dataset_configs.dataset import Dataset
+```python
+from overture_dataset_configs.dataset import Dataset
 
-    ds = Dataset.from_name("osm", "planet")
+ds = Dataset.from_name("osm", "planet")
 
-    collection = ds.collection  # schema.Collection
-    ingestion_cfg = ds.ingestion
-    matching_cfg = ds.matching
+collection = ds.collection  # schema.Collection
+ingestion_cfg = ds.ingestion
+matching_cfg = ds.matching
 
-    print(ds.dataset_id)       # "osm_planet"
-    print(ds.provider_name)    # "OpenStreetMap"
-    print(ds.themes)           # ["base", "buildings", "divisions", "transportation"]
-    print(ds.delivery)         # Delivery(method="bucket", direction="pull", ...)
+print(ds.dataset_id)  # "osm_planet"
+print(ds.provider_name)  # "OpenStreetMap"
+print(ds.themes)  # ["base", "buildings", "divisions", "transportation"]
+print(ds.delivery)  # Delivery(method="bucket", direction="pull", ...)
 
-    places = Dataset.for_theme("places")  # every resource feeding places
+places = Dataset.for_theme("places")  # every resource feeding places
+```
 """
 
 from __future__ import annotations
@@ -90,19 +90,14 @@ def _read_file(path: Path | Traversable) -> DatasetFile:
 class Dataset:
     """Dataset definition loaded from a provider JSON file for a specific resource.
 
-    Parameters
-    ----------
-    provider : Provider
-        The ``provider`` section of the JSON file.
-    resource : Resource
-        The matched entry from the ``resources`` array.
-    dataset_id : str
-        Identifier derived from ``<provider_label>_<resource>``.
-    dataset_themes : list[Theme] | None
-        The file-level ``themes``, used when the resource sets none.
-    dataset_delivery : Delivery | None
-        The file-level ``delivery``, used when the resource's ``collection``
-        sets none.
+    Args:
+        provider: The ``provider`` section of the JSON file.
+        resource: The matched entry from the ``resources`` array.
+        dataset_id: Identifier derived from ``<provider_label>_<resource>``.
+        dataset_themes: The file-level ``themes``, used when the resource sets
+            none.
+        dataset_delivery: The file-level ``delivery``, used when the resource's
+            ``collection`` sets none.
     """
 
     def __init__(
@@ -145,26 +140,18 @@ class Dataset:
         Looks for ``<provider_label>.json`` inside *datasets_dir* and finds
         the resource entry whose ``label`` matches *resource*.
 
-        Parameters
-        ----------
-        provider_label : str
-            Provider file stem, e.g. ``"osm"``.
-        resource : str
-            Resource label within the provider, e.g. ``"planet"``.
-        datasets_dir : str | Path | None
-            Directory containing the provider JSON files. Defaults to the
-            configs shipped in this package.
+        Args:
+            provider_label: Provider file stem, e.g. ``"osm"``.
+            resource: Resource label within the provider, e.g. ``"planet"``.
+            datasets_dir: Directory containing the provider JSON files. Defaults
+                to the configs shipped in this package.
 
-        Returns
-        -------
-        Dataset
+        Returns:
+            The matching dataset.
 
-        Raises
-        ------
-        FileNotFoundError
-            If the JSON file does not exist.
-        KeyError
-            If the resource is not found in the provider's resources.
+        Raises:
+            FileNotFoundError: If the JSON file does not exist.
+            KeyError: If the resource is not found in the provider's resources.
         """
         path = _datasets_dir(datasets_dir) / f"{provider_label}.json"
         return cls._from_config(path, resource)
@@ -177,27 +164,19 @@ class Dataset:
     ) -> Dataset:
         """Load a dataset from an arbitrary JSON file path.
 
-        Parameters
-        ----------
-        path : str | Path
-            Absolute or relative path to the provider JSON file.
-        resource : str | None
-            Resource name to select.  When ``None`` and there is exactly
-            one resource in the file, that resource is used automatically.
+        Args:
+            path: Absolute or relative path to the provider JSON file.
+            resource: Resource label to select. When ``None`` and there is
+                exactly one resource in the file, that resource is used.
 
-        Returns
-        -------
-        Dataset
+        Returns:
+            The selected dataset.
 
-        Raises
-        ------
-        FileNotFoundError
-            If the JSON file does not exist.
-        KeyError
-            If the resource is not found.
-        ValueError
-            If *resource* is ``None`` and the file contains multiple
-            resources.
+        Raises:
+            FileNotFoundError: If the JSON file does not exist.
+            KeyError: If the resource is not found.
+            ValueError: If *resource* is ``None`` and the file contains multiple
+                resources.
         """
         return cls._from_config(Path(path), resource)
 
@@ -240,17 +219,13 @@ class Dataset:
     ) -> Path:
         """Return the filesystem path to the JSON config file for *provider_label*.
 
-        Parameters
-        ----------
-        provider_label : str
-            Provider file stem, e.g. ``"open_addresses"`` or ``"nad"``.
-        datasets_dir : str | Path | None
-            Directory containing the provider JSON files. Defaults to
-            ``DATASETS_DIR``.
+        Args:
+            provider_label: Provider file stem, e.g. ``"open_addresses"``.
+            datasets_dir: Directory containing the provider JSON files. Defaults
+                to ``DATASETS_DIR``.
 
-        Returns
-        -------
-        Path
+        Returns:
+            The path, whether or not the file exists.
         """
         return Path(datasets_dir or DATASETS_DIR) / f"{provider_label}.json"
 
@@ -258,14 +233,14 @@ class Dataset:
     def all_from_file(cls, path: str | Path) -> list[Dataset]:
         """Load *all* resource datasets from a provider JSON file.
 
-        Parameters
-        ----------
-        path : str | Path
-            Path to the provider JSON file.
+        Args:
+            path: Path to the provider JSON file.
 
-        Returns
-        -------
-        list[Dataset]
+        Returns:
+            One dataset per resource, in file order.
+
+        Raises:
+            FileNotFoundError: If the JSON file does not exist.
         """
         path = Path(path)
         if not path.exists():
@@ -283,25 +258,18 @@ class Dataset:
         Scans all ``*.json`` provider files in *datasets_dir* and keeps the
         resources whose resolved ``themes`` include *theme*.
 
-        Parameters
-        ----------
-        theme : str
-            Overture theme, e.g. ``"places"``. See ``schema.THEMES``.
-        datasets_dir : str | Path | None
-            Directory containing the provider JSON files. Defaults to the
-            configs shipped in this package.
+        Args:
+            theme: Overture theme, e.g. ``"places"``. See ``schema.THEMES``.
+            datasets_dir: Directory containing the provider JSON files. Defaults
+                to the configs shipped in this package.
 
-        Returns
-        -------
-        list[Dataset]
-            Sorted by provider file name, then by resource order in the file.
+        Returns:
+            Datasets sorted by provider file name, then by resource order in
+            the file.
 
-        Raises
-        ------
-        ValueError
-            If *theme* is not a known Overture theme.
-        FileNotFoundError
-            If the datasets directory does not exist.
+        Raises:
+            ValueError: If *theme* is not a known Overture theme.
+            FileNotFoundError: If the datasets directory does not exist.
         """
         if theme not in THEMES:
             raise ValueError(f"Unknown theme '{theme}'. Expected one of: {THEMES}")

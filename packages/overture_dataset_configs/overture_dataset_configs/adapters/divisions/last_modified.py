@@ -12,6 +12,14 @@ from overture_dataset_configs.adapters.divisions.base import DivisionSource
 
 
 class LastModifiedSource(DivisionSource):
+    """A file at a fixed URL, versioned by its Last-Modified header.
+
+    The version is today's UTC date when the server sends no header.
+
+    Args:
+        url: Download URL.
+    """
+
     def __init__(self, url: str) -> None:
         self.url = url
 

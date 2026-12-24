@@ -8,6 +8,8 @@
 
 Metadata about the data providers behind Overture releases: which datasets feed each theme, and the license and attribution details for each provider. Each package under [packages/](../packages) is versioned and published to PyPI on its own.
 
+Documentation: <https://labs.overturemaps.org/overture-providers/>
+
 ## Packages
 
 | Package | Install | What it holds |

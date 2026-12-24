@@ -1,3 +1,5 @@
+"""Loaders that turn address datasets into the adapters that collect them."""
+
 from __future__ import annotations
 
 from overture_dataset_configs.adapters.addresses.base import HttpSource

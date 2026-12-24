@@ -305,6 +305,7 @@ def _warn_missing_license_urls(path: Path) -> None:
 
 
 def cmd_validate(args: argparse.Namespace) -> int:
+    """Run ``validate``: check config files and, optionally, the license policy."""
     paths = _expand_paths(args.paths)
     policy_failed = False
     if args.policy:
@@ -333,6 +334,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
 
 
 def cmd_parse(args: argparse.Namespace) -> int:
+    """Run ``parse``: print the selected resources as a table or JSON."""
     selection = resolve_selection(Path(args.datasets_dir), args.specs)
     if args.format == "json":
         docs = []
@@ -370,6 +372,7 @@ def cmd_parse(args: argparse.Namespace) -> int:
 
 
 def cmd_license(args: argparse.Namespace) -> int:
+    """Run ``license``: render the license and attribution file."""
     selection = resolve_selection(Path(args.datasets_dir), args.specs)
     entries = [
         e
@@ -427,6 +430,7 @@ def cmd_license(args: argparse.Namespace) -> int:
 
 
 def cmd_policy_validate(args: argparse.Namespace) -> int:
+    """Run ``policy validate``: check a policy file and print its license matrix."""
     try:
         policy = _load_policy(args.policy)
     except ValueError as exc:
@@ -453,6 +457,7 @@ def cmd_policy_validate(args: argparse.Namespace) -> int:
 
 
 def cmd_policy_check(args: argparse.Namespace) -> int:
+    """Run ``policy check``: compare the selected resources with a license policy."""
     try:
         policy = _load_policy(args.policy)
     except ValueError as exc:
@@ -546,6 +551,7 @@ def _command(
 
 
 def build_parser() -> argparse.ArgumentParser:
+    """Build the ``overture-datasets`` argument parser."""
     screens: dict[tuple[str, ...], argparse.ArgumentParser] = {}
     parser = argparse.ArgumentParser(
         prog=PROG,
@@ -766,6 +772,11 @@ def _bare_command_args(
 
 
 def main(argv: Sequence[str] | None = None) -> int:
+    """Run the CLI and return its exit code.
+
+    Args:
+        argv: Arguments after the program name. Defaults to ``sys.argv[1:]``.
+    """
     # Attribution strings carry "©" and non-ASCII names; Windows consoles
     # default to a legacy code page that would mangle them.
     for stream in (sys.stdout, sys.stderr):

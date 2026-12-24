@@ -1,12 +1,12 @@
 """Pydantic schemas for the per-theme license allowlist and merge priority files.
 
 The allowlist maps each released theme to the license identifiers (SPDX or
-``LicenseRef-*``) its inputs are allowed to carry::
+``LicenseRef-*``) its inputs are allowed to carry:
 
     {"base": ["ODbL-1.0", "CC-BY-4.0"], "places": ["CDLA-Permissive-2.0"]}
 
 The priority file ranks licenses for themes that merge one feature from several
-sources; a lower rank is preferred::
+sources; a lower rank is preferred:
 
     {"places": {"CDLA-Permissive-2.0": 0, "CC0-1.0": 0, "Apache-2.0": 1}}
 
@@ -48,10 +48,12 @@ class LicensePolicy(
 
     @property
     def themes(self) -> list[str]:
+        """Sorted themes the policy lists."""
         return sorted(self.root)
 
     @property
     def all_licenses(self) -> set[str]:
+        """Licenses allowed under at least one theme."""
         return {lic for licenses in self.root.values() for lic in licenses}
 
     def allowed(self, theme: str) -> set[str]:
@@ -61,6 +63,11 @@ class LicensePolicy(
         return set(self.root[theme])
 
     def is_allowed(self, theme: str, license_type: str | None) -> bool:
+        """Whether *license_type* is allowed under *theme*.
+
+        An empty or ``None`` license is never allowed. A non-empty license
+        raises ``KeyError`` for an unknown theme.
+        """
         return bool(license_type) and license_type in self.allowed(theme)
 
     def violations(
@@ -113,6 +120,7 @@ class LicensePriority(
 
     @property
     def themes(self) -> list[str]:
+        """Sorted themes that rank licenses."""
         return sorted(self.root)
 
     def theme_ranks(self, theme: str) -> dict[str, int]:
