@@ -18,6 +18,12 @@ _SI_API_URL = "https://ipi.eprostor.gov.si/jgp-service-api/display-views/groups/
 
 
 class SIResourceConfig(HttpSource):
+    """The GURS address register, downloaded through a signed URL.
+
+    Args:
+        api_url: API that returns the signed download URL.
+    """
+
     name = "gurs"
     provider = "gurs"
     country = "SI"
@@ -34,6 +40,7 @@ class SIResourceConfig(HttpSource):
         return cls(api_url=url or _SI_API_URL)
 
     def resolve_url(self) -> str:
+        """Request a signed download URL from ``api_url``."""
         resp = requests.get(self.api_url, timeout=30)
         resp.raise_for_status()
         return str(resp.json()["url"])

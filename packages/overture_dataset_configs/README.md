@@ -6,6 +6,8 @@
 
 Dataset configs for Overture providers, the per-theme license policy and merge priority, and the classes that validate, load and render them.
 
+Documentation: <https://labs.overturemaps.org/overture-providers/>
+
 ```python
 from overture_dataset_configs import load_config, provider_names
 from overture_dataset_configs.dataset import Dataset
@@ -28,17 +30,7 @@ Called without a path or `datasets_dir`, these loaders read the packaged files t
 
 `Dataset` validates a config file against the `schema` models when it loads, so an invalid or partial file raises `pydantic.ValidationError`. Its sections are the typed models: `ds.collection` is a `schema.Collection`, `ds.license` a `schema.License | None`, `ds.coverage` a `schema.Coverage`, and `ds.delivery` the resolved `schema.Delivery | None`. `ds.provider_data` and `ds.resource_data` return new dicts holding only the keys the file sets, for bundle metadata.
 
-| Module | Scope |
-| --- | --- |
-| `dataset` | `Dataset`: one provider/resource config, validated against the `schema` models on load. |
-| `schema` | Strict pydantic models for the config files; `python -m overture_dataset_configs.schema <files>` validates from the shell. |
-| `license_policy` | `LicensePolicy` and `LicensePriority`: validating and querying the per-theme license allowlist and merge ranks. |
-| `attribution` | Flattening configs into license entries and rendering them as Markdown or plain text. |
-| `spdx` | Fetching canonical SPDX license texts from a pinned `license-list-data` release. |
-| `adapters` | Source adapters: one class per fetch strategy, and loaders that pick one for each dataset/theme combination. |
-| `cli` | The `overture-datasets` command. |
-| `artifacts` | The `license.json` and `attribution.mdx` bundle artifacts, built on overture-core's `MetadataArtifact`. |
-| `provenance` | Builds the `provider` and `resource` metadata sections overture-core records for a bundle's inputs. |
+The [API reference](https://labs.overturemaps.org/overture-providers/reference/overture_dataset_configs/) documents each module.
 
 ## Command line
 

@@ -3,6 +3,8 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+# MkDocs output
+/site/
 .venv/
 .pytest_cache/
 .ruff_cache/

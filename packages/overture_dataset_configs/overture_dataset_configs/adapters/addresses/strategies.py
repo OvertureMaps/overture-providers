@@ -26,6 +26,20 @@ from overture_dataset_configs.dataset import Dataset
 
 
 class OAResourceConfig:
+    """One OpenAddresses source, collected from the OpenAddresses batch service.
+
+    Args:
+        source: OpenAddresses source path, starting with the country code.
+        batch_api: Base URL of the batch API.
+        batch_bucket: Bucket holding the batch output.
+        label: Resource label.
+        handler: Handler name, carried through for the consumer.
+        subdivision_code: Subdivision part of the ISO 3166-2 code, such as
+            ``NY``.
+        address_level_fields: Fields that make up the address levels.
+        dataset: Human-readable resource name.
+    """
+
     def __init__(
         self,
         source: str,
@@ -48,6 +62,7 @@ class OAResourceConfig:
 
     @classmethod
     def from_dict(cls, d: JsonObject) -> "OAResourceConfig":
+        """Build a config from a JSON object keyed by the constructor arguments."""
         return cls(
             source=require_str(d, "source"),
             batch_api=require_str(d, "batch_api"),
@@ -61,10 +76,12 @@ class OAResourceConfig:
 
     @property
     def country(self) -> str:
+        """Upper-cased first segment of ``source``."""
         return self.source.split("/")[0].upper()
 
     @property
     def subdivision_code(self) -> Optional[str]:
+        """Subdivision code given at construction, if any."""
         return self._subdivision_code
 
 
@@ -89,6 +106,16 @@ def _wfs_filename(url: str) -> str:
 
 
 class HttpResourceConfig(HttpSource):
+    """A file at a fixed URL, versioned by the run date.
+
+    Args:
+        name: Resource label.
+        url: Download URL.
+        provider: Provider label.
+        country: ISO 3166-1 code of the first coverage area.
+        subdivision: ISO 3166-2 code of the first coverage area, if any.
+    """
+
     def __init__(
         self,
         name: str,
@@ -121,6 +148,7 @@ class HttpResourceConfig(HttpSource):
 
     @classmethod
     def from_dict(cls, d: JsonObject) -> Self:
+        """Build a config from a JSON object keyed by the constructor arguments."""
         return cls(
             name=require_str(d, "name"),
             url=require_str(d, "url"),
@@ -130,9 +158,11 @@ class HttpResourceConfig(HttpSource):
         )
 
     def resolve_url(self) -> str:
+        """Return the fixed download URL."""
         return self.url
 
     def resolve_version(self, context: Mapping[str, str]) -> str:
+        """Return the run's ``ds`` value from *context*, unchanged."""
         return context["ds"]
 
     @override

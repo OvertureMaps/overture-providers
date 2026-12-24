@@ -136,12 +136,16 @@ class UrlPair(_StrictModel):
 
 
 class Provider(_StrictModel):
+    """The organization the data comes from."""
+
     label: Label
     name: NonEmptyStr
     url: UrlPair
 
 
 class License(_StrictModel):
+    """A resource's license terms and attribution."""
+
     url: UrlPair
     type: NonEmptyStr | None = None
     # Display name for a license that isn't on the SPDX License List.
@@ -162,12 +166,16 @@ class License(_StrictModel):
 
 
 class CoverageArea(_StrictModel):
+    """One country, subdivision or ``GLOBAL`` area a resource covers."""
+
     iso_3166_1: Annotated[str, Field(pattern=ISO_3166_1_PATTERN)]
     iso_3166_2: Annotated[str, Field(pattern=ISO_3166_2_PATTERN)] | None = None
     division_id: Annotated[str, Field(pattern=DIVISION_ID_PATTERN)] | None = None
 
 
 class Coverage(_StrictModel):
+    """The geographic coverage of a resource."""
+
     areas: Annotated[list[CoverageArea], Field(min_length=1)]
     description: str
 
@@ -200,6 +208,8 @@ def max_age_days_for(frequency: str | None) -> int | None:
 
 
 class RefreshSchedule(_StrictModel):
+    """How often the source publishes new data."""
+
     frequency: Frequency
     source: str | None = None
     type: Literal["continuous", "manual"] | None = None
@@ -217,6 +227,8 @@ class RefreshSchedule(_StrictModel):
 
 
 class Api(_StrictModel):
+    """The source's API, when collection goes through one."""
+
     url: NonEmptyStr
 
 
@@ -304,6 +316,8 @@ class Delivery(_StrictModel):
 
 
 class Collection(_StrictModel):
+    """Where a resource's data lives, its terms, and how to fetch it."""
+
     data_location: UrlPair
     data_download: DataDownload | None = None
     delivery: Delivery | None = None
@@ -317,6 +331,8 @@ class Collection(_StrictModel):
 
 
 class Resource(_StrictModel):
+    """One licensed collection of data from a provider."""
+
     label: Label
     name: NonEmptyStr
     themes: Themes | None = None
@@ -327,6 +343,8 @@ class Resource(_StrictModel):
 
 
 class DatasetFile(_StrictModel):
+    """The contents of one ``<provider_label>.json`` config file."""
+
     provider: Provider
     themes: Themes | None = None
     # Default for resources whose `collection` sets no `delivery`; a
