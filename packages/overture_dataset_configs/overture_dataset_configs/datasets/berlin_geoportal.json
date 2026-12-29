@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "label": "berlin_geoportal",
+    "name": "Geoportal Berlin",
+    "url": {
+      "primary": "https://www.berlin.de/sen/sbw/stadtdaten/geoportal/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "detailnetz",
+      "name": "Berlin Detailnetz",
+      "collection": {
+        "data_location": {
+          "primary": "https://services2.arcgis.com/jUpNdisbWqRpMo35/arcgis/rest/services/Stra%C3%9Fennetz_Berlin/FeatureServer/2",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://www.govdata.de/dl-de/by-2-0",
+            "archive": ""
+          },
+          "type": "DL-DE-BY-2.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Datenquelle: Geoportal Berlin / Detailnetz (Land Berlin, Senatsverwaltung fuer Mobilitaet, Verkehr, Klimaschutz und Umwelt), lizenziert unter Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "DE",
+              "iso_3166_2": "DE-BE"
+            }
+          ],
+          "description": "Berlin"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

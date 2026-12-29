@@ -148,6 +148,51 @@
             },
             "ingestion": {},
             "matching": {}
+        },
+        {
+            "label": "road_detections",
+            "name": "Tunis ML-Extracted Roads (Microsoft)",
+            "themes": ["labels"],
+            "collection": {
+                "data_location": {
+                    "primary": "https://github.com/microsoft/RoadDetections",
+                    "archive": ""
+                },
+                "data_download": {
+                    "type": "http",
+                    "url": "https://usaminedroads.z19.web.core.windows.net/drops/2025.04.28/Northern_Africa.zip"
+                },
+                "delivery": {
+                    "method": "file_download",
+                    "direction": "pull",
+                    "auth": "none",
+                    "trigger": "manual",
+                    "formats": ["geojson"]
+                },
+                "license": {
+                    "url": {
+                        "primary": "https://github.com/microsoft/RoadDetections/blob/main/LICENSE",
+                        "archive": ""
+                    },
+                    "type": "ODbL-1.0",
+                    "requires_attribution": true,
+                    "text": "",
+                    "attribution": "Road geometry derived from Microsoft Road Detections (github.com/microsoft/RoadDetections), © Microsoft, available under the Open Database License (ODbL) 1.0."
+                },
+                "coverage": {
+                    "areas": [
+                        {
+                            "iso_3166_1": "TN",
+                            "iso_3166_2": "TN-11"
+                        }
+                    ],
+                    "description": "Tunis, Tunisia"
+                },
+                "known_issues": "",
+                "notes": ""
+            },
+            "ingestion": {},
+            "matching": {}
         }
     ]
 }

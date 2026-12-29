@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "label": "utah_ugrc",
+    "name": "Utah Geospatial Resource Center (UGRC)",
+    "url": {
+      "primary": "https://gis.utah.gov/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "utah_roads_slc",
+      "name": "Utah Salt Lake County Roads",
+      "collection": {
+        "data_location": {
+          "primary": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahRoads/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://creativecommons.org/licenses/by/4.0/",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains data from the Utah Roads dataset, Utah Geospatial Resource Center (UGRC), State Geographic Information Database (SGID), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Data was extracted and transformed into a GERS bridge table; segment identifiers only, geometry and attributes removed."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-UT"
+            }
+          ],
+          "description": "Salt Lake County, Utah"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

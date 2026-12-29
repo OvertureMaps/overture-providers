@@ -372,6 +372,8 @@ def render_attribution_mdx(entries: list[dict[str, Any]]) -> str:
     by_theme: dict[str, list[dict[str, Any]]] = {}
     for entry in entries:
         for theme in entry.get("themes") or []:
+            if theme == "labels":
+                continue
             by_theme.setdefault(theme, []).append(entry)
 
     sections: list[str] = []

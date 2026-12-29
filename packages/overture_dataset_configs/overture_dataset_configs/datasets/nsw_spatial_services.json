@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "label": "nsw_spatial_services",
+    "name": "Spatial Services, State of New South Wales",
+    "url": {
+      "primary": "https://www.spatial.nsw.gov.au/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "road_segments",
+      "name": "NSW Road Segments (Sydney)",
+      "collection": {
+        "data_location": {
+          "primary": "https://portal.spatial.nsw.gov.au/server/rest/services/NSW_Transport_Theme/FeatureServer/5",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://creativecommons.org/licenses/by/4.0/",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Road Segment data © State of New South Wales (Spatial Services, a business unit of the Department of Customer Service NSW) / Transport for NSW, licensed under CC BY 4.0. For current information go to spatial.nsw.gov.au."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "AU",
+              "iso_3166_2": "AU-NSW"
+            }
+          ],
+          "description": "Sydney, New South Wales"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

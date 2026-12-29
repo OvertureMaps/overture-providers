@@ -1,0 +1,51 @@
+{
+  "provider": {
+    "label": "ordnance_survey",
+    "name": "Ordnance Survey",
+    "url": {
+      "primary": "https://www.ordnancesurvey.co.uk/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "open_roads",
+      "name": "OS Open Roads (London)",
+      "collection": {
+        "data_location": {
+          "primary": "https://osdatahub.os.uk/downloads/open/OpenRoads",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+            "archive": ""
+          },
+          "type": "OGL-UK-3.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains OS data © Crown copyright and database right 2026."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "GB"
+            }
+          ],
+          "description": "London"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

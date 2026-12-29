@@ -1,0 +1,93 @@
+{
+  "provider": {
+    "label": "usfs",
+    "name": "U.S. Forest Service",
+    "url": {
+      "primary": "https://www.fs.usda.gov/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "roads_flathead",
+      "name": "USFS Roads (Flathead NF)",
+      "collection": {
+        "data_location": {
+          "primary": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://www.law.cornell.edu/uscode/text/17/105",
+            "archive": ""
+          },
+          "type": "LicenseRef-Public-Domain-US",
+          "name": "U.S. public domain",
+          "requires_attribution": false,
+          "text": "Work of the U.S. federal government, not subject to copyright under 17 U.S.C. § 105.",
+          "attribution": "U.S. Forest Service (EDW RoadBasic)"
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-MT"
+            }
+          ],
+          "description": "Flathead National Forest, Montana"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    },
+    {
+      "label": "roads_lolo",
+      "name": "USFS Roads (Lolo NF)",
+      "collection": {
+        "data_location": {
+          "primary": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://www.law.cornell.edu/uscode/text/17/105",
+            "archive": ""
+          },
+          "type": "LicenseRef-Public-Domain-US",
+          "name": "U.S. public domain",
+          "requires_attribution": false,
+          "text": "Work of the U.S. federal government, not subject to copyright under 17 U.S.C. § 105.",
+          "attribution": "U.S. Forest Service (EDW RoadBasic)"
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-MT"
+            }
+          ],
+          "description": "Lolo National Forest, Montana"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

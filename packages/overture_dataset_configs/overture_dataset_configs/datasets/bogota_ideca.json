@@ -1,0 +1,91 @@
+{
+  "provider": {
+    "label": "bogota_ideca",
+    "name": "IDECA — Infraestructura de Datos Espaciales para el Distrito Capital, Bogotá",
+    "url": {
+      "primary": "https://www.ideca.gov.co/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "ciclorutas",
+      "name": "IDECA Bogotá Ciclorutas",
+      "collection": {
+        "data_location": {
+          "primary": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/Mapa_Referencia/MapServer/18",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://datosabiertos.bogota.gov.co/dataset/mapa-de-referencia",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains data from IDECA — Infraestructura de Datos Espaciales para el Distrito Capital, Bogotá D.C. (Unidad Administrativa Especial de Catastro Distrital), Mapa de Referencia — Ciclorutas (capa IDU), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "CO",
+              "iso_3166_2": "CO-DC"
+            }
+          ],
+          "description": "Bogotá D.C."
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    },
+    {
+      "label": "malla_vial",
+      "name": "IDECA Bogotá Malla Vial",
+      "collection": {
+        "data_location": {
+          "primary": "https://serviciosgis.catastrobogota.gov.co/arcgis/rest/services/Mapa_Referencia/Mapa_Referencia/MapServer/13",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://www.ideca.gov.co/recursos/mapas/malla-vial-integral-bogota-dc",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains data from the Malla Vial Integral de Bogotá D.C., provided by the Infraestructura de Datos Espaciales para el Distrito Capital (IDECA) — Unidad Administrativa Especial de Catastro Distrital (UAECD), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "CO",
+              "iso_3166_2": "CO-DC"
+            }
+          ],
+          "description": "Bogotá D.C."
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

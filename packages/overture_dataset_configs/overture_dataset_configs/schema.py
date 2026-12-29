@@ -55,7 +55,7 @@ NonEmptyStr = Annotated[str, Field(min_length=1)]
 Month = Annotated[int, Field(ge=1, le=12)]
 
 Theme = Literal[
-    "addresses", "base", "buildings", "divisions", "places", "transportation"
+    "addresses", "base", "buildings", "divisions", "labels", "places", "transportation"
 ]
 THEMES: tuple[Theme, ...] = cast("tuple[Theme, ...]", get_args(Theme))
 

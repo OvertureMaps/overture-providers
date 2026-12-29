@@ -1,0 +1,57 @@
+{
+  "provider": {
+    "label": "sapporo",
+    "name": "City of Sapporo",
+    "url": {
+      "primary": "https://ckan.pf-sapporo.jp/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "certified_road_network",
+      "name": "Sapporo City Certified Road Network",
+      "collection": {
+        "data_location": {
+          "primary": "https://ckan.pf-sapporo.jp/dataset/sapporo_authorized_road",
+          "archive": ""
+        },
+        "data_download": {
+          "type": "http",
+          "url": "https://ckan.pf-sapporo.jp/dataset/sapporo_authorized_road/resource/7baa220e-f0e0-4a80-a39d-dd6119e3394c/download/sapporoauthorizedroad202509.zip"
+        },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual",
+          "formats": ["shapefile"]
+        },
+        "license": {
+          "url": {
+            "primary": "https://creativecommons.org/licenses/by/4.0/",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains data from \"札幌市認定路線網図\" (Sapporo City Certified Road Network) by the City of Sapporo (札幌市建設局総務部道路認定課), https://ckan.pf-sapporo.jp/dataset/sapporo_authorized_road, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Identifiers derived from a normalized copy of the source. The City of Sapporo does not guarantee the completeness of the data (本データの完全性について札幌市は保証いたしましせん。)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "JP",
+              "iso_3166_2": "JP-01"
+            }
+          ],
+          "description": "Sapporo, Hokkaido"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

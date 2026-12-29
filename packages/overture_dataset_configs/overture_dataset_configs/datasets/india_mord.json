@@ -1,0 +1,53 @@
+{
+  "provider": {
+    "label": "india_mord",
+    "name": "Ministry of Rural Development, Government of India",
+    "url": {
+      "primary": "https://geosadak-pmgsy.nic.in/opendata/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "pmgsy_roads",
+      "name": "PMGSY Rural Roads (Thrissur, Kerala)",
+      "collection": {
+        "data_location": {
+          "primary": "https://geosadak-pmgsy.nic.in/opendata/",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://data.gov.in/government-open-data-license-india",
+            "archive": ""
+          },
+          "type": "LicenseRef-Proprietary",
+          "name": "Government Open Data License – India",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Ministry of Rural Development, 2022, PMGSY Rural Connectivity Datasets (Road_DRRP), https://geosadak-pmgsy.nic.in/opendata/. Published under Government Open Data License – India: https://data.gov.in/government-open-data-license-india. Identifiers derived from a normalized copy of the source."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "IN",
+              "iso_3166_2": "IN-KL"
+            }
+          ],
+          "description": "Thrissur, Kerala"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

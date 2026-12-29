@@ -1,0 +1,53 @@
+{
+  "provider": {
+    "label": "seattle",
+    "name": "City of Seattle",
+    "url": {
+      "primary": "https://data.seattle.gov/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "sidewalks",
+      "name": "Seattle Sidewalks",
+      "collection": {
+        "data_location": {
+          "primary": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Sidewalks_(Active)/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://data.seattle.gov/stories/s/Data-Policy/6ukr-wvup/",
+            "archive": ""
+          },
+          "type": "LicenseRef-Proprietary",
+          "name": "City of Seattle Open Data Terms of Use",
+          "requires_attribution": false,
+          "text": "",
+          "attribution": "Contains data from the City of Seattle, Seattle Department of Transportation (SDOT), via the Seattle Open Data program — used under the City of Seattle Open Data Terms of Use."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-WA"
+            }
+          ],
+          "description": "Seattle, Washington"
+        },
+        "known_issues": "",
+        "notes": "City of Seattle Open Data Terms of Use. Public-domain-equivalent: no attribution required, no share-alike, warranty and accuracy disclaimer only."
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}
