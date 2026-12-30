@@ -1,3 +1,5 @@
+"""Job discovery for OpenAddresses, run ahead of collecting its sources."""
+
 from __future__ import annotations
 
 import logging

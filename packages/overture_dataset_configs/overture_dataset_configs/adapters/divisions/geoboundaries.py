@@ -16,6 +16,12 @@ GEOBOUNDARIES_USER_AGENT = "overture-divisions"
 
 
 class GeoBoundariesSource(DivisionSource):
+    """A geoBoundaries GeoJSON file, resolved through its current-release API.
+
+    Args:
+        api_url: Current-release API URL for one boundary file.
+    """
+
     def __init__(self, api_url: str) -> None:
         self.api_url = api_url
 

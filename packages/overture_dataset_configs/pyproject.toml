@@ -26,6 +26,7 @@ overture-datasets = "overture_dataset_configs.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/OvertureMaps/overture-providers"
+Documentation = "https://labs.overturemaps.org/overture-providers/"
 Source = "https://github.com/OvertureMaps/overture-providers/tree/main/packages/overture_dataset_configs"
 Issues = "https://github.com/OvertureMaps/overture-providers/issues"
 

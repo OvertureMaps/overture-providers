@@ -20,6 +20,13 @@ _CZ_URL_TEMPLATE = "https://vdp.cuzk.gov.cz/vymenny_format/csv/{date}_OB_ADR_csv
 
 
 class CZResourceConfig(HttpSource):
+    """The ČÚZK monthly address CSV archive.
+
+    Args:
+        url_template: Download URL with a ``{date}`` placeholder, filled with a
+            month-end date as ``YYYYMMDD``.
+    """
+
     name = "cuzk"
     provider = "cuzk"
     country = "CZ"
@@ -68,10 +75,15 @@ class CZResourceConfig(HttpSource):
         )
 
     def resolve_url(self) -> str:
+        """Return the URL of the newest file published as of today."""
         url, _ = self._resolve()
         return url
 
     def resolve_version(self, _context: Mapping[str, str]) -> str:
+        """Return the version of the newest file published as of today.
+
+        The run context is ignored.
+        """
         _, version = self._resolve()
         return version
 
