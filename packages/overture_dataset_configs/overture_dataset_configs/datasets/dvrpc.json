@@ -1,0 +1,53 @@
+{
+  "provider": {
+    "label": "dvrpc",
+    "name": "Delaware Valley Regional Planning Commission (DVRPC)",
+    "url": {
+      "primary": "https://catalog.dvrpc.org/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "pedestrian_network",
+      "name": "Philadelphia Sidewalks",
+      "collection": {
+        "data_location": {
+          "primary": "https://arcgis.dvrpc.org/portal/rest/services/Transportation/pedestriannetwork_lines/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://catalog.dvrpc.org/dvrpc_data_license.html",
+            "archive": ""
+          },
+          "type": "LicenseRef-Proprietary",
+          "name": "DVRPC Data License",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Pedestrian network data courtesy of the Delaware Valley Regional Planning Commission (DVRPC), catalog.dvrpc.org (Bucks, Chester, Delaware, Montgomery counties & City of Philadelphia). DVRPC is credited as the source per the DVRPC Data License; data provided as-is without warranty."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-PA"
+            }
+          ],
+          "description": "Philadelphia, Pennsylvania"
+        },
+        "known_issues": "",
+        "notes": "DVRPC Data License (custom, attribution-only). The dataset's use constraint is \"Unrestricted: can be shared internally and externally without data sharing agreement\"."
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

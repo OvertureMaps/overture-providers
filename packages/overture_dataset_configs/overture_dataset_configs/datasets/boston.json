@@ -1,0 +1,130 @@
+{
+  "provider": {
+    "label": "boston",
+    "name": "City of Boston",
+    "url": {
+      "primary": "https://data.boston.gov/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "bike_network",
+      "name": "Boston Bicycle Network 2024",
+      "collection": {
+        "data_location": {
+          "primary": "https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/Boston_Bicycle_Network_2024/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://opendatacommons.org/licenses/pddl/1-0/",
+            "archive": ""
+          },
+          "type": "PDDL-1.0",
+          "requires_attribution": false,
+          "text": "",
+          "attribution": "Contains data from the City of Boston (Analyze Boston, data.boston.gov), Existing Bike Network (2024), dedicated to the public domain under the Open Data Commons Public Domain Dedication and License (PDDL) 1.0. (Attribution offered as courtesy; PDDL imposes no attribution requirement.)"
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-MA"
+            }
+          ],
+          "description": "Boston, Massachusetts"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    },
+    {
+      "label": "sidewalks",
+      "name": "Boston Sidewalks",
+      "collection": {
+        "data_location": {
+          "primary": "https://gisportal.boston.gov/arcgis/rest/services/Infrastructure/OpenData/MapServer/5",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://data.boston.gov/dataset/sidewalk-centerline",
+            "archive": ""
+          },
+          "type": "PDDL-1.0",
+          "requires_attribution": false,
+          "text": "",
+          "attribution": "Sidewalk Centerline data from the City of Boston (Boston Maps), dedicated to the public domain under the Open Data Commons Public Domain Dedication and License (PDDL) 1.0."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-MA"
+            }
+          ],
+          "description": "Boston, Massachusetts"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    },
+    {
+      "label": "streets",
+      "name": "Boston Streets",
+      "collection": {
+        "data_location": {
+          "primary": "https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/City_of_Boston_Managed_Streets/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://data.boston.gov/dataset/city-of-boston-managed-streets",
+            "archive": ""
+          },
+          "type": "PDDL-1.0",
+          "requires_attribution": false,
+          "text": "",
+          "attribution": "Contains street data from the City of Boston (Analyze Boston, data.boston.gov), released into the public domain under the Open Data Commons Public Domain Dedication and License (PDDL) 1.0."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "US",
+              "iso_3166_2": "US-MA"
+            }
+          ],
+          "description": "Boston, Massachusetts"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

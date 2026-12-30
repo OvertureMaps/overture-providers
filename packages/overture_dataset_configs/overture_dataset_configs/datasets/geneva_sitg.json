@@ -1,0 +1,93 @@
+{
+  "provider": {
+    "label": "geneva_sitg",
+    "name": "Système d'information du territoire à Genève (SITG)",
+    "url": {
+      "primary": "https://sitg.ge.ch/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "hiking_routes",
+      "name": "Geneva Pedestrian Hiking Routes",
+      "collection": {
+        "data_location": {
+          "primary": "https://vector.sitg.ge.ch/arcgis/rest/services/Hosted/FFP_ITINERAIRES_RANDO_PEDESTRE/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
+            "archive": ""
+          },
+          "type": "LicenseRef-Proprietary",
+          "name": "SITG Open Data Terms (Accès libre)",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Source: Infrastructure cantonale de données géographiques (ICDG) — Système d'information du territoire à Genève (SITG), dataset « Chemins de randonnée pédestre » (FFP_ITINERAIRES_RANDO_PEDESTRE), extrait/extracted 2026-07-04."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "CH",
+              "iso_3166_2": "CH-GE"
+            }
+          ],
+          "description": "Canton of Geneva"
+        },
+        "known_issues": "",
+        "notes": "SITG Open Data, \"Accès libre\" (fully open tier). Custom attribution-only terms, equivalent to opendata.swiss \"Open use. Must provide the source.\""
+      },
+      "ingestion": {},
+      "matching": {}
+    },
+    {
+      "label": "pedestrian_network",
+      "name": "Geneva Pedestrian Network (SPD)",
+      "collection": {
+        "data_location": {
+          "primary": "https://vector.sitg.ge.ch/arcgis/rest/services/Hosted/SPD_RESEAUX_PIETONS/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
+            "archive": ""
+          },
+          "type": "LicenseRef-Proprietary",
+          "name": "SITG Open Data Terms (Accès libre)",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains data from the Système d'information du territoire à Genève (SITG) — Infrastructure cantonale de données géographiques (ICDG), République et canton de Genève, used under the SITG open-data terms (opendata.swiss \"Open use. Must provide the source\")."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "CH",
+              "iso_3166_2": "CH-GE"
+            }
+          ],
+          "description": "Canton of Geneva"
+        },
+        "known_issues": "",
+        "notes": "SITG open geodata terms (\"Conditions générales d'utilisation des géodonnées et produits du SITG en libre accès\"). Federal level A \"Accès libre\" is equivalent to opendata.swiss \"Open use. Must provide the source.\""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

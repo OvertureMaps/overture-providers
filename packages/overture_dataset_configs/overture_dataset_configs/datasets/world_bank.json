@@ -1,0 +1,99 @@
+{
+  "provider": {
+    "label": "world_bank",
+    "name": "World Bank Group (ENERGYDATA.INFO)",
+    "url": {
+      "primary": "https://energydata.info/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "kenya_roads_kisumu",
+      "name": "Kenya Roads (Kisumu Region)",
+      "collection": {
+        "data_location": {
+          "primary": "https://energydata.info/dataset/b71146ac-0330-40f5-bd47-e0d20a761e48",
+          "archive": ""
+        },
+        "data_download": {
+          "type": "http",
+          "url": "https://energydata.info/dataset/b71146ac-0330-40f5-bd47-e0d20a761e48/resource/caf4f528-e982-4db8-811c-fdbf5322352f/download/roads.zip"
+        },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual",
+          "formats": ["shapefile"]
+        },
+        "license": {
+          "url": {
+            "primary": "https://energydata.info/dataset/b71146ac-0330-40f5-bd47-e0d20a761e48",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Kenya road network data © Kenya Roads Board (KRB), provided via the World Bank Group / ENERGYDATA.INFO, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "KE"
+            }
+          ],
+          "description": "Kisumu Region, Kenya"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    },
+    {
+      "label": "kenya_roads_nairobi",
+      "name": "Kenya Roads (Nairobi Region)",
+      "collection": {
+        "data_location": {
+          "primary": "https://energydata.info/dataset/b71146ac-0330-40f5-bd47-e0d20a761e48",
+          "archive": ""
+        },
+        "data_download": {
+          "type": "http",
+          "url": "https://energydata.info/dataset/b71146ac-0330-40f5-bd47-e0d20a761e48/resource/caf4f528-e982-4db8-811c-fdbf5322352f/download/roads.zip"
+        },
+        "delivery": {
+          "method": "file_download",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual",
+          "formats": ["shapefile"]
+        },
+        "license": {
+          "url": {
+            "primary": "https://energydata.info/dataset/b71146ac-0330-40f5-bd47-e0d20a761e48",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Kenya Roads © Kenya Roads Board (KRB), published by the World Bank Group via ENERGYDATA.INFO, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "KE"
+            }
+          ],
+          "description": "Nairobi Region, Kenya"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

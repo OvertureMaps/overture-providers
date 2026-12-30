@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "label": "victoria_dtp",
+    "name": "State of Victoria (Department of Transport and Planning)",
+    "url": {
+      "primary": "https://www.vic.gov.au/department-transport-and-planning",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "declared_roads",
+      "name": "VicRoads Declared Roads (Melbourne)",
+      "collection": {
+        "data_location": {
+          "primary": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/arcgis/rest/services/VicRoads_Declared_Roads/FeatureServer/0",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://creativecommons.org/licenses/by/3.0/au/",
+            "archive": ""
+          },
+          "type": "CC-BY-3.0-AU",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains VicRoads Declared Roads data © State of Victoria (Department of Transport and Planning), licensed under CC BY 3.0 AU (https://creativecommons.org/licenses/by/3.0/au/)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "AU",
+              "iso_3166_2": "AU-VIC"
+            }
+          ],
+          "description": "Melbourne, Victoria"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

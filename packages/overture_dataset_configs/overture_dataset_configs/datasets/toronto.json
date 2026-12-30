@@ -1,0 +1,53 @@
+{
+  "provider": {
+    "label": "toronto",
+    "name": "City of Toronto",
+    "url": {
+      "primary": "https://open.toronto.ca/",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "road_centreline",
+      "name": "Toronto Road Centreline",
+      "collection": {
+        "data_location": {
+          "primary": "https://gis.toronto.ca/arcgis/rest/services/cot_geospatial/FeatureServer/2",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://open.toronto.ca/open-data-licence/",
+            "archive": ""
+          },
+          "type": "LicenseRef-Proprietary",
+          "name": "Open Government Licence – Toronto",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Contains information licensed under the Open Government Licence – Toronto."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "CA",
+              "iso_3166_2": "CA-ON"
+            }
+          ],
+          "description": "Toronto, Ontario"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "label": "ftia",
+    "name": "Finnish Transport Infrastructure Agency",
+    "url": {
+      "primary": "https://vayla.fi/en",
+      "archive": ""
+    }
+  },
+  "themes": ["labels"],
+  "resources": [
+    {
+      "label": "digiroad",
+      "name": "Digiroad Finland (Helsinki + Southern Uusimaa)",
+      "collection": {
+        "data_location": {
+          "primary": "https://avoinapi.vaylapilvi.fi/vaylatiedot/digiroad/ogc/features/v1/collections/dr_tielinkki_toim_lk/items",
+          "archive": ""
+        },
+        "delivery": {
+          "method": "api",
+          "direction": "pull",
+          "auth": "none",
+          "trigger": "manual"
+        },
+        "license": {
+          "url": {
+            "primary": "https://vayla.fi/en/transport-network/data/open-data/terms-of-use",
+            "archive": ""
+          },
+          "type": "CC-BY-4.0",
+          "requires_attribution": true,
+          "text": "",
+          "attribution": "Source: Digiroad, Finnish Transport Infrastructure Agency. Contains data licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)."
+        },
+        "coverage": {
+          "areas": [
+            {
+              "iso_3166_1": "FI",
+              "iso_3166_2": "FI-18"
+            }
+          ],
+          "description": "Helsinki and Southern Uusimaa"
+        },
+        "known_issues": "",
+        "notes": ""
+      },
+      "ingestion": {},
+      "matching": {}
+    }
+  ]
+}

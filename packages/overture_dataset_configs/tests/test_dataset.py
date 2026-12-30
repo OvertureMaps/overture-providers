@@ -289,7 +289,7 @@ class TestPackagedDatasets:
             assert ds.resource_data == raw_resource
 
     def test_refresh_schedule_keeps_list_valued_month(self):
-        (ds,) = Dataset.all_from_file(Dataset.path_for("pdok"))
+        ds = Dataset.from_name("pdok", "bag_light")
         assert ds.refresh_schedule is not None
         assert ds.refresh_schedule.month == []
 

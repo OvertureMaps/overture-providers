@@ -857,6 +857,27 @@ class TestRenderAttributionMdx:
             "- [Hsinchu City Civil Affairs Office](https://hsz.example)."
         ) in body
 
+    def test_skips_labels_theme(self):
+        entries = [
+            {
+                "resource_name": "Boston Streets",
+                "provider_url": "https://boston.example",
+                "attribution": "City of Boston",
+                "themes": ["labels"],
+            },
+            {
+                "resource_name": "OSM",
+                "provider_url": "https://osm.example",
+                "attribution": "OpenStreetMap contributors",
+                "themes": ["transportation"],
+            },
+        ]
+        body = render_attribution_mdx(entries)
+        assert "### Labels" not in body
+        assert "Boston" not in body
+        assert "### Transportation" in body
+        assert render_attribution_mdx([entries[0]]) == ""
+
 
 class TestAttributionArtifact:
     @pytest.fixture()

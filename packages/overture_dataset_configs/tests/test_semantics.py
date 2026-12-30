@@ -14,8 +14,10 @@ ARCHIVE_EXCEPTIONS = {("open_addresses", "de_sl_statewide", "data_location")}
 
 # SPDX licenses whose attribution requirement is fixed by the license text.
 ATTRIBUTION_REQUIRED = {
+    "CC-BY-3.0-AU": True,
     "CC-BY-4.0": True,
     "ODbL-1.0": True,
+    "OGL-UK-3.0": True,
     "CDLA-Permissive-2.0": True,
     "Apache-2.0": True,
     "etalab-2.0": True,
